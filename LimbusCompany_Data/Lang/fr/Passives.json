@@ -1711,7 +1711,7 @@
     {
       "id": 1051111,
       "name": "Diffusion de Duel",
-      "desc": "Gagne 1 [Agility] au prochain tour pour chaque 3 d’Intensité de [Breath] sur soi à la Fin du Tour (2 max)\nEn Touche en utilisant des Capacités Offensives de Base : inflige [ConcentratedAttackMeursault] au prochain tour (une fois par Capacité)\n<style=\"highlight\">Si cette unité a attaqué l’Emplacement ayant [ConcentratedAttackMeursault] et vaincu son propriétaire ou brisé la Partie, regagne 7 PSM</style>",
+      "desc": "Gagne 1 [Agility] au prochain tour pour chaque 3 d’Intensité de [Breath] sur soi à la Fin du Tour (2 max)\nEn Touche en utilisant des Capacités de Base : inflige [ConcentratedAttackMeursault] au prochain tour (une fois par Capacité)\n<style=\"highlight\">Si cette unité a attaqué l’Emplacement ayant [ConcentratedAttackMeursault] et vaincu son propriétaire ou brisé la Partie, regagne 7 PSM</style>",
       "summary": "Fin du Tour : gagne de la [Agility] selon le Compte de [Breath] sur soi. En Touche avec une Capacité de Base, inflige [ConcentratedAttackMeursault] au prochain tour. Regagne des PSM En Tuant"
     },
     {
@@ -2501,7 +2501,7 @@
     {
       "id": 1071402,
       "name": "Gallinacé",
-      "desc": "En activant [HeishouCombo], Le Seigneur d’Hongyuan Hong Lu obtient comme effet [HeishouComboCountHonglu] l’effet suivant :\n- En Touche avec une Capacité Offensive de Base de cette unité : inflige 5% des dégâts de Gourmandise infligés en dégâts de Colère\n\nNe peut pas être Déséquilibré ou tomber en-dessous de 1 PV suite à des dégâts de [Combustion]\n\nGagne 3 [ChickenStance] et +3 de Compte [Combustion] au même tour où il Substitue ou Revient",
+      "desc": "En activant [HeishouCombo], Le Seigneur d’Hongyuan Hong Lu obtient comme effet [HeishouComboCountHonglu] l’effet suivant :\n- En Touche en utilisant une Capacité de Base de cette unité : inflige 5% des dégâts de Gourmandise infligés en dégâts de Colère\n\nNe peut pas être Déséquilibré ou tomber en-dessous de 1 PV suite à des dégâts de [Combustion]\n\nGagne 3 [ChickenStance] et +3 de Compte [Combustion] au même tour où il Substitue ou Revient",
       "summary": ""
     },
     {
@@ -3554,6 +3554,51 @@
       "name": "Garder le Rythme",
       "desc": "Fin du Tour : applique 1 [Agility] au prochain tour à l’Identité alliée avec la Vitesse la plus lente (priorise les Identités “Fixer”)\n- Si ladite Identité est un “Fixer”, applique 1 [AttackUp] et 1 [Agility] au prochain tour à la place",
       "summary": "Applique [Agility] au prochain tour à l’allié le plus lent\nSi ledit allié est un “Fixer”, applique [Agility] et [AttackUp] au prochain tour"
+    },
+    {
+      "id": 1011701,
+      "name": "Estampage Expiatoire",
+      "desc": "À 3 d’Intensité de [ChargeNoirAlly] ou plus, À l’Usage de Capacité Offensive de Base, convertit la Pièce finale en [SuperCoin]\n\nEn gagnant [BulletJoesu] via [MoreJoesu], regagne 2% de PV par [BulletJoesu] gagnée (10% par tour)\n- Si les soins de cet effet dépassent les PV max, gagne le soin en excès en Bouclier au prochain tour"
+    },
+    {
+      "id": 1011702,
+      "name": "Moisson de Tégument Brute : Style du Péché Originel",
+      "desc": "Toujours actif : commence les Affrontements avec 6 [BulletJoesu]\n\nFin du Tour : à moins de 6 [BulletJoesu], utilise [MoreJoesu]\n\nAu Début de Pièce d’une Pièce qui dépense une [BulletJoesu], si cette unité n’a pas assez de [BulletJoesu], subit ([BulletJoesu] manquante * 3)% de PV en dégâts (inclut les dégâts de Bouclier) et gagne la quantité nécessaire de [BulletJoesu] pour cette Pièce\n- Ces dégâts ne peuvent pas Déséquilibrer ou réduire les PV de cette unité en dessous de 1\n\nGagne 1 d’Intensité de [ChargeNoirAlly] chaque fois que cette unité consomme 10 de Compte de [ChargeNoirAlly] cumulés dans cet Affrontement"
+    },
+    {
+      "id": 1011703,
+      "name": "Règles de la Tannerie",
+      "desc": "Début du Tour : si aucun ennemi n’a 3 [RuleViolation], impose aléatoirement l’une des Règles suivantes à 1 ennemi ayant une Capacité Offensive équipée (en Affrontement Ciblé, une Partie aléatoire)\n- [RuleDontA]\n- [RuleDontB]\n- [RuleDontC]\n\nL’imposition de Règle priorise l’ennemi qu’a attaqué cette unité le plus récemment comme cible principale. Si aucun ennemi ne remplit ce critère, ou si l’ennemi qui le remplit est vaincu, priorise l’ennemi ayant le plus de PV de Noyau (exclut les ennemis non-ciblables)\n\nSi l’une des conditions suivantes est remplie, gagne 1 [RuleSanction] et +4 de Compte de [ChargeNoirAlly]\n- Lorsque la cible viole une Règle imposée par cette unité\n- Lorsqu’il y a un ennemi ayant 3 [RuleViolation] au Début du Tour\n\nÀ 3 [RuleSanction] ou plus, à la Fin d’une Capacité Offensive de Base, utilise “Finition Polissante Punissante” en Attaque à Sens Unique contre la cible ayant le plus de [RuleViolation] sur le terrain (une fois par tour ; en Affrontement Ciblé, la Partie)"
+    },
+    {
+      "id": 1011711,
+      "name": "Estampage Expiatoire",
+      "desc": "À 3 d’Intensité de [ChargeNoirAlly] ou plus, À l’Usage de Capacité Offensive de Base, convertit la Pièce finale en [SuperCoin]\n\nEn gagnant [BulletJoesu] via [MoreJoesu], regagne <style=\"highlight\">4</style>% de PV par [BulletJoesu] gagnée (<style=\"highlight\">20</style>% par tour)\n- Si les soins de cet effet dépassent les PV max, gagne le soin en excès en Bouclier au prochain tour"
+    },
+    {
+      "id": 1011721,
+      "name": "La Différence Entre une Règle et une Loi",
+      "desc": "Fin du Combat : 1 [PersonalityCharge] alliée ayant le moins de Compte de [Charge] gagne +1 de Compte de [Charge] (si ledit allié est une Identité “Sisyphe”, il gagne +2 de Compte de [Charge] à la place)\n- N’interagit pas avec les [Charge] Uniques ayant une Intensité fixe"
+    },
+    {
+      "id": 1121701,
+      "name": "Allez, je suppose que je vais commencer à faire tourner du coup, hein ?",
+      "desc": "Début du Combat : gagne 1 [RougeGregAutoHeal]\nDébut du Combat : gagne +(Réson. de Luxure) de Compte de [ChargeRougeAlly] (7 max)"
+    },
+    {
+      "id": 1121702,
+      "name": "Une nouvelle Voix… Une nouvelle Voix <i>Cramoisie</i>",
+      "desc": "Gagne 1 d’Intensité de [ChargeRougeAlly] tous les 10 de Compte de [ChargeRougeAlly] cumulés consommés par cette unité dans cet Affrontement\n\nSi Haute Couture::Le Dieu Cramoisi de Le Rouge Sinclair est sur le terrain, applique 1 [GoldBuffet]\n\nDébut du Tour : à [RougeGregWarmUp] max, l’Identité Haute Couture::Le Dieu Cramoisi de Le Rouge Sinclair alliée gagne les effets suivants lorsqu’en état de [TransformSinclair] (une fois par Affrontement) :\n- Gagne 1 [RougeFamilySinclair]\n- +5 de plafond max de Compte de [ChargeRougeAlly]\n- Gagne +5 de Compte de [ChargeRougeAlly] avant d’utiliser les Capacités “La Voracité” et “La Castration”"
+    },
+    {
+      "id": 1121703,
+      "name": "Mise en Écheveau dans un Rictus",
+      "desc": "Les effets de consommation de PV des Capacités de Base de cette unité ne Déséquilibrent ou ne réduisent pas les PV de cette unité en dessous de 1 (à 1 PV, les effets de Capacité de Base qui consomment des PV seront activés gratuitement)\n\nÀ la Fin de l’Attaque d’une Capacité de Luxure utilisée contre un ennemi par l’allié ayant la [RougeGregLink], cette unité utilise la Capacité “Extraire le Fil” contre la cible principale de ladite attaque (une fois par tour)\n- Si la cible principale est déjà vaincue, la Capacité “Extraire le Fil” est utilisée contre un ennemi aléatoire\n- En utilisant la Capacité “Extraire le Fil” suite à cet effet, gagne 1 [RougeGregWarmUp]"
+    },
+    {
+      "id": 1121721,
+      "name": "Reprisage",
+      "desc": "Début du Combat : applique 1 [RougeGregAutoHeal] à 1 allié ayant le plus bas pourcentage de PV actuels"
     }
   ]
 }

@@ -3749,7 +3749,7 @@
     {
       "id": "RougeFamilySinclair",
       "name": "Berceau Cramoisi",
-      "desc": "Lorsque les conditions sont remplies par les autres alliés “Le Rouge”, active les effets correspondants pour Haute Couture::Le Dieu Cramoisi de Le Rouge Sinclair\n- Les effets restent actifs même lorsque l’allié correspondant est vaincu\n\nHaute Couture::Boutique du Rouge\n- Si Ishmaël est en état de “Relooking Complet”, +10% de PV max de Sinclair ; Sinclair regagne 5% de PV max En Touche de Capacité de Base (arrondi au supérieur, 5 fois par tour)\n\nHaute Couture::Roi des Broderies Le Rouge Heathcliff\n- En Touche en utilisant les Pièces de la Capacité “La Demande”, gagne +1 de Compte de Pulsation et regagne 5% de PV",
+      "desc": "Lorsque les conditions sont remplies par les autres alliés “Le Rouge”, active les effets correspondants pour Haute Couture::Le Dieu Cramoisi de Le Rouge Sinclair\n- Les effets restent actifs même lorsque l’allié correspondant est vaincu\n\nHaute Couture::Boutique du Rouge\n- Si Ishmaël est en état de “Relooking Complet”, +10% de PV max de Sinclair ; Sinclair regagne 5% de PV max En Touche de Capacité de Base (arrondi au supérieur, 5 fois par tour)\n\nHaute Couture::Roi des Broderies Le Rouge Heathcliff\n- En Touche en utilisant les Pièces de la Capacité “La Demande”, gagne +1 de Compte de Pulsation et regagne 5% de PV\n\nHaute Couture::Nid d’Écheveau SS-S2 Le Rouge Gregor\n- +5 de plafond max de Compte de Pulsation\nGagne +5 de Compte de Pulsation avant d’utiliser les Capacités “La Voracité” et “La Castration”",
       "summary": "",
       "undefined": "-"
     },
@@ -3901,6 +3901,121 @@
       "desc": "Si l’Identité concernée est sur le terrain, vivante et n’est pas immobilisée, active les effets liés (ne s’active pas si l’Identité concernée est dans l’un des états suivants : tout type d’état d’immobilisation, Érosion E.G.O. ou Déséquilibre)",
       "summary": "",
       "undefined": "-"
+    },
+    {
+      "id": "BurningMatch",
+      "name": "Flamme de la 4ème Allumette",
+      "excludeAutoLink": true,
+      "desc": "- Plafond max d’Intensité/de Compte : 100/4\n- Lorsque touché par des Capacités qui infligent de l’Intensité ou du Compte de Brûlure ou une Brûlure Unique : à la Fin de l’Attaque desdites Capacités, gagne 5 d’Intensité (une fois par Capacité)\n- Fin du Tour : gagne +1 de Compte\n- À 4 de Compte, subit (Intensité * Compte + 44) dégâts de Colère ; puis, cet effet expire",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "“Lorsque la lumière de la troisième allumette s’éteint et que la quatrième s’embrase…”"
+    },
+    {
+      "id": "BulletJoesu",
+      "name": "Munition - Prisonnier",
+      "excludeAutoLink": true,
+      "desc": "- Munition Unique\n- Capacité max : 6\n- En Touche, si Munition - Prisonnier a été dépensée, inflige (Munition - Prisonnier dépensée) Instances de Prisonnier Tanné à la cible principale\n- Le compte de cette Munition ne peut pas être gagné ou augmenté suite à des effets externes autres que “Renouvellement du Personnel”\n- N’expire pas à 0 Instance",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "MoodooJoesu",
+      "name": "Prisonnier Tanné",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 6\n- -(Instance / 3) Niveaux Offensifs (arrondi au supérieur)\n- -(Instance / 2) Niveaux Défensifs (arrondi au supérieur)\n- Fin du Tour : perd 1 Instance",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontA",
+      "name": "Règle : Cibler Le Noir Interdit",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Début du Combat :</color> si la cible principale de la <color=#ff0000>Capacité Offensive</color> la plus à gauche sur les <color=#ff0000>Emplacements de Capacité de cette unité est un ennemi “Le Noir”</color>, active les suivants (inclut les Unités d’Assistance) :\n  · Gagne 1 Violation des Règles de la Tannerie\n  · Cet effet expire\n- Fin du Tour : cet effet expire",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontB",
+      "name": "Règle : Cibler des Capacités Offensives Interdit",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Début du Combat :</color> si la cible principale de la <color=#ff0000>Capacité Offensive</color> la plus à gauche sur les <color=#ff0000>Emplacements de Capacité de cette unité est une Capacité Offensive ennemie</color>, active les suivants (inclut les Unités d’Assistance) :\n  · Gagne 1 Violation des Règles de la Tannerie\n  · Cet effet expire\n- Fin du Tour : cet effet expire",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleDontC",
+      "name": "Règle : Cibler des Capacités Défensives Interdit",
+      "excludeAutoLink": true,
+      "desc": "- <color=#ff0000>Début du Combat :</color> si la cible principale de la <color=#ff0000>Capacité Offensive</color> la plus à gauche sur les <color=#ff0000>Emplacements de Capacité de cette unité est une Capacité Défensive ennemie</color>, active les suivants (inclut les Unités d’Assistance) :\n  · Gagne 1 Violation des Règles de la Tannerie\n  · Cet effet expire\n- Fin du Tour : cet effet expire",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleViolation",
+      "name": "Violation des Règles de la Tannerie",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 3\n- Subit +(Instance * 5)% de dégâts des Capacités Offensives de Base de Haute Couture::Salle de Séchage SS-S3 Le Noir Yi Sang\n- Subit +(Instance * 20)% de dégâts de la Capacité “Finition Polissante Punissante” de Haute Couture::Salle de Séchage SS-S3 Le Noir Yi Sang\n- Si cette unité est vaincue, au prochain Début de Tour, inflige cet effet à l’allié (Partie) ayant le plus de PV de Noyau (les Instances sont conservées ; exclut les alliés non-ciblables ; n’est pas conservé sur la vague suivante)\n- Début du Tour : s’il n’y a pas de Haute Couture::Salle de Séchage SS-S3 Le Noir Yi Sang ennemi, expire",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RuleSanction",
+      "name": "<size=120%>V</size>IOLENCE<size=120%>P</size>OUR<size=120%>L</size>ES<size=120%>R</size>ÈGLES<size=120%>V</size>IOLÉES",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 5",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "MoreJoesu",
+      "name": "Renouvellement du Personnel",
+      "excludeAutoLink": true,
+      "desc": "- Effet appliqué à Munition - Prisonnier\n- Consomme du Compte de Préservation jusqu’à ce que cette unité ait le max d’Instance de Munition - Prisonnier (gagne 1 Munition - Prisonnier tous les 2 de Compte de Préservation consommés)\n- Si cette unité a moins de 2 de Compte de Préservation, ne s’active pas",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "RougeGregRed",
+      "name": "Fil Rubis du Désir",
+      "desc": "- Si cette unité a gagné du Compte de Pulsation dépassant son plafond max, applique du Compte de Charge égal au Compte de Pulsation en surplus aux alliés ayant Longe Filaire (10 par tour max)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregYellow",
+      "name": "Fil Doré de l’Envie",
+      "desc": "- Les alliés ayant Longe Filaire infligent +(Réson. de Luxure * 5)% de dégâts en utilisant des Capacités (20% max)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregBlue",
+      "name": "Fil Saphir du Confort",
+      "desc": "- En se soignant des PV, soigne une quantité égale de PV à l’allié ayant Longe Filaire (inclut la quantité de soin en surplus)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregWarmUp",
+      "name": "Relié en Cramoisi",
+      "desc": "- Instance max : 2\n- Les Capacités infligent +5% de dégâts par Instance (inclut les Capacités E.G.O.)",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregLink",
+      "name": "Longe Filaire",
+      "desc": "- Expire lorsque le personnage ayant appliqué cet effet bat en retraite, est vaincu ou applique cet effet à une autre cible",
+      "summary": ""
+    },
+    {
+      "id": "RougeGregAutoHeal",
+      "name": "Cousu",
+      "desc": "- Instance max : 3\n- En perdant des PV, regagne 6% de PV et perd 1 Instance",
+      "summary": ""
+    },
+    {
+      "id": "GoldBuffet",
+      "name": "Voile Doré",
+      "desc": "- Instance max : 1\n- +3 Niveaux Défensifs\n- Fin du Tour : si cette unité a été Déséquilibrée pour la première fois dans cet Affrontement, se remet de Déséquilibre (exclut les Déséquilibres forcés ; une fois par Affrontement)",
+      "summary": ""
     }
   ]
 }

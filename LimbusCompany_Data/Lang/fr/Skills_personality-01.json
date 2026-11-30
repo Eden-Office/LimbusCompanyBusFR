@@ -3282,6 +3282,370 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1011701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Écorcher",
+          "desc": "[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale\n[DefeatDuel] Gagne du Bouclier égal à 5% des PV max de cette unité et gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +6 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Écorcher",
+          "desc": "[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale\n<style=\"highlight\">[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +10% de dégâts</style>\n[DefeatDuel] Gagne du Bouclier égal à 5% des PV max de cette unité et gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +6 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige <style=\"highlight\">2</style> [Vibration]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Écorcher",
+          "desc": "<style=\"highlight\">[WhenUse] +1 de Puissance Finale tous les 4 (Intensité de [Vibration] + [MoodooJoesu]) sur la cible (3 max)</style>\n[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +<style=\"highlight\">20</style>% de dégâts\n[DefeatDuel] Gagne du Bouclier égal à 5% des PV max de cette unité et gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +6 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige <style=\"highlight\">3</style> [Vibration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Division",
+          "desc": "[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +8 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] À 3 [BulletJoesu] ou plus, inflige 1 [HitTakeDamageUp] (une fois par tour)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Dépense 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Division",
+          "desc": "[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale\n<style=\"highlight\">[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +10% de dégâts</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +8 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] À 3 [BulletJoesu] ou plus, inflige 1 [HitTakeDamageUp] (une fois par tour)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Dépense 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflige +1 de Compte de [Vibration]</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Division",
+          "desc": "<style=\"highlight\">[WhenUse] Si la cible a 6 (Intensité de [Vibration] + [MoodooJoesu]) ou plus, +1 de Puissance de Pièce</style>\n[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +1 de Puissance Finale\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +<style=\"highlight\">20</style>% de dégâts",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +8 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] À 3 [BulletJoesu] ou plus, inflige 1 [HitTakeDamageUp] (une fois par tour)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Dépense 3 [BulletJoesu]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +<style=\"highlight\">2</style> de Compte de [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011703,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Cuir Barattant dans de la Graisse Cérébale : Style du Péché Originel",
+          "desc": "[BeforeUse] À 6 [BulletJoesu], s’active en [WideAreaRampage] et gagne +2 de Poids d’Atq (une fois par tour)\n\n[WhenUse] Si la cible principale a 6 (Intensité de [Vibration] + [MoodooJoesu]) ou plus, +1 de Puissance de Pièce\n[WhenUse] Consomme 5 de Compte de [ChargeNoirAlly] pour gagner +2 de Puissance Finale\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +10% de dégâts\n[WhenUse] Inflige +20% de dégâts par Poids d’Atq en excès par rapport au # de cibles réelles (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +4 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Dépense 6 [BulletJoesu]"
+                },
+                {
+                  "desc": "Cette Pièce touche toutes les cibles de l’attaque"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Cuir Barattant dans de la Graisse Cérébale : Style du Péché Originel",
+          "desc": "[BeforeUse] À 6 [BulletJoesu], s’active en [WideAreaRampage] et gagne +2 de Poids d’Atq (une fois par tour)\n\n<style=\"highlight\">[WhenUse] +1 de Puissance de Pièce tous les 6 (Intensité de [Vibration] + [MoodooJoesu]) sur la cible principale (2 max)</style>\n[WhenUse] Consomme 5 de Compte de [ChargeNoirAlly] pour gagner +2 de Puissance Finale\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance de Pièce et inflige +<style=\"highlight\">20</style>% de dégâts\n[WhenUse] Inflige +<style=\"highlight\">30</style>% de dégâts par Poids d’Atq en excès par rapport au # de cibles réelles (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +4 de Compte de [ChargeNoirAlly]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Dépense 6 [BulletJoesu]"
+                },
+                {
+                  "desc": "Cette Pièce touche toutes les cibles de l’attaque"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +<style=\"highlight\">2</style> de Compte de [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "<size=120%>C</size>ontrôle<size=120%>D</size>’<size=120%>O</size>mission<size=120%>D</size>e<size=120%>C</size>ontrôle",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)\n\n[WhenUse] +1 de Puissance de Pièce tous les 2 [MoodooJoesu] sur la cible (3 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "<size=120%>C</size>ontrôle<size=120%>D</size>’<size=120%>O</size>mission<size=120%>D</size>e<size=120%>C</size>ontrôle",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)\n\n[WhenUse] +1 de Puissance de Pièce tous les 2 [MoodooJoesu] sur la cible (3 max)\n\n<style=\"highlight\">[StartDuel] Gagne 1 [RuleSanction] (une fois par tour)</style>\n<style=\"highlight\">[WinDuel] Inflige 1 [RuleViolation] (une fois par tour)</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "<size=120%>C</size>ontrôle<size=120%>D</size>’<size=120%>O</size>mission<size=120%>D</size>e<size=120%>C</size>ontrôle",
+          "desc": "[CanDuelGuard]\n\n[StartBattle] Gagne +4 de Compte de [ChargeNoirAlly] (une fois par tour)\n\n<style=\"highlight\">[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance Finale</style>\n[WhenUse] +1 de Puissance de Pièce tous les 2 [MoodooJoesu] sur la cible (3 max)\n\n[StartDuel] Gagne 1 [RuleSanction] (une fois par tour)\n[WinDuel] Inflige 1 [RuleViolation] (une fois par tour)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1011705,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Finition Polissante Punissante",
+          "desc": "[CantDuel]\n[WhenUse] +1 de Puissance Finale tous les 4 (Intensité de [Vibration] + [MoodooJoesu]) sur la cible (2 max)\n[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +2 de Puissance Finale et inflige +20% de dégâts\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +1 de Puissance Finale et inflige +30% de dégâts\n\n[EndSkill] Perd 3 [RuleSanction]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +100% de dégats"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne +4 de Compte de [ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige des dégâts Contondants égaux à ([MoodooJoesu] * 4)% des dégâts finaux de cette Pièce (16% max ; arrondi à l’inférieur)"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Finition Polissante Punissante",
+          "desc": "[CantDuel]\n[WhenUse] +1 de Puissance Finale tous les 4 (Intensité de [Vibration] + [MoodooJoesu]) sur la cible (<style=\"highlight\">3</style> max)\n[WhenUse] Consomme 3 de Compte de [ChargeNoirAlly] pour gagner +2 de Puissance Finale et inflige +<style=\"highlight\">40</style>% de dégâts\n[WhenUse] À 3 d’Intensité de [ChargeNoirAlly] ou plus, +<style=\"highlight\">2</style> de Puissance Finale et inflige +<style=\"highlight\">60</style>% de dégâts\n\n[EndSkill] Perd 3 [RuleSanction]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +<style=\"highlight\">120</style>% de dégâts"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne +4 de Compte de [ChargeNoirAlly]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige <style=\"highlight\">4</style> [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige des dégâts Contondants égaux à ([MoodooJoesu] * <style=\"highlight\">5</style>)% des dégâts finaux de cette Pièce (<style=\"highlight\">20%</style> max ; arrondi à l’inférieur)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
