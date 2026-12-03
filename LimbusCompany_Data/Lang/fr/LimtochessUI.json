@@ -90,7 +90,7 @@
     },
     {
       "id": "limtochess_roominfo_bonus_mp_risk",
-      "content": "Perte de PSM Loss ={0} (s’active en entrant dans la salle)"
+      "content": "Risque de -{0} de Perte de PSM (s’active en entrant dans la salle)"
     },
     {
       "id": "limtochess_roominfo_list_effect",
@@ -106,7 +106,7 @@
     },
     {
       "id": "limtochess_roominfo_list_event_skip",
-      "content": "Partez sans choisir pour recevoir aucun effet ou pénalité"
+      "content": "Partez sans choisir pour recevoir aucun effet ou Obstacle"
     },
     {
       "id": "limtochess_roominfo_list_tempt_offer",
@@ -262,7 +262,7 @@
     },
     {
       "id": "limtochess_defense_preset_name_11",
-      "content": "{0}+ de Réson. avec Affinité de Capacité Déf."
+      "content": "{0}+ Capacités de Même Affinité alignées"
     },
     {
       "id": "limtochess_defense_preset_name_12",
@@ -418,7 +418,7 @@
     },
     {
       "id": "limtochess_packselect_swap_cost",
-      "content": "Remélanger le Pack · Utilise {0} relance"
+      "content": "Remélanger le Pack · Utilise {0} Remélange"
     },
     {
       "id": "limtochess_packselect_swap_done",
@@ -482,7 +482,7 @@
     },
     {
       "id": "limtochess_packselect_confirm_count",
-      "content": "{0}/{1}%"
+      "content": "{0}/{1}"
     },
     {
       "id": "limtochess_packselect_confirm_preview",
@@ -499,6 +499,14 @@
     {
       "id": "limtochess_packselect_toggle_fragment",
       "content": "Éclat"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_count",
+      "content": "+{0} Éclat"
+    },
+    {
+      "id": "limtochess_packselect_toggle_fragment_generic_count",
+      "content": "+{0} Éclat Univ."
     },
     {
       "id": "limtochess_packselect_toggle_syncup",
@@ -530,7 +538,7 @@
     },
     {
       "id": "limtochess_packselect_summary_replace",
-      "content": "Remplacer l’Identité {0}"
+      "content": "Remplacer l’Identité de {0}"
     },
     {
       "id": "limtochess_packselect_summary_syncup",
@@ -538,7 +546,7 @@
     },
     {
       "id": "limtochess_packselect_summary_fragment",
-      "content": "Éclats de {0} obtenus ({1} sur {2} Éclats requis pour le Surfilage)"
+      "content": "Obtenir des Éclats de {0} ({1} sur {2} Éclats requis pour le Surfilage)"
     },
     {
       "id": "limtochess_packselect_summary_fragment_keep",
@@ -549,16 +557,36 @@
       "content": "+{1} Éclat Universel obtenu par {0}"
     },
     {
+      "id": "limtochess_packselect_summary_fragment_gain",
+      "content": "+{1} Éclat de {0} ({2} / {3})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_syncup",
+      "content": "+{1} Éclat de {0} → Surfile à {2} ({3}/{4})"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap",
+      "content": "+{1} Éclat de {0} → Surfile à {2}"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_synccap_generic",
+      "content": "+{1} Éclat de {0} → Surfile à {2} & +{3} Éclat Universel"
+    },
+    {
+      "id": "limtochess_packselect_summary_fragment_keep_gain",
+      "content": "+{1} Éclat de {0} (En stock : {2})"
+    },
+    {
       "id": "limtochess_packselect_summary_none",
       "content": "Aucune Identité/E.G.O. sélectionné.\n※ Besoin de 2/3/3 Éclats pour le Surfilage d’ID 1/2/3, respectivement"
     },
     {
       "id": "limtochess_packselect_summary_ego_equip",
-      "content": "Équiper l’E.G.O. {0}"
+      "content": "{0} équipe l’E.G.O."
     },
     {
       "id": "limtochess_packselect_summary_ego_replace",
-      "content": "Remplacer l’E.G.O. {0}"
+      "content": "Remplacer l’E.G.O. de {0}"
     },
     {
       "id": "limtochess_packselect_discard",
@@ -906,7 +934,7 @@
     },
     {
       "id": "limtochess_map_unreachable_room",
-      "content": "Impossible d’y voyager. Cette Représentation est trop éloignée."
+      "content": "Impossible d’accéder à cette Représentation pour le moment."
     },
     {
       "id": "limtochess_map_legend_title",
@@ -1078,7 +1106,7 @@
     },
     {
       "id": "limtochess_report_retry_button",
-      "content": "Réessayer (Restant : {2})"
+      "content": "Réessayer (Restant : <color=#6F87FF>{2}</color>)"
     },
     {
       "id": "limtochess_report_retry_button_unlimited",
@@ -1110,7 +1138,7 @@
     },
     {
       "id": "limtochess_report_p0_death_more",
-      "content": "{0} et {1} autre"
+      "content": "{0} et {1} autre(s)"
     },
     {
       "id": "limtochess_report_p0_death_noskill",
@@ -1126,7 +1154,7 @@
     },
     {
       "id": "limtochess_final_count",
-      "content": "{0}<color=#a16a3b>/1</color>"
+      "content": "{0}<color=#a16a3b>/{1}</color>"
     },
     {
       "id": "limtochess_final_complete",
@@ -1302,11 +1330,11 @@
     },
     {
       "id": "limtochess_tempt_roll_cost",
-      "content": "Perdez {1} Relance(s) de Dé"
+      "content": "Perdez {1} Jet(s) de Dé"
     },
     {
       "id": "limtochess_tempt_roll_free",
-      "content": "Aucune perte de Relance de Dé"
+      "content": "Aucune perte de Jet de Dé"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -1578,7 +1606,7 @@
     },
     {
       "id": "limtochess_egobar_notice_lack",
-      "content": "Ressources Manquantes — {0} de plus nécessaire"
+      "content": "Ressources Manquantes — Besoin de {0}"
     },
     {
       "id": "limtochess_egobar_notice_no_overclock",
@@ -1658,7 +1686,7 @@
     },
     {
       "id": "limtochess_gauge_onesided",
-      "content": "Attaque à Sens Unique"
+      "content": "Atq\nà Sens U."
     },
     {
       "id": "limtochess_battle_retry_used_up",
@@ -1750,7 +1778,7 @@
     },
     {
       "id": "limtochess_elite_fx_boss_desc",
-      "content": "Début de l’Affrontement : 1 ennemi avec les plus hauts PV gagne +{0}% de PV max et inflige +{1}% de dégâts"
+      "content": "Début de l’Affrontement : 1 ennemi avec les plus hauts PV max gagne +{0}% de PV max et inflige +{1}% de dégâts"
     },
     {
       "id": "limtochess_elite_fx_brawl",
@@ -1782,7 +1810,7 @@
     },
     {
       "id": "limtochess_elite_fx_companion_desc",
-      "content": "Les ennemis subissent +{0}% de dégâts de Capacité ; réfléchit {1}% des dégâts finaux subis au Pécheur"
+      "content": "Les ennemis subissent +{0}% de dégâts de Capacité ; réfléchit {1}% des dégâts finaux subis au Pécheur attaquant"
     },
     {
       "id": "limtochess_elite_fx_intimidate",
@@ -1802,7 +1830,7 @@
     },
     {
       "id": "limtochess_event_deck_title",
-      "content": "Choix : {0}"
+      "content": "Évènement de Choix : {0}"
     },
     {
       "id": "limtochess_event_deck_text",
@@ -1854,7 +1882,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_random_grade",
-      "content": "Obtenir un Pack de Tier {0}"
+      "content": "Obtenir un Pack de Tier {0} aléatoire"
     },
     {
       "id": "limtochess_event_effect_pack_keyword_grade",
@@ -1902,7 +1930,7 @@
     },
     {
       "id": "limtochess_event_effect_pack_grade_open",
-      "content": "Dépenser {0} Remélanges restants · Obtenir un Pack de Tier {1}"
+      "content": "Dépenser {0} Remélange(s) · Obtenir un Pack de Tier {1} aléatoire"
     },
     {
       "id": "limtochess_event_effect_pack_sync_tail",
@@ -1934,7 +1962,7 @@
     },
     {
       "id": "limtochess_event_effect_segment_pool",
-      "content": "Les Affrontements du Schéma {0} contiendront des ennemis du {1}"
+      "content": "Schéma {0} ajouté"
     },
     {
       "id": "limtochess_event_effect_stage_unlock",
@@ -2003,6 +2031,10 @@
     {
       "id": "limtochess_event_boss_name_blackcloud",
       "content": "Clan Kurokumo"
+    },
+    {
+      "id": "limtochess_event_boss_name_leruse",
+      "content": "Directrice de Marque Le Rouge"
     },
     {
       "id": "limtochess_event_skip_text",
@@ -2429,6 +2461,10 @@
       "content": " · {0} Faction"
     },
     {
+      "id": "limtochess_affiliation_name_L_CORP",
+      "content": "L Corp."
+    },
+    {
       "id": "limtochess_start_topcost_block_hint",
       "content": " · 코스트 {0} 인격은 {1}명까지"
     },
@@ -2462,7 +2498,7 @@
     },
     {
       "id": "limtochess_reward_why_generic_cost",
-      "content": "Surfilage {0} · Nécessite {1} Éclat Universel"
+      "content": "Surfilage {0} · Nécessite {1} Éclat(s) Universel(s)"
     },
     {
       "id": "limtochess_reward_why_generic_max",
@@ -2598,7 +2634,7 @@
     },
     {
       "id": "limtochess_duration_minutes",
-      "content": "{0} mins, {1} secondes"
+      "content": "{0} mins, {1} secs"
     },
     {
       "id": "limtochess_final_defeat_where",
@@ -2618,7 +2654,7 @@
     },
     {
       "id": "limtochess_final_damage_row",
-      "content": "{0} Dgt Infligés ({1}%) · {2} Dgt Subis · {3} Morts · Déployé {0} fois"
+      "content": "{0} Dgt Infligés ({1}%) · {2} Dgt Subis · {3} Morts · Déployé {4} fois"
     },
     {
       "id": "limtochess_final_damage_row_deaths",
@@ -2666,7 +2702,7 @@
     },
     {
       "id": "limtochess_event_hardship_stacked",
-      "content": "Obstacles Reçus {0} — 1"
+      "content": "Obstacles Reçus {0} — {1}"
     },
     {
       "id": "limtochess_event_boss_current",
@@ -2767,6 +2803,14 @@
     {
       "id": "limtochess_confirm_ego_swap_desc",
       "content": "Remplacer l’E.G.O. de {0} ?"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_title",
+      "content": "Remplacer l’Identité"
+    },
+    {
+      "id": "limtochess_confirm_personality_replace_desc",
+      "content": "Remplacer l’Identité de {0} ?"
     },
     {
       "id": "limtochess_notice_reroll_charged",
@@ -3166,11 +3210,11 @@
     },
     {
       "id": "limtochess_gauge_cycle_state_extended",
-      "content": "Cycle Partagé Étendu"
+      "content": "Tour Partagé Étendu"
     },
     {
       "id": "limtochess_option_retry_left",
-      "content": "Tentatives Restantes : {0}"
+      "content": "Tentatives : {0}"
     },
     {
       "id": "limtochess_roominfo_list_merit",
@@ -3186,7 +3230,7 @@
     },
     {
       "id": "limtochess_roominfo_merit_elite",
-      "content": "Choisir 1 Récompe d’Élite (Échange d’Identité/E.G.O., Formation ou Surfilage)"
+      "content": "Choisir 1 Récompense d’Élite (Échange d’Identité/E.G.O., Recruter ou Surfilage)"
     },
     {
       "id": "limtochess_roominfo_merit_level",
@@ -3222,7 +3266,7 @@
     },
     {
       "id": "limtochess_packselect_summary_ego_keep",
-      "content": "Stocker {0} E.G.O."
+      "content": "Garder l’E.G.O. de {0}"
     },
     {
       "id": "limtochess_packselect_ego_same_grade",
@@ -3234,35 +3278,35 @@
     },
     {
       "id": "limtochess_roominfo_choice_1",
-      "content": "Option 1"
+      "content": "Évènement de Choix 1"
     },
     {
       "id": "limtochess_roominfo_choice_2",
-      "content": "Option 2"
+      "content": "Évènement de Choix 2"
     },
     {
       "id": "limtochess_roominfo_choice_3",
-      "content": "Option 3"
+      "content": "Évènement de Choix 3"
     },
     {
       "id": "limtochess_roominfo_choice_4",
-      "content": "Option 4"
+      "content": "Évènement de Choix 4"
     },
     {
       "id": "limtochess_roominfo_choice_5",
-      "content": "Option 5"
+      "content": "Évènement de Choix 5"
     },
     {
       "id": "limtochess_roominfo_choice_6",
-      "content": "Option 6"
+      "content": "Évènement de Choix 6"
     },
     {
       "id": "limtochess_roominfo_choice_7",
-      "content": "Option 7"
+      "content": "Évènement de Choix 7"
     },
     {
       "id": "limtochess_roominfo_choice_8",
-      "content": "Option 8"
+      "content": "Évènement de Choix 8"
     },
     {
       "id": "limtochess_roominfo_choice_option",
@@ -3418,7 +3462,7 @@
     },
     {
       "id": "limtochess_ego_badge_oneside",
-      "content": "Sens Unique"
+      "content": "Sens U."
     },
     {
       "id": "limtochess_ego_badge_impossible",
@@ -3510,7 +3554,7 @@
     },
     {
       "id": "limtochess_notice_roster_cap_up",
-      "content": "Taille maximale de l’Équipe augmentée de {0} à {1}."
+      "content": "Taille maximale de l’Équipe augmentée de {0} à {1}"
     },
     {
       "id": "limtochess_level_bonus",
@@ -3782,7 +3826,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10116",
-      "content": "Utiliser une Capacité Défensive à la place de la Capacité 1 si le Compte de Charge est inférieur à 7 et que les PV sont égaux ou supérieurs à 60% après avoir payé le coût en PV. Utiliser aussi une Capacité Défensive si le Compte de Charge est à 15 ou plus et que les PV sont inférieurs à 85%"
+      "content": "Utiliser une Capacité Défensive à la place de la Capacité 1 si le Compte de Charge est inférieur à 7 et que les PV sont égaux ou supérieurs à 60% après avoir payé le coût en PV. Utiliser aussi une Capacité Défensive si le Compte de Charge est supérieur à 15 et que les PV sont inférieurs à 85%"
     },
     {
       "id": "limtochess_defense_identity_condition_10310",
@@ -3806,7 +3850,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10705",
-      "content": "Lorsque ciblé par une attaque, utiliser une Capacité Défensive si les PV sont à 60% ou moins, que les PSM sont entre -20 et 0 inclus et que la Lourdeur sur soi est inférieure à 5"
+      "content": "Lorsque ciblé par une attaque, utiliser une Capacité Défensive si les PV sont à 60% ou plus, que les PSM sont entre -20 ~ 0 et que la Lourdeur sur soi est inférieure à 5"
     },
     {
       "id": "limtochess_defense_identity_condition_11005",
@@ -3826,7 +3870,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_11210",
-      "content": "Utiliser une Capacité Défensive si les PV sont à 40% ou moins et que du Festin Sanglant est disponible. Sinon, utiliser une Capacité Défensive à la place de la Capacité 1 si Cœur Malade est inférieur à 3 et que cette unité a 60% de PV ou plus après avoir payé le coût en Saignement"
+      "content": "Utiliser une Capacité Défensive si les PV sont inférieurs à 40% et que du Festin Sanglant est disponible. Sinon, utiliser une Capacité Défensive à la place de la Capacité 1 si Cœur Malade est inférieur à 3 et que cette unité a 60% de PV ou plus après avoir payé le coût en Saignement"
     },
     {
       "id": "limtochess_defense_identity_condition_11214",
@@ -3854,7 +3898,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10811",
-      "content": "Utiliser une Capacité Défensive si un des 2 alliés du Clan Kurokumo avec la Vitesse la plus rapide a 70% de PV ou moins et qu’aucun allié n’a de Bonus de Puissance Défensive"
+      "content": "Utiliser une Capacité Défensive si un des 2 alliés du Clan Kurokumo les plus rapides ont 70% de PV ou moins et n’ont pas de Bonus de Puissance Défensive"
     },
     {
       "id": "limtochess_defense_identity_condition_10815",
@@ -3862,7 +3906,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10911",
-      "content": "Lorsque attaqué, utiliser une Capacité Défensive si un autre allié a 3 Saignement ou plus"
+      "content": "Lorsque ciblé par une attaque, utiliser une Capacité Défensive si un autre allié a 3 Saignement ou plus"
     },
     {
       "id": "limtochess_defense_identity_condition_10917",
@@ -3870,7 +3914,7 @@
     },
     {
       "id": "limtochess_defense_identity_condition_10410",
-      "content": "Lorsque ciblé par une attaque, utiliser une Capacité Défensive si cette unité gagnera moins de 7 Yeux Rouges ou Pénitence que la Riposte de cette unité accordera"
+      "content": "Lorsque ciblé par une attaque, utiliser une Capacité Défensive si cette unité gagnera moins de 7 Yeux Rouges ou Pénitence que sa Riposte accordera"
     },
     {
       "id": "limtochess_defense_identity_condition_11116",
@@ -3946,7 +3990,7 @@
     },
     {
       "id": "limtochess_egoreplace_sync_label",
-      "content": "Tissefilage"
+      "content": "T.Filage"
     },
     {
       "id": "limtochess_report_to_formation_retry",
@@ -4018,7 +4062,7 @@
     },
     {
       "id": "limtochess_packselect_toggle_replace_identity",
-      "content": "Remplacer ID"
+      "content": "Remplacer l’Identité"
     },
     {
       "id": "limtochess_packselect_toggle_replace_ego",
@@ -4089,12 +4133,404 @@
       "content": "[Recommandé : Tranchant · Orgueil]"
     },
     {
+      "id": "limtochess_event_boss_weakness_leruse",
+      "content": "[Recommande : Tranchant · Gourmandise]"
+    },
+    {
+      "id": "limtochess_egoaim_part_hold",
+      "content": "Survolez pour ouvrir la Sélection de Partie"
+    },
+    {
+      "id": "limtochess_egoaim_part_picking",
+      "content": "Sélection de Partie"
+    },
+    {
+      "id": "limtochess_egoaim_part_closing",
+      "content": "Quitter la Sélection de Partie"
+    },
+    {
+      "id": "limtochess_egoaim_part_cancel",
+      "content": "Fermer"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_CLEAR",
+      "content": "Complétions"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BOSS",
+      "content": "Boss"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK",
+      "content": "Composition"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_COMPLETION",
+      "content": "Cohésion"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_DECK_BUILDING",
+      "content": "Fabrication"
+    },
+    {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_HARDSHIP",
+      "content": "Obstacles"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001001",
+      "content": "Complétez l’Affrontement de Boss du Schéma 1"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001002",
+      "content": "Complétez l’Affrontement de Boss du Schéma 2"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 3 {0} fois (cumulable)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001005",
+      "content": "Complétez l’Affrontement de Boss du Schéma 4 {0} fois (cumulable)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001008",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 {0} fois (cumulable)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001012",
+      "content": "Complétez un Affrontement d’Élite {0} fois (cumulable)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401001013",
+      "content": "Complétez un Affrontement de Boss de Schéma {0} fois (cumulable)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002001",
+      "content": "Complétez avec Jun comme Boss Final"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002002",
+      "content": "Vainquez le Boss Final qui apparaît en choisissant “Une musique dérivant de quelque part. Elle a un rythme entraînant.” dans un Évènement de Choix"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002003",
+      "content": "Vainquez le Boss Final qui apparaît en choisissant “L’obscurité se referme sur moi. Mieux vaut sortir mon PDA et regarder l’heure.” dans un Évènement de Choix"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002004",
+      "content": "Vainquez le Boss Final qui apparaît en choisissant “Le bruit de quelque chose qui aboit…” dans un Évènement de Choix"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002005",
+      "content": "Vainquez le Boss Final qui apparaît en choisissant “Trancher le cumulus.” dans un Évènement de Choix"
+    },
+    {
+      "id": "mission_ui_condition_tags_401002006",
+      "content": "Vainquez le Boss Final qui apparaît en choisissant “Suivre la berceuse.” dans un Évènement de Choix"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003001",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Brûlure ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003002",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Saignement ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Tremblement ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003004",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Déchirure ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003005",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Lourdeur ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003006",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Calme ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003007",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs de Mot-Clé de Charge ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003008",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs ou plus ayant 2 Capacités Tranchantes ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003009",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs ou plus ayant 2 Capacités Perçantes ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003010",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs ou plus ayant 2 Capacités Contondantes ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003011",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs “H Corp.” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003012",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs “La Maison d’Araignées” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003013",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs “La Lignée de la Lame” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003014",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs “Sisyphe” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003015",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 4 IDs “La Manchaland” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003016",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 4 IDs “Le Pouce” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003017",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 3 IDs “L’Index” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003018",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs “Le Majeur” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003019",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 4 IDs “L’Annulaire” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003020",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 3 IDs “Bureau de l’Aube” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003021",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 3 IDs “Bureau Fer-de-lance” ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003022",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 {0} fois durant des runs commencées en Équipe Aléatoire"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003025",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec une Équipe Manuelle sans qu’aucune des IDs de Départ n’ait un Coût supérieur à 3"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003026",
+      "content": "Vainquez le Boss du Schéma 5 avec une Fabricaforce inférieure à la Fabricaforce recommandée"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003027",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 à 800 de Fabricaforce ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003028",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 à 1200 de Fabricaforce ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401003029",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 à 1500 de Fabricaforce ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004001",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 4 IDs Surfilage 4 ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004002",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 6 IDs Surfilage 4 ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 7 IDs Surfilage 4 ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401004004",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec 8 IDs Surfilage 4 ou plus dans l’Équipe"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005001",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Yi Sang au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005002",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Faust au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Don Quichotte au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005004",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Ryōshū au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005005",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Meursault au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005006",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Hong Lu au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005007",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Heathcliff au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005008",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Ishmaël au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005009",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Rodion au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005010",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Sinclair au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005011",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Outis au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005012",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Gregor au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006001",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec des Obstacles"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006002",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 en ayant une Déformation du Schéma 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec des Obstacles et en ayant une Déformation du Schéma 5"
+    },
+    {
+      "id": "mission_ui_condition_tags_401006004",
+      "content": "Complétez jusqu’à l’Affrontement de Boss du Schéma 5 sans avoir à Réessayer"
+    },
+    {
       "id": "limtochess_pass_level_up_popup_title",
       "content": "Montée de Niveau du Pass"
     },
     {
       "id": "limtochess_pass_level_up_popup_name",
       "content": "Pass de Schémacraft"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel",
+      "content": "Duel"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_rate",
+      "content": "{0}% de Duel"
+    },
+    {
+      "id": "limtochess_egobar_hint_duel_predicted",
+      "content": "Peut Affronter en Duel"
+    },
+    {
+      "id": "limtochess_egobar_hint_onesided",
+      "content": "Sens U."
+    },
+    {
+      "id": "limtochess_egobar_hint_auto_target",
+      "content": "Auto"
+    },
+    {
+      "id": "limtochess_ink_pass_tab_mission",
+      "content": "Succès"
+    },
+    {
+      "id": "limtochess_egobar_notice_lack_item",
+      "content": "+{1} {0}"
+    },
+    {
+      "id": "limtochess_roominfo_retry_label",
+      "content": "Réessayer"
+    },
+    {
+      "id": "limtochess_roominfo_retry_count",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_grade_badge",
+      "content": "{0}-{1}"
+    },
+    {
+      "id": "limtochess_bossreward_pack_sinner_joined",
+      "content": "Dans l’Équipe"
+    },
+    {
+      "id": "limtochess_ending_skip",
+      "content": "SAUTER"
+    },
+    {
+      "id": "limtochess_rerollrate_title",
+      "content": "Taux de Remélange"
+    },
+    {
+      "id": "limtochess_rerollrate_desc",
+      "content": "Les suivants sont les taux de Remélange d’Identité & d’E.G.O.\nLes taux ont été arrondis au centième ; la somme actuelle de tous les taux est de 100%."
+    },
+    {
+      "id": "limtochess_rerollrate_head_rate",
+      "content": "Taux"
+    },
+    {
+      "id": "limtochess_map_hardship_run_notice",
+      "content": "※ Les Obstacles s’appliqueront à tous les Affrontements dans cette run de Schémacraft."
+    },
+    {
+      "id": "limtochess_map_levelup_title",
+      "content": "MONTÉE DE NIVEAU"
+    },
+    {
+      "id": "limtochess_map_levelup_card_gain",
+      "content": "+{0} Nv"
+    },
+    {
+      "id": "limtochess_rerollrate_head_ego",
+      "content": "Tier d’E.G.O."
+    },
+    {
+      "id": "limtochess_rerollrate_head_cost",
+      "content": "Coût d’Identité"
+    },
+    {
+      "id": "limtochess_report_attempt_no",
+      "content": "N°{0}"
+    },
+    {
+      "id": "limtochess_report_attempt_title",
+      "content": "Réessayer"
+    },
+    {
+      "id": "limtochess_battle_dealmeter_title",
+      "content": "Afficher Barre de Dégâts Infligés"
+    },
+    {
+      "id": "limtochess_battleprep_exit",
+      "content": "Quitter"
+    },
+    {
+      "id": "limtochess_confirm_replace_accept",
+      "content": "Remplacer"
+    },
+    {
+      "id": "limtochess_confirm_replace_decline",
+      "content": "Ne pas remplacer"
+    },
+    {
+      "id": "limtochess_tempt_roll_count",
+      "content": "Jets de Dé"
     }
   ]
 }

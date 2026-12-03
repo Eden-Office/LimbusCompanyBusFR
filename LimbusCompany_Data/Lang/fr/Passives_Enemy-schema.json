@@ -3,13 +3,13 @@
     {
       "id": 600201,
       "name": "Schémacraft",
-      "desc": "Applique l’effet de [PanicChangeLock]\n\nLes PSM ne descendent pas en dessous de 0\n\nDans cet Affrontement, applique les effets suivants à Mine, Patriarche de la Troisème Famille du Clan Kurokumo :\n- <color=#ff6000><mark=#ff000040><b><u>Dans un Duel contre des Capacités E.G.O. Tranchantes, -5 de Puissance de Duel</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Subit +(150 / # de Pièces)% de dégâts de Capacités E.G.O. Tranchantes</u></b></mark></color>",
+      "desc": "Applique l’effet de [PanicChangeLock]\n\nLes PSM ne descendent pas en dessous de -15\nÀ -15 PSM, subit des dégâts de Peine venant de [Sinking] au lieu de perdre des PSM\n\nDans cet Affrontement, applique les effets suivants à Mine, Patriarche de la Troisème Famille du Clan Kurokumo :\n- <color=#ff6000><mark=#ff000040><b><u>Dans un Duel contre des Capacités E.G.O. Tranchantes, -5 de Puissance de Duel</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Subit +(150 / # de Pièces)% de dégâts de Capacités E.G.O. Tranchantes</u></b></mark></color>",
       "flavor": "“Une série de représentations, conçues par des regroupements de schémas. Il y a beaucoup de choses que vous pouvez vivre à travers cet entraînement, alors… bon courage, Manager. Pour toi en particulier, eh bien… Je dois dire que cela te correspond particulièrement bien.”\n\n“Si la Tour Sisyphe tenait encore debout, je me demande, quelle forme votre itération du système aurait prise ?”"
     },
     {
       "id": 600202,
       "name": "Battōjutsu [Kurokumo]",
-      "desc": "Début du Tour 3 : cette unité équipe “Battō Shisei” dans l’un de ses Emplacements de Capacité et l’utilise à répétition durant le tour\n- Audit Début du Tour : gagne (25 + (pourcentage de PV manquants sur soi) / 2)[SharpSensibility] (arrondi à l’inférieur)\n- Durant ledit tour, <color=#ff6000><mark=#ff000040><b><u>lorsque touché par la Capacité E.G.O. d’un Pécheur avec 1 de Poids d’Atq de Base, annule “Battō Shisei”</u></b></mark></color> et active les effets suivants (chaque Capacité ne compte comme ayant touché une fois) :\n  · Met [SharpSensibility] à 0\n  · Gagne +1 à toutes les Ressources E.G.O.\n  · Gagne 5 [Vulnerable] pour le prochain tour ; -5 de Puissance de Duel pour “Kumogiri” et “Déchirure Spatiale”\n- Répète l’effet ci-dessus tous les 2 tours. <color=#ff6000><mark=#ff000040><b><u>Chaque fois que cette unité suit ce comportement, +1 au nombre de touches nécessaires pour annuler “Battō Shisei” (+3 max)</u></b></mark></color>\n\nDébut du Tour : si cette unité avait équipé “Battō Shisei” à la dernière Fin du Tour, utilise “Kumogiri”\n\nLorsque les PV de cette unité tombent à 50% ou moins pour la première fois dans cet Affrontement, termine immédiatement le tour ; puis, s’il y a moins de 5 alliés du “Clan Kurokumo” autres que cette unité et Jun, invoque jusqu’à 5 alliés composés de Femme de Man Experte du Kurokumo et de Femme de Main Fatiguée du Kurokumo.\n(Les unités ci-dessus sont invoquées à 30 PSM)\n\nAprès avoir eu un comportement différent, gagne les effets suivants :\n- Inflige +(pourcentage de PV manquants sur soi)% de dégâts (100% max)\n- Remplace “Kumogiri” par “Déchirure Spatiale”",
+      "desc": "Début du Tour 3 : cette unité équipe “Battō Shisei” dans l’un de ses Emplacements de Capacité et l’utilise à répétition durant le tour\n- Audit Début du Tour : gagne (25 + (pourcentage de PV manquants sur soi) / 2)[SharpSensibility] (arrondi à l’inférieur)\n- Durant ledit tour, <color=#ff6000><mark=#ff000040><b><u>lorsque touché par la Capacité E.G.O. d’un Pécheur avec 1 de Poids d’Atq de Base, annule “Battō Shisei”</u></b></mark></color> et active les effets suivants (chaque Capacité ne compte comme ayant touché une fois) :\n  · Met [SharpSensibility] à 0\n  · Gagne +1 à toutes les Ressources E.G.O.\n  · Gagne 5 [Vulnerable] pour le prochain tour ; -5 de Puissance de Duel pour “Kumogiri” et “Déchirure Spatiale”\n- Répète l’effet ci-dessus tous les 2 tours. <color=#ff6000><mark=#ff000040><b><u>Chaque fois que cette unité suit ce comportement, +1 au nombre de touches nécessaires pour annuler “Battō Shisei” (+3 max)</u></b></mark></color>\n\nDébut du Tour : si cette unité avait équipé “Battō Shisei” à la dernière Fin du Tour, utilise “Kumogiri”\n\nLorsque les PV de cette unité tombent à 50% ou moins pour la première fois dans cet Affrontement, termine immédiatement le tour ; puis, s’il y a moins de 5 alliés du “Clan Kurokumo” autres que cette unité et Jun, invoque jusqu’à 5 alliés composés de Femme de Main Experte du Kurokumo et de Femme de Main Fatiguée du Kurokumo.\n(Les unités ci-dessus sont invoquées à 30 PSM)\n\nAprès avoir eu un comportement différent, gagne les effets suivants :\n- Inflige +(pourcentage de PV manquants sur soi)% de dégâts (100% max)\n- Remplace “Kumogiri” par “Déchirure Spatiale”",
       "summary": "Tous les 2 tours, utilise “Battō Shisei” suivi par “Kumogiri”\nLa Capacité “Battō Shisei” est annulée lorsque touché par des Capacités E.G.O.\nÀ 50% de PV ou moins, invoque des alliés et inflige plus de dégâts",
       "flavor": "Le Clan Kurokumo doit ses techniques signatures de dégainement d’épée à son tout premier Patriarche. Gardez un œil attentif sur le banc de nuages noirs autant que vous le souhaitez, vous ne prédirez jamais où l’attaque foudroyante de l’épée s’abattra, ni quand."
     },
@@ -34,7 +34,7 @@
     {
       "id": 600508,
       "name": "Schémacraft",
-      "desc": "Dans cet Affrontement, applique les effets suivants à Ricardo :\n- +25% de PV max, retire un Seuil de Déséquilibre (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subit +50% de dégâts de Capacités Contondantes (pour les Capacités E.G.O., subit +100% de dégâts à la place)</u></b></mark></color>\n- Les PSM ne descendent pas en dessous de 0\n- +1 de Vitesse Min & Max chaque fois qu’un allié du “Majeur” de cette unité est tué (3 de chaque max)\n- En utilisant la Capacité “Rassemblement”, invoque 2 alliés supplémentaires",
+      "desc": "Dans cet Affrontement, applique les effets suivants à Ricardo :\n- +25% de PV max, retire un Seuil de Déséquilibre (25%)\n- <color=#ff6000><mark=#ff000040><b><u>Subit +50% de dégâts de Capacités Contondantes (pour les Capacités E.G.O., subit +100% de dégâts à la place)</u></b></mark></color>\n- Les PSM ne descendent pas en dessous de -15\n- À -15 PSM, subit des dégâts de Peine venant de [Sinking] au lieu de perdre des PSM\n- +1 de Vitesse Min & Max chaque fois qu’un allié du “Majeur” de cette unité est tué (3 de chaque max)\n- En utilisant la Capacité “Rassemblement”, invoque 2 alliés supplémentaires",
       "flavor": "“Une série de représentations, conçues par des regroupements de schémas. Il y a beaucoup de choses que vous pouvez vivre à travers cet entraînement, alors… bon courage, Manager. Pour toi en particulier, eh bien… Je dois dire que cela te correspond particulièrement bien.”\n\n“Si la Tour Sisyphe tenait encore debout, je me demande, quelle forme votre itération du système aurait prise ?”"
     },
     {
@@ -62,6 +62,38 @@
       "id": 601104,
       "name": "Morceaux Cassés",
       "desc": "Lorsque le Télépole est Déséquilibré ou Brisé, perd tout [DogThunder] ;\nToutes les Capacités Offensives du Chien de Garde des Ruelles seront annulées pour le tour"
+    },
+    {
+      "id": 600101,
+      "name": "Plus vous viderez, plus vous engendrerez.",
+      "desc": "Gagne 1 d’Intensité de [ChargeRouge] tous les 20 de Compte de [ChargeRouge] cumulés que cette unité a consommés dans cet Affrontement\n\nÀ 3/5 d’Intensité de [ChargeRouge] ou plus, toutes les Capacités gagnent +1/+2 de Puissance de Pièce",
+      "summary": "Gagne de la Puissance de Pièce selon l’Intensité de Pulsation"
+    },
+    {
+      "id": 600102,
+      "name": "La Main Enfantant le Berceau",
+      "desc": "Durant certains tours de la Phase 2, fait apparaître 6 Parties Ourlet de Manche Signature Le Rouge et regagne 15 PSM\n- Les Parties Ourlet de Manche apparues gagnent [RougeManagerTentacle]\n- Cette unité ne peut pas être Déséquilibrée tant qu’il reste une Partie Ourlet de Manche\n- Chaque fois qu’une Partie Ourlet de Manche est détruite, gagne 2 ressources E.G.O. aléatoires les moins possédées ; l’unité ayant détruit la Partie regagne 10 PSM\n\n<color=#ff6000><mark=#ff000040><b><u>Si au moins 1 Partie Ourlet de Manche demeure</u></b></mark></color> à la fin du tour de son apparition, utilise “Diriger” au prochain tour\n- Toutes les Parties Ourlet de Manche restantes disparaissent à la fin du tour où cette unité utilise “Diriger”\n\n<color=#ff6000><mark=#ff000040><b><u>Si toutes les Parties Ourlet de Manche sont détruites ou que “Diriger” perd un Duel</u></b></mark></color>, les Emplacements de cette unité sont réduits au prochain tour\n- Si toutes les Parties Ourlet de Manche sont détruites, cette unité gagne 3 [Vulnerable] et 2 [Binding] au prochain tour",
+      "summary": "Utilise “Diriger” au tour suivant si une Partie Ourlet de Manche demeure\nLes Emplacements sont réduits au tour suivant si toutes les Parties Ourlet de Manche sont détruites",
+      "flavor": "J’aime penser qu’une marque est un être vivant. Elle a besoin d’une main nourrissante, de quelqu’un qui en prend soin— D’autant plus <b>aujourd’hui</b>, alors qu’une nouvelle direction s’apprête à émettre son premier souffle."
+    },
+    {
+      "id": 600103,
+      "name": "Avertissement de Changement Saisonnier",
+      "desc": "Début du Tour : durant la Phase 1, <color=#ff6000><mark=#ff000040><b><u>si tout le Personnel de Direction Le Rouge a été vaincu</u></b></mark></color>, les Emplacements de cette unité sont réduits pour le tour et cette unité invoque 3 Personnel de Direction Le Rouge à la Fin du Tour (les unités nouvellement invoquées entrent sur le terrain avec 30 PSM)\n\nSi les PV de cette unité tombent en dessous de 70% pour la première fois dans cet Affrontement, termine immédiatement le tour et entre en Phase 2\n- Tous les Personnel de Direction Le Rouge sur le terrain quitte le champ de bataille\n\nSi les PV de cette unité tombent en dessous de 35% pour la première fois dans la Phase 2, termine immédiatement le tour et fait apparaître 6 Parties Ourlet de Manche Signature le Rouge au prochain tour\n- Cet effet ne s’active pas lors du tour où les Parties Ourlet de Manche Signature Le Rouge sont apparues",
+      "summary": "Les Emplacements sont réduits si tous les Personnel de Direction Le Rouge sont vaincus\nEntre en Phase 2 lorsque les PV tombent en dessous de 70%",
+      "flavor": "Cette saison a tiré sa dernière révérence. Notre nouvelle saison commence maintenant avec un thème de mode d’ébauche."
+    },
+    {
+      "id": 600104,
+      "name": "Schémacraft",
+      "desc": "Applique l’effet de [PanicChangeLock]\n\nLes PSM ne descendent pas en dessous de -15\nÀ -15 PSM, subit des dégâts de Peine venant de [Sinking] au lieu de perdre des PSM\n\nLorsqu’une Partie Ourlet de Manche Signature Le Rouge utilise une Capacité Offensive, regagne 5 PSM",
+      "flavor": "“Une série de représentations, conçues par des regroupements de schémas. Il y a beaucoup de choses que vous pouvez vivre à travers cet entraînement, alors… bon courage, Manager. Pour toi en particulier, eh bien… Je dois dire que cela te correspond particulièrement bien.”\n\n“Si la Tour Sisyphe tenait encore debout, je me demande, quelle forme votre itération du système aurait prise ?”"
+    },
+    {
+      "id": 600301,
+      "name": "La Faucille Cherche la Lenteur",
+      "desc": "Priorise les cibles avec une Vitesse plus lente que soi\n\nÀ l’Usage de Capacité, si la Vitesse de cette unité est plus rapide que celle de la cible, gagne du Niveau Offensif égal à la différence de Vitesse\n\nDébut du Tour : à 2 d’Intensité de [ChargeRouge] ou plus et à 10 de Compte de [ChargeRouge] ou plus, utilise une Capacité puissante",
+      "flavor": "Des prédateurs palpitants poursuivent la proie lente, cherchant à planter leurs crocs dans sa nuque. Leur fatalité est déterminée par l'écart de vitesse."
     }
   ]
 }

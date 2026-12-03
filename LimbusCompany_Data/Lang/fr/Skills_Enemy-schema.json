@@ -478,6 +478,202 @@
           ]
         }
       ]
+    },
+    {
+      "id": 600101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Une Touche Nécessaire",
+          "desc": "[WhenUse] Gagne +5 de Compte de [ChargeRouge]\n[WhenUse] Si la cible a 5 [Laceration] ou plus, +1 de Puissance de Base",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne +5 de Compte de [ChargeRouge]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Oh, pas tout à fait le style que nous désirons.",
+          "desc": "[WhenUse] Gagne +3 de Compte de [ChargeRouge]\n[WhenUse] Si la cible a 5 [Laceration] ou plus, +1 de Puissance de Pièce",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Remarques",
+          "desc": "[WhenUse] +1 de Puissance de Pièce tous les 3 de Compte de [Laceration] sur la cible (2 max)\n[WhenUse] À 10 de Compte de [ChargeRouge] ou plus, consomme 10 de Compte de [ChargeRouge] sur soi pour gagner +1 de Puissance de Pièce ; convertit toutes les Pièces de cette Capacité en [SuperCoin]\n[WhenUse] Gagne +5 de Compte de [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [AttackDown] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Diriger",
+          "desc": "[WhenUse] +2 de Puissance Finale (10 max) et inflige +10% de dégâts (50% max) <color=#ff6000><mark=#ff000040><b><u>par Partie Ourlet de Manche Signature Le Rouge qui n’est pas détruite</u></b></mark></color>\n[WinDuel] Consomme tout le Compte de [ChargeRouge] sur soi et inflige +5% de dégâts par Compte de [ChargeRouge] consommé (100% max)\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Active le [Laceration] sur la cible une fois. La cible perd 1 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Remarques Percutantes",
+          "desc": "[WhenUse] +1 de Puissance de Pièce tous les 3 de Compte de [Laceration] sur la cible (2 max)\n[WhenUse] À 10 de Compte de [ChargeRouge] ou plus, consomme 10 de Compte de [ChargeRouge] sur soi pour gagner +1 de Puissance de Pièce ; convertit toutes les Pièces de cette Capacité en [SuperCoin]\n[WhenUse] Gagne +5 de Compte de [ChargeRouge]\n[WinDuel] Gagne +5 de Compte de [ChargeRouge]",
+          "flavor": "Mais <b>quelle</b> personne censée a considéré que c’était un travail bien fait ? Levez la main ?",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Binding] au prochain tour"
+                },
+                {
+                  "desc": "[OnSucceedAttack] À 10 de Compte de [ChargeRouge] ou plus, consomme 10 de Compte de [ChargeRouge] sur soi pour Réutiliser cette Pièce (une fois par Capacité)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Votre attention, je vous prie ! J’aimerai annoncer l’orientation de marque de Le Rouge à compter d'aujourd’hui.",
+          "desc": "[CantDuel]\n[SupportEnemy]\n\n[WhenUse] Tous les autres alliés gagnent +10 de Compte de [ChargeRouge]",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 600107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Changement d’image",
+          "desc": "[CantDuel]\n[CantIdentify]\n\n[WhenUse] Fin du Tour : tue tous les Personnel de Direction Le Rouge restants et gagne 1 [RougeManagerInterior] par Personnel de Direction Le Rouge tué\n- Gagne 1 Instance supplémentaire de [RougeManagerInterior] tous les 25% de PV actuels restants sur lesdites unités Personnel de Direction Le Rouge (4 max)\n[EndBattle] Invoque 3 Personnel de Direction Le Rouge au prochain tour",
+          "coinlist": [
+            {
+              "coindescs": []
+            }
+          ]
+        }
+      ]
     }
   ]
 }
