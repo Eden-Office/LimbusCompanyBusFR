@@ -2483,7 +2483,7 @@
     {
       "id": "BurstPoison",
       "name": "Ritemort 【Venin】",
-      "desc": "Instance de Base : 5\n- Ritemort\n- En subissant des dégâts de Déchirure suite à une Touche Critique de la cible, perd 1 Instance\n- En perdant des Instances suite à cet effet, gagne 1 Malus de Niveau Offensif et 1 Malus de Niveau Défensif (3 fois par tour)\n- En perdant des Instances suite à cet effet, si l’Instance tombe à 0, subit des dégâts de Gourmandise égaux à l’Intensité de Déchirure sur soi\n- ※ Ne peut pas gagner d’Instances supplémentaires tant que cet effet est déjà actif",
+      "desc": "- Instance de Base : 5\n- Ritemort\n- En subissant des dégâts de Déchirure suite à une Touche Critique de la cible, perd 1 Instance\n- En perdant des Instances suite à cet effet, gagne 1 Malus de Niveau Offensif et 1 Malus de Niveau Défensif (3 fois par tour)\n- En perdant des Instances suite à cet effet, si l’Instance tombe à 0, subit des dégâts de Gourmandise égaux à l’Intensité de Déchirure sur soi\n- ※ Ne peut pas gagner d’Instances supplémentaires tant que cet effet est déjà actif",
       "summary": "",
       "undefined": "-"
     },
@@ -2735,7 +2735,7 @@
     {
       "id": "HeishouComboCountHonglu",
       "name": "Contamination de Bolus Heishou [黑獣丸染]",
-      "desc": "- Instance Max : 11\n- Renforce Le Seigneur d’Hongyuan selon le Heishou avec lequel il a activé un combo\n- Les effets de Contamination de Bolus Heishou peuvent se cumuler entre eux\n\n· Heishou - Adepte Mao Faust : subit -5% de dégâts de Capacités\n· Heishou - Mao Ryōshū : si la Vitesse de cette unité est plus rapide que celle de la cible, inflige +5% de dégâts\n· Heishou - Mao Outis : inflige +1 de Compte de Déchirure En Touche avec des Attaques à Sens Unique (une fois par tour)\n· Heishou - Si Rodion : inflige 1 Déchirure en Touche Critique (3 fois par tour)\n· Heishou - Si Gregor : gagne +1 de Compte de Calme en infligeant des dégâts de Déchirure (une fois par tour)",
+      "desc": "- Instance Max : 11\n- Renforce Le Seigneur d’Hongyuan selon le Heishou avec lequel il a activé un combo",
       "summary": "",
       "undefined": "-"
     },
@@ -4627,8 +4627,104 @@
     {
       "id": "GoldBuffet",
       "name": "Voile Doré",
+      "excludeAutoLink": true,
       "desc": "- Instance max : 1\n- +3 Niveaux Défensifs\n- Fin du Tour : si cette unité a été Déséquilibrée pour la première fois dans cet Affrontement, se remet de Déséquilibre (exclut les Déséquilibres forcés ; une fois par Affrontement)",
       "summary": ""
+    },
+    {
+      "id": "SnakeHeatMeursault",
+      "name": "Vagabombre de la Tête Serpentine [伯巳暗夜]",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 20\n- +1 Niveau Offensif toutes les 10 Instances\n- Peut gagner jusqu’à 10 Instances par tour",
+      "summary": ""
+    },
+    {
+      "id": "SnakePoison",
+      "name": "Venin de Serpent",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 2\n- -1 de Puissance de Duel\n- -1 Niveau Offensif\n- -1 Niveau Défensif\n- Fin du Tour : perd 1 Instance",
+      "summary": ""
+    },
+    {
+      "id": "YesdragonBlood",
+      "name": "Larmes Ensanglantées Ternies",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 10\n- Subit +(Instance)% de dégâts de Capacités de Base infligeant de l’Intensit ou du Compte de Déchirure\n- Fin du Tour : perd 1 Instance",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonHarpoon",
+      "name": "Épieu de Sépulture Florale - Printemps [埋花櫼-春]",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 1\n- Toutes les Pièces de la Capacité Offensive de Base la plus à gauche du Tableau de Bord de cette unité deviennent des Pièces Incassables\n- Début du Tour : gagne 3 Bonus de Niveau Offensif et 3 Malus de Niveau Défensif\n- Expire à la mort ou en Battant en Retraite\n\n- Lorsque cette unité subit des dégâts amenant ses PV en dessous de 1, les PV de cette unité ne tombent pas en dessous de 1 pour le tour et se remet du Déséquilibre causé par les dégâts\n- Pour le reste du tour, cette unité ne peut pas être Déséquilibrée ou vaincue par des dégâts, et utilise la Capacité d’Éveil de l’E.G.O. “Larmes du Sang Terni” à la toute fin de ce tour. Retire Épieu de Sépulture Florale - Printemps lorsque la Capacité se termine\n\n- Lorsque cette unité subit des dégâts amenant ses PV en dessous de 1 à la Fin du Tour, utiliser la Capacité d’Éveil de l’E.G.O. “Larmes du Sang Terni” selon la Vitesse de cette unité au prochain tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhance",
+      "name": "Part du Dragon [龍取]",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 2\n- Subit -5% de dégâts par Instance\n\n- Si cette Identité a les deux Mot-Clés de Trait <Est> et <Ceux Qui Servent>,\n  · Les Capacités Offensives de Base gagnent +1 de Puissance Finale\n  · À 2 Instances, les Capacités Offensives de Base infligent +20% de dégâts\n\n- Si cette Identité a les deux Mot-Clés de Trait <Est> et <Ceux Qui Gouvernent>,\n  · À l’Usage de Capacité Offensive de Base, gagne +1 de Compte de Calme\n  · Les Capacités Offensives de Base gagnent +(Instance) de Puissance Finale\n  · À l’Usage de Capacité 3, +(Instance) de Puissance Finale tous les 2 types d’effet négatif sur la cible principale (4 max)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonEnhanceHead",
+      "name": "Position Solitaire - Seigneur [孑孑單身-君]",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 1\n- Lorsque cette unité subit des dégâts amenant ses PV en dessous de 1, les PV de cette unité ne tombent pas en dessous de 1 pour le tour et se remet du Déséquilibré causé par les dégâts (une fois par Affrontement)\n  · Pour le reste du tour, cette unité ne peut pas être Déséquilibrée ou vaincue par des dégâts ; puis, utilise la Capacité d’Éveil de l’E.G.O. “Larmes du Sang Terni” à la toute fin de ce tour\n  · À la Fin de sa Capacité, regagne 60% de PV, puis gagne Averse Menaçante [積雨]\n  · Pour Hong Lu, s’active par “Larmes du Sang Terni - La Fin” ; puis, à la Fin de sa Capacité, retire Épieu de Sépulture Florale\n  · Pour Sinclair, à la Fin de sa Capacité, retire Refus\n  · Pour Ishmaël, à la Fin de sa Capacité, retire Épieu de Sépulture Florale - Printemps\n  · Si cette unité a Épieu de Sépulture Florale - Printemps ou Épieu de Sépulture Florale, cet effet prévaut.\n  · Les E.G.O. activés par cet effet ne consomment pas de ressources E.G.O.\n\n- Applique les suivants à l’E.G.O. Larmes du Sang Terni\n  · Inflige +30% de dégâts\n  · Avant l’Attaque : inflige +10% de dégâts par Poids d’Atq en excès par rapport au # de cibles réelles (en Affrontements Ciblés, de Parties)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "YesdragonBloodAlly",
+      "name": "Averse Menaçante [積雨]",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 1\n- En Touche de Capacité Offensive de Base, inflige 1 Larmes Ensanglantées Ternies (10 fois par tour)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "DrunkAwakeningAlly",
+      "name": "Éveil Mental [Brume Enivrée]",
+      "excludeAutoLink": true,
+      "desc": "- Les Capacités Offensives de Base infligent +20% de dégâts en Touche Critique contre la cible principale",
+      "summary": "",
+      "undefined": "-",
+      "flavor": "Peu importe combien la boisson fait chanceler le monde, la vue de ma fille chutant à travers les airs… me hante avec une clarté horrifiante."
+    },
+    {
+      "id": "SamjaeGeombeop",
+      "name": "Art de la Lame des Ricochets Effrénés",
+      "excludeAutoLink": true,
+      "desc": "- +2 Niveaux Offensifs\n- Les Capacités de Base infligent +(60 / # de Pièces)% de dégâts (arrondi à l’inférieur)\n- Expire à la Fin du Tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "SipOfAlcoholAlly",
+      "name": "Gorgée (眞)",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 12\n- Lorsque l’Instance de cet effet augmente, gagne + de Compte de Calme\n- Fin du Combat : gagne +(Instance / 2) de Compte de Calme (4 max, arrondi à l’inférieur)\n- Fin du Combat : gagne (Instance / 2) Accélération au prochain tour (3 max, arrondi à l’inférieur)\n- Fin du Tour : regagne 1% de PV par Instance (8% max)",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Paju",
+      "name": "Déverseruine",
+      "excludeAutoLink": true,
+      "desc": "- Subit +10% de dégâts de Déchirure\n- Subit +10% de dégâts d’ID de Déchirure ou d’ID de Calme\n- Expire à la Fin du Tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "Hoegwangbanjo",
+      "name": "Ricochets Effrénés [浪浪]",
+      "excludeAutoLink": true,
+      "desc": "- En utilisant “Repos Torché, Ricochets Effrénés”, les PV de cette unité ne peuvent pas tomber en dessous de 10 avant la Fin de l’Attaque de ladite Capacité",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

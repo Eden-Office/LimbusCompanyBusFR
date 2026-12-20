@@ -499,12 +499,12 @@
     },
     {
       "id": 2060811,
-      "name": "Pleures de Larmes",
+      "name": "Pleures de Larmes [泣淚]",
       "desc": "Si la cible est vaincue après des Capacités Offensives ou de Riposte de cette unité :\n- Gagne 2 [Agility] au prochain tour (une fois par tour)\n- À tous les alliés, incluant cette unité : au prochain tour, applique 1 Bonus de DGTdu Type de Dégât & de l’Affinité de la Capacité utilisée pour activer cet effet (une fois par tour)\n- Inflige 1 [Reduction] à tous les ennemis au prochain tour (une fois par tour)\n\nLorsque cette unité meurt :\n- Applique 1 [ShamrockDamageUp] et [PenetrateDamageUp] à tous les alliés au prochain tour (une fois par tour)\n- Inflige 1 [Reduction] à tous les ennemis au prochain tour (une fois par tour)"
     },
     {
       "id": 2100811,
-      "name": "Pleures de Larmes",
+      "name": "Pleures de Larmes [泣淚]",
       "desc": "- Fin du Tour : si cette unité avait un effet négatif ou a perdu des PV ou PSM, regagne 5 PSM\nSi cette unité ou un allié est vaincu, inflige 1 [Vulnerable] à tous les ennemis au prochain tour (une fois par tour)"
     },
     {
@@ -667,6 +667,24 @@
       "name": "Flamme de la 4ème Allumette",
       "desc": "(3) À la Fin de l’Attaque de la Capacité E.G.O. Flamme de la 4ème Allumette, inflige +1 de Compte de [BurningMatch] à toutes les cibles touchées et inflige aléatoirement 25 d’Intensité de [BurningMatch] entre les cibles touchées (une fois par tour par E.G.O.)",
       "summary": "(3) À la Fin de l’Attaque de la Capacité E.G.O. Flamme de la 4ème Allumette, inflige [BurningMatch] aux cibles touchées"
+    },
+    {
+      "id": 2081111,
+      "name": "Pleures de Larmes [泣淚]",
+      "desc": "[AlwaysUseEGOPassive2081131]\nÀ l’Usage de Capacité de Base, gagne 2 d’Intensité de [Breath] et +2 de Compte de [Breath]\nLorsque cette unité Substitut ou Revient, regagne 15 PSM et gagne 4 d’Intensité de [Breath] et +2 de Compte de [Breath]\nLorsque cette unité entre dans l’Affrontement pour la première fois, 3 Identités <H Corp.> alliées ayant les PSM les plus bas regagnent 15 PSM\n\n[WhenUseEGOPassive]\nSi cette unité est une [PersonalityBreath], gagne +1 de Compte de [Breath] au Début du Tour\nLorsque d’autres alliés Substituent ou Reviennent, applique 4 d’Intensité de [Breath] et +2 de Compte de [Breath]\n- Si lesdits alliés sont des unités <H Corp.>, applique 2 [ParryingResultUp]\n\nEn Touche de Capacité de Base contre une cible ayant [Burst], gagne +1 de Compte de [Breath] (une fois par Capacité)",
+      "summary": "Gagne [Breath]"
+    },
+    {
+      "id": 50009,
+      "name": "Flots Nés des Larmes du Dragon [龍淚成濤]",
+      "desc": "Active les effets suivants selon le nombre d’unité ayant équipé l’E.G.O. “<noparse>Larmes</noparse> du Sang Terni” (inclut les Identités qui ne sont pas sur le terrain)\n\n(2) Le suivant ne s’applique qu’aux Identités ayant le Mot-Clé de Trait <Ceux Qui Gouvernent> ou <Ceux Qui Servent> :\n- Les Capacités de Base gagnent +1 de Puissance de Duel\n- Lorsque les PV de l’Identité concernée tombent au Seuil de Déséquilibre ou sous le Seuil de Déséquilibre, au lieu de devenir Déséquilibrée, elle gagne 1 [YesdragonEnhance] et retire le Seuil de Déséquilibre supérieur à ses PV actuels (une fois par Affrontement ; exclut les Déséquilibres forcés)",
+      "summary": ""
+    },
+    {
+      "id": 50010,
+      "name": "Flots Nés des Larmes du Dragon [龍淚成濤]",
+      "desc": "(3) Les Capacités de Base des Identités <Ceux Qui Gouvernent> et <Ceux Qui Servent> gagnent +1 de Puissance Finale\n\n+1 de plafond de remise de Déséquilibre par Affrontement de la Synergie (2)\n\nLe suivant s’applique à et ne compte que les Identités ayant les Mots-Clés de Trait <Ceux Qui Gouvernent> ou <Ceux Qui Servent> :\nTous les 3 de somme totale de (Déséquilibres empêchés par Synergie (2) + Déséquilibres subis), gagne 1 [YesdragonEnhance] (exclut les Déséquilibres forcés ; inclut les Identités de Renfort)\n\nSi cette Identité a le Mot-Clé de Trait <Est>, Avant l’Attaque de la Capacité E.G.O. “<noparse>Larmes</noparse> du Sang Terni” qu’utilise cette unité, gagne 1 [YesdragonEnhanceHead]",
+      "summary": ""
     }
   ]
 }

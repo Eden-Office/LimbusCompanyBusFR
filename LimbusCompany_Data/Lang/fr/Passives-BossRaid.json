@@ -43,12 +43,12 @@
     {
       "id": 500109,
       "name": "Le Brosser",
-      "desc": "Gagne l’attribut de Panique Fixe\nFin du Tour : si cette unité est en Panique, remet les PSM à 0\n\n<color=#ff6000><mark=#ff000040><b><u>À 50% de PV ou moins, entre dans une nouvelle phase</u></b></mark></color>\n- Retire tous les effets autres que ceux exclusifs à cette unité"
+      "desc": "Gagne l’attribut [PanicChangeLock]\nFin du Tour : si cette unité est en Panique, remet les PSM à 0\n\n<color=#ff6000><mark=#ff000040><b><u>À 50% de PV ou moins, entre dans une nouvelle phase</u></b></mark></color>\n- Retire tous les effets autres que ceux exclusifs à cette unité"
     },
     {
       "id": 500110,
       "name": "Le Brosser",
-      "desc": "Gagne l’attribut de Panique Fixe\nFin du Tour : si cette unité est en Panique, remet les PSM à 0"
+      "desc": "Gagne l’attribut [PanicChangeLock]\nFin du Tour : si cette unité est en Panique, remet les PSM à 0"
     },
     {
       "id": 501401,
@@ -86,7 +86,7 @@
     {
       "id": 501206,
       "name": "Reflépreuve",
-      "desc": "À 10 Clashes ou plus contre le même ennemi, gagne ou perd aléatoirement (Compte de Clash / 10) de Puissance de Duel lors d’un Duel (arrondi à l’inférieur)\n\nPlafond d’Intensité max de [Laceration], de [Burst] et de [Sinking] : 30\nPlafond de Compte max de [Laceration], de [Burst] et de [Sinking] : 10\n\n<color=#ff6000><mark color=#ff000040><b><u>Plafond d’Intensité max de [Combustion] et de [Vibration] : 50\nPlafond de Compte max de [Combustion] et de [Vibration] : 30</color></mark></b></u>",
+      "desc": "À plus de 10 Clashes contre le même ennemi, gagne ou perd aléatoirement (Compte de Clash / 10) de Puissance de Duel lors d’un Duel (arrondi à l’inférieur)\n\nPlafond d’Intensité max de [Laceration], de [Burst] et de [Sinking] : 30\nPlafond de Compte max de [Laceration], de [Burst] et de [Sinking] : 10\n\n<color=#ff6000><mark color=#ff000040><b><u>Plafond d’Intensité max de [Combustion] et de [Vibration] : 50\nPlafond de Compte max de [Combustion] et de [Vibration] : 30</color></mark></b></u>",
       "flavor": ""
     },
     {
@@ -120,7 +120,7 @@
     {
       "id": 501911,
       "name": "Reflépreuve",
-      "desc": "À 10 Clashs ou plus contre le même ennemi, gagne ou perd aléatoirement (Compte de Clash / 10) de Puissance de Duel pendant le Duel (10 max)\n\nPlafond d’Intensité max de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]: 30\nPlafond de Compte max des effets ci-dessus : 10\n\nDébut d’Affrontement de l’Équipe 1 :\n- Cette unité et tous les Pécheurs sur le terrain : met les PSM à 30 (pour les Identités à Pièces Négatives, -30)\n- Gagne +3 Ressources E.G.O. de toutes les Affinités\n\nEn activant les effets Passif de “Étoile Tiantui”,\nTermine le tour et entre en Phase 2 au prochain tour\n- Entrer dans la nouvelle phase ne réinitialise pas les effets sur cette unité\n\nDébut d’Affrontement des Équipes 2 & 3 :\nSelon le pourcentage de PV actuel de cette unité, les effets Passifs ci-dessous sont considérés comme activés dans l’ordre listé\n- Plus de 85% de PV : Tigermark Round[TabExplain] Reload[TabExplain]\n- 85% or lower: Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng\n- 66% ou moins : Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng ; Étoile Tiantui\n- 50% ou moins : Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng ; Étoile Tiantui ; Lei Heng, Étoile Tiantui de l’Auriculaire"
+      "desc": "À plus de 10 Clashs contre le même ennemi, gagne ou perd aléatoirement (Compte de Clash / 10) de Puissance de Duel pendant le Duel (10 max)\n\nPlafond d’Intensité max de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]: 30\nPlafond de Compte max des effets ci-dessus : 10\n\nDébut d’Affrontement de l’Équipe 1 :\n- Cette unité et tous les Pécheurs sur le terrain : met les PSM à 30 (pour les Identités à Pièces Négatives, -30)\n- Gagne +3 Ressources E.G.O. de toutes les Affinités\n\nEn activant les effets Passif de “Étoile Tiantui”,\nTermine le tour et entre en Phase 2 au prochain tour\n- Entrer dans la nouvelle phase ne réinitialise pas les effets sur cette unité\n\nDébut d’Affrontement des Équipes 2 & 3 :\nSelon le pourcentage de PV actuel de cette unité, les effets Passifs ci-dessous sont considérés comme activés dans l’ordre listé\n- Plus de 85% de PV : Tigermark Round[TabExplain] Reload[TabExplain]\n- 85% or lower: Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng\n- 66% ou moins : Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng ; Étoile Tiantui\n- 50% ou moins : Recharge[TabExplain] de Cartouche de Marque du Tigre[TabExplain] ; Lei Heng ; Étoile Tiantui ; Lei Heng, Étoile Tiantui de l’Auriculaire"
     },
     {
       "id": 501901,
@@ -176,6 +176,75 @@
       "id": 502001,
       "name": "Support de la Marque du Tigre Sauvage",
       "desc": "Début du Tour : gagne 3 [Vulnerable]\nFin du Tour : fournit des [BulletPropellantSpecial] à Lei Heng\n\nSi cette unité est tuée, Lei Heng gagne 1 [Vulnerable] au prochain tour"
+    },
+    {
+      "id": 502101,
+      "name": "Pour abattre un serpent, frappez d’abord sa tête.",
+      "desc": "Tous les quelques tours, <color=#ff6000><mark color=#ff000040><b><u>utilise la Capacité “Préparez-vous pour la Chasse au Serpent !”</u></b></mark></color> sur 1 allié <color=#ff6000><mark color=#ff000040><b><u>Meute Heishou - Si</u></b></mark></color> en vie\n\nFin du Tour dudit tour ; si l’<color=#ff6000><mark color=#ff000040><b><u>allié Meute Heishou - Si ciblé est vaincu</u></b></mark></color>, le Vagabond Nocturne gagne 1 [DrunkTeacher]\n- Début du Tour : applique [DrunkTeaching] égal au [DrunkTeacher] de cette unité à chaque Pécheur n’ayant pas [DrunkTeaching]\n\n<color=#ff6000><mark color=#ff000040><b><u>Si l’unité Meute Heishou - Si ciblée par le Vagabond Nocturne n’est pas vaincue, ladite unité utilise la Capacité “Balayage Serpentin” au prochain tour</u></b></mark></color>\n- Fin du Tour : si ladite unité Meute Heishou - Si est Déséquilibrée, elle se remet de Déséquilibre au prochain Début de Tour\n\nÀ 60% de PV ou moins, entre dans une nouvelle Phase\n- Si cette unité est Déséquilibrée, se remet de Déséquilibre\n- [DrunkTeaching] gagné à la Phase 1 est conservé à la phase suivante",
+      "flavor": "Est-ce difficile de vous rappeler votre entraînement en dehors de nos leçons ?"
+    },
+    {
+      "id": 502102,
+      "name": "Rivière de Gouttes Sanglantes (血滴成河)",
+      "desc": "Fin du Tour : s’active si au moins 1 Pécheur a 10 [Laceration] ou plus\n\n- Pour chaque Pécheur ayant [Laceration], consomme 5 de leur Intensité de [Laceration] pour infliger 1 [DrunkBlood] audit Pécheur (3 fois par tour par Pécheur ; ne s’active pas pour les Pécheurs ayant le max de [DrunkBlood] ; s’applique par ordre décroissant d’Intensité de [Laceration])"
+    },
+    {
+      "id": 502103,
+      "name": "Vagabond Nocturne de la Paume Enivrée - Ancien des Dix Lames de l’Est",
+      "desc": "Subit -30% de dégâts de [Combustion], de [Laceration], de [Vibration] et de [Sinking]\n\nLes PSM ne descendent pas en dessous de -15\n\nGagne l’attribut [PanicChangeLock]\nFin du Tour : à moins -15 PSM, fait monter les PSM jusqu’à 45"
+    },
+    {
+      "id": 502104,
+      "name": "Reflépreuve",
+      "desc": "À 10 Clash ou plus contre la même cible, gagne ou perd aléatoirement de la Puissance de Duel égale à (Compte de Clash actuel / 10) (arrondi à l’inférieur)"
+    },
+    {
+      "id": 502201,
+      "name": "S’enrouler dans l’Attente",
+      "desc": "Priorise le Pécheur ayant le moins de PV (si les PV sont égaux entre les Pécheurs, priorise le Pécheur avec la Vitesse la plus rapide)\n\n<color=#ff6000><mark color=#ff000040><b><u>La cible de la Capacité “Préparez-vous pour la Chasse au Serpent !” du Vagabond Nocturne</color></mark></b></u> utilise “Balayage Serpentin” sur les Pécheurs <color=#ff6000><mark color=#ff000040><b><u>au prochain tour</color></mark></b></u>",
+      "flavor": "Le serpent est aux aguets pour l’opportunité de frapper. Il faut trancher sa tête avant que n’arrive l’instant."
+    },
+    {
+      "id": 502202,
+      "name": "Heishou",
+      "desc": "Subit -30% de dégâts de [Combustion], de [Laceration], de [Vibration] et de [Sinking]\n\nGagne l’attribut [PanicChangeLock]\nFin du Tour : si cette unité est Paniquée, remet les PSM à 0"
+    },
+    {
+      "id": 502301,
+      "name": "Rivière de Gouttes Sanglantes (血滴成河)",
+      "desc": "Fin du Tour : s’active si au moins 1 Pécheur a 10 [Laceration] ou plus\n\n- Pour chaque Pécheur ayant [Laceration], consomme 5 de leur Intensité de [Laceration] pour infliger 1 [DrunkBlood] audit Pécheur (3 fois par tour par Pécheur ; ne s’active pas pour les Pécheurs ayant le max de [DrunkBlood] ; s’applique par ordre décroissant d’Intensité de [Laceration])"
+    },
+    {
+      "id": 502302,
+      "name": "Vagabond Nocturne de la Paume Enivrée - Ancien des Dix Lames de l’Est",
+      "desc": "Subit -30% de dégâts de [Combustion], de [Laceration], de [Vibration] et de [Sinking]\n\nLes PSM ne descendent pas en dessous de -15\n\nGagne l’attribut [PanicChangeLock]\nFin du Tour : à moins -15 PSM, fait monter les PSM jusqu’à 45"
+    },
+    {
+      "id": 502303,
+      "name": "Reflépreuve",
+      "desc": "À 10 Clash ou plus contre la même cible, gagne ou perd aléatoirement de la Puissance de Duel égale à (Compte de Clash actuel / 10) (arrondi à l’inférieur)"
+    },
+    {
+      "id": 502304,
+      "name": "Une Bonne Gourde de Vin",
+      "desc": "Début du Tour : au max de [SipOfAlcoholJin], consomme 3 [SipOfAlcoholJin] pour gagner [DrunkAwakeningHard] et <color=#ff6000><mark color=#ff000040><b><u>regagne 10 PSM tous les 10% de PV manquants sur soi</u></b></mark></color>"
+    },
+    {
+      "id": 502305,
+      "name": "Repos Torché, Ricochets Effrénés [醉睡浪浪]",
+      "desc": "Début de l’Affrontement & Transition de Phase : regagne jusqu’à 30 PSM et <color=#ff6000><mark color=#ff000040><b><u>équipe la Capacité “Inclinaison Intoxiquée (醉靠)”</color></mark></b></u>\n\nÀ 0 [DrunkShieldTurn], <color=#ff6000><mark color=#ff000040><b><u>équipe la Capacité “Inclinaison Intoxiquée (醉靠)”</color></mark></b></u>\n- Le Bouclier de cette Capacité <color=#ff6000><mark color=#ff000040><b><u>dure jusqu’à la Fin du Tour après que cette Capacité ait été utilsiée</color></mark></b></u>. S’il reste du Bouclier à la prochaine Fin du Tour, <color=#ff6000><mark color=#ff000040><b><u>cette unité gagne 1 [DrunkIntoxication] et le Bouclier est retiré</color></mark></b></u>\n- Si le Bouclier de cette Capacité est <color=#ff6000><mark color=#ff000040><b><u>entièrement retiré</color></mark></b></u>, <color=#ff6000><mark color=#ff000040><b><u>termine le tour et cette unité gagne 2 [Vulnerable] au prochain tour</color></mark></b></u>\n\nSi le Bouclier est retiré ou brisé, cette unité gagne 3 [DrunkShieldTurn] et 1 [DrunkEmpty] au prochain tour\n\nFin du Tour où cette unité a gagné [DrunkEmpty] : retire [DrunkEmpty] ; puis, au prochain tour, <color=#ff6000><mark color=#ff000040><b><u>fixe la Vitesse de cette unité à 1 et priorise Jia Xichun comme cible de “Véritable Coup Fatal de Décapitation Ultime”</color></mark></b></u>\n- <color=#ff6000><mark color=#ff000040><b><u>Si cette Capacité cible Jia Xichun, la cible ne peut pas être redirigée</color></mark></b></u>",
+      "flavor": "*Glou* Il y a une certaine poésie là-dedans, pour un nom cueilli du ciel !"
+    },
+    {
+      "id": 40004401,
+      "name": "La Hiérarque Familiale",
+      "desc": "Les PSM de cette unité sont fixés à 45\n\n<color=#ff6000><mark color=#ff000040><b><u>Le Vagabond Nocturne ne cible pas cette unité sauf durant certains comportements</u></b></mark></color>",
+      "flavor": "Écoute bien ces derniers conseils, mon élève— ma Dame Hiérarque. Les meneurs d’hommes existent sous plusieurs formes. Certains ne dirigent qu’un petit groupe par le lien de la camaraderie. D’autres rallient les gens autour d’un idéal ou d’un crédo commun. D’autres encore rassemblent ensemble leurs disciples au travers de la foi et de la religion.\n\nPuis, il y a ceux qui doivent supporter plus que quiconque. Ceux-ci sont des dirigeants qui cherchent à apporter l’ordre à travers l’art de gouverner, comme souverain de terre. Ainsi, en tant que Hiérarque Familiale, vous devez vous rappeler ceci : vous serez compté comme ceux qui dirigent."
+    },
+    {
+      "id": 40004402,
+      "name": "Repos Torché, Ricochets Effrénés - Printemps [醉睡浪浪-春]",
+      "desc": "En entrant dans l’Affrontement pour la première fois, cette unité gagne +15 de Vitesse Min & Max et équipe également <color=#ff6000><mark color=#ff000040><b><u>la Capacité “Équilibre des Respirations”</color></mark></b></u>\n\nSi le Vagabond Nocturne a équipé une Capacité qui gagne du <color=#ff6000><mark color=#ff000040><b><u>Bouclier</color></mark></b></u> ou si le Vagabond Nocturne a déjà du <color=#ff6000><mark color=#ff000040><b><u>Bouclier</color></mark></b></u>, équipe <color=#ff6000><mark color=#ff000040><b><u>la Capacité “Brise-posture”</color></mark></b></u>\n\nSi le Vagabond Nocturne <color=#ff6000><mark color=#ff000040><b><u>équipe “Véritable Coup Fatal de Décapitation Ultime”</color></mark></b></u>, fixe la Vitesse de cette unité à 1 et équipe <color=#ff6000><mark color=#ff000040><b><u>“Repos Torché, Ricochets Effrénés”</color></mark></b></u>"
     }
   ]
 }

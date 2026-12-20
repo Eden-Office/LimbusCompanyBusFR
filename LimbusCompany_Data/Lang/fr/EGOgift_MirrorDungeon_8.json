@@ -183,6 +183,109 @@
           "simpleDesc": "Consomme des Ressources E.G.O. pour infliger plus de dégâts avec les Capacités 3 et E.G.O."
         }
       ]
+    },
+    {
+      "id": 9303,
+      "name": "Écaille Inversée : Épieu de Sépulture Florale",
+      "desc": "[Les effets ne s’appliquent qu’à l’Identité Déployée #1]\nDébut de l’Affrontement : gagne 1 [YesDragonGift]\n\nInflige +1% de dégâts par 1% de PV manquants sur soi\n\nLorsque cette Identité subit des dégâts amenant ses PV à 0, les dégâts ne descendent pas en dessous de 1 pour le reste du tour, elle se remet du Déséquilibre causé par les dégâts et gagne du Bouclier égal à 50% de ses PV max (une fois par Affrontement ; exclut les Déséquilibres forcés)\n- Le Bouclier gagné avec cet effet n’expire pas à la Fin du Tour\n- Lorsque cet effet s’active, [YesDragonGift] expire\n\nDébut du Tour : si l’Identité affectée est le Seigneur d’Hongyuan Hong Lu, applique 1 [YesDragonHostility] (une fois par tour)\n\nLorsqu’une Identité ayant [YesDragonHostility] est touchée par un ennemi, [YesDragonHostility] expire ; puis, toutes les Capacités alliées gagnent +2 de Puissance Finale et infligent +20% de dégâts pour le reste du tour",
+      "simpleDesc": [
+        {
+          "abilityID": 9303,
+          "simpleDesc": "Gagne [YesDragonGift]"
+        },
+        {
+          "abilityID": 93031,
+          "simpleDesc": "Inflige plus de dégâts selon les PV manquants sur soi"
+        },
+        {
+          "abilityID": 93032,
+          "simpleDesc": "Les PV ne descendent pas en dessous de 1 ; gagne du Bouclier"
+        },
+        {
+          "abilityID": 93033,
+          "simpleDesc": "Le Seigneur d’Hongyuan Hong Lu gagne [YesDragonHostility]"
+        },
+        {
+          "abilityID": 93034,
+          "simpleDesc": "Toutes les Capacités alliées gagnent de la Puissance Finale et infligent plus de dégâts"
+        }
+      ]
+    },
+    {
+      "id": 9304,
+      "name": "Ciseaux de Sécurité",
+      "desc": "Lorsque l’allié avec l’Ordre de Déploiement le plus tôt au Début du Tour fissure sa Pièce dans un Duel, la Capacité gagne +2 de Puissance de Duel par Pièce cassée (10 max)\n\nL’allié avec l’Ordre de Déploiement le plus tôt au Début du Tour : au Début de l’Attaque de Pièce Incassable Fissurée, +2 de Puissance Finale et inflige +50% de dégâts",
+      "simpleDesc": [
+        {
+          "abilityID": 9304,
+          "simpleDesc": "Gagne de la Puissance de Duel selon les Pièces cassées"
+        },
+        {
+          "abilityID": 93041,
+          "simpleDesc": "Les Pièces Incassables Fissurées gagnent de la Puissance Finale et infligent plus de dégâts"
+        }
+      ]
+    },
+    {
+      "id": 9305,
+      "name": "Katanakake Non Chargé",
+      "desc": "Début du Tour : s’active lorsqu’il y a 5 Identités “La Maison d’Araignées” ou plus (compte toutes les Identités dans l’Équipe)\n\nLes alliés infligent +20% de dégâts Tranchants\n\nUnités de “La Maison d’Araignées” :\n- +1 de Puissance de Duel de Capacité 1\n- +1 de Puissance de Base de Capacité 2\n- +(3 / # de Pièces) de Puissance de Pièce de Capacité 3 (1 min, arrondi à l’inférieur)\n\n[Effets exclusifs de La Maison d’Araignées : Apprenti]\nLorsque le Garde-père d’un Apprenti est dans l’Équipe : la Capacité 3 gagne +2 de Puissance Finale et inflige +20% de dégâts (s’active même lorsque le Garde-père est vaincu ; exclut les Capacités E.G.O.)\n\n[Effets exclusifs de La Maison d’Araignées : Garde-père]\nLorsque l’Apprenti d’un Garde-père est dans l’Équipe : la Capacité 3 inflige +40% de dégâts (s’active même lorsque l’Apprenti est vaincu ; exclut les Capacités E.G.O.)\n\n[Effets exclusifs de la Lame de la Maison d’Araignées Ryōshū]\nS’il n’y a aucun allié en vie, les Capacités infligent +40% de dégâts\nEn Touche de Pièce finale en utilisant <noparse>Déchirure</noparse> Spatiale - Résidu [空間斬 - 殘], inflige des dégâts Tranchants égaux à 40% des dégâts finaux de la Pièce",
+      "simpleDesc": [
+        {
+          "abilityID": 9305,
+          "simpleDesc": "Les alliés infligent plus de dégâts Tranchants"
+        },
+        {
+          "abilityID": 93051,
+          "simpleDesc": "Les Capacités 1, 2 et 3 gagnent de la Puissance"
+        },
+        {
+          "abilityID": 93055,
+          "simpleDesc": "La Capacité 3 gagne de la Puissance Finale et inflige plus de dégâts"
+        },
+        {
+          "abilityID": 93052,
+          "simpleDesc": "La Capacité 3 inflige plus de dégâts"
+        },
+        {
+          "abilityID": 93053,
+          "simpleDesc": "Les Capacités infligent plus de dégâts"
+        },
+        {
+          "abilityID": 93054,
+          "simpleDesc": "Inflige des dégâts Tranchants selon les dégâts finaux"
+        }
+      ]
+    },
+    {
+      "id": 9306,
+      "name": "DispositifDeRécompenseCycliqueAléatoire",
+      "desc": "Début du Tour : gagne (Compte de Tour Actuel + Compte d’Étage) [RailWayTwoGift]\n- [RailWayTwoGift] donne aléatoirement l’un des effets suivants (15 fois max) :\n  · Inflige +10% de dégâts de Colère\n  · Inflige +10% de dégâts de Luxure\n  · Inflige +10% de dégâts de Paresse\n  · Inflige +10% de dégâts de Gourmandise\n  · Inflige +10% de dégâts de Peine\n  · Inflige +10% de dégâts d’Orgueil\n  · Inflige +10% de dégâts d’Envie",
+      "simpleDesc": [
+        {
+          "abilityID": 9306,
+          "simpleDesc": "Gagne [RailWayTwoGift]"
+        }
+      ]
+    },
+    {
+      "id": 9307,
+      "name": "L’Œuf d’une Anomalie ayant Éparpillé des Pétales Roses",
+      "desc": "Lorsque l’allié avec l’Ordre de Déploiement le plus tôt touche un ennemi, si aucune cible n’a [AlriuneGift], inflige [AlriuneGift] à la cible de ladite attaque (une fois par tour ; en Affrontement Ciblé, la Partie)\n- Les Capacités Offensives de Base dudit allié gagnent +1 de Puissance Finale et infligent +10% de dégâts aux cibles ayant [AlriuneGift]\n- Lorsqu’une cible ayant [AlriuneGift] est vaincue, retire [AlriuneGift] et inflige 1~500 dégâts de Gourmandise 3 fois à 1 ennemi aléatoire (une fois par tour ; en Affrontement Ciblé, s’active aussi lorsque la Partie est détruite ou séparée)",
+      "simpleDesc": [
+        {
+          "abilityID": 9307,
+          "simpleDesc": "Inflige [AlriuneGift]"
+        },
+        {
+          "abilityID": 93071,
+          "simpleDesc": "Gagne de la Puissance Finale et inflige plus de dégâts"
+        },
+        {
+          "abilityID": 93072,
+          "simpleDesc": "Inflige des dégâts de Gourmandise à un ennemi aléatoire"
+        }
+      ]
     }
   ]
 }

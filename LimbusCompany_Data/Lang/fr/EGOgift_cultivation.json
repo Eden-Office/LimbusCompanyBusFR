@@ -33,7 +33,7 @@
     {
       "id": 9821,
       "name": "Tissu Rouge qui Ferme le Cœur",
-      "desc": "[Les effets ne s’appliquent qu’à l’Identité Déployée #1]\n\nLorsque d’autres alliés utilise une Attaque à Sens Unique pour toucher un ennemi, gagne 1 [AttackUp] au prochain tour (ils ne peuvent activer cet effet qu’une fois par tour par Identité ; l’effet lui-même s’active jusqu’à 6 fois par tour)\n\nLorsque d’autres alliés [RetreatForCommon], gagne 1 [SlashResultUp] et 1 [SlashDamageUp] au prochain tour (une fois par tour)\n\nLorsque toutes les conditions ci-dessus sont remplies, gagne 1 [ResultEnhancement] au prochain tour (une fois par tour)",
+      "desc": "[Les effets ne s’appliquent qu’à l’Identité Déployée #1]\n\nLorsque d’autres alliés utilise une Attaque à Sens Unique pour toucher un ennemi, gagne 1 [AttackUp] au prochain tour (ils ne peuvent activer cet effet qu’une fois par tour par Identité ; l’effet lui-même s’active jusqu’à 6 fois par tour)\n\nLorsque d’autres alliés [RetreatForCommon], gagne 1 [SlashResultUp] et 1 [SlashDamageUp] au prochain tour (une fois par tour)\n\nLorsque toutes les conditions ci-dessus sont remplies, gagne 1 [ResultEnhancement] au prochain tour (une fois par tour)\n\n[Effet Exclusif du Seigneur d’Hongyuan Hong Lu]\nLes Capacités de Base gagnent +1 de Puissance de Pièce et +2 de Puissance de Base\n\nLes Capacités de Base gagnent +1 de Puissance Finale tous les 3 [HeishouSynergy] (3 max)\n\nGagne du Niveau Offensif au prochain Début de Tour égal au nombre de Capacités utilisées par des Identités “Meute Heishou” ce tour",
       "simpleDesc": [
         {
           "abilityID": 9821,
@@ -85,11 +85,19 @@
     {
       "id": 9825,
       "name": "Polissage : Couper, Limer, Graver, Polir",
-      "desc": "[Les effets ne s’appliquent qu’à l’Identité Déployée #6]\n\nEn utilisant une Capacité Offensive (inclut les Capacités E.G.O.) qui inflige de l’Intensité ou du Compte de [Burst] pour gagner un clash, regagne 20 PV, gagne 3 [AttackUp] et 3 [DefenseUp] au prochain tour (une fois par tour)\n- Si cette unité est un Candidat Hiérarque Familial : applique 1 [Agility], 1 [Protection] et 3 [AttackUp] à tous les alliés, cette unité inclut",
+      "desc": "[Les effets ne s’appliquent qu’à l’Identité Déployée #6]\n\nEn utilisant une Capacité Offensive (inclut les Capacités E.G.O.) qui inflige de l’Intensité ou du Compte de [Burst] pour gagner un clash, regagne 20 PV, gagne 3 [AttackUp] et 3 [DefenseUp] au prochain tour (une fois par tour)\n- Si cette unité est un Candidat Hiérarque Familial : applique 1 [Agility], 1 [Protection] et 3 [AttackUp] à tous les alliés, cette unité inclut\n\n[Effet Exclusif de Candidate Hiérarque Familial Ishmaël]\nEn Touche de Pièce de Capacité de Base, inflige +2 de Compte parmi [Combustion], [Laceration], [Vibration] et [Sinking] (choisi aléatoirement ; 2 fois par Capacité par tour)\n\nEn utilisant “Coup Carmin - Lanceur [始]” contre l’ennemi, inflige 1 [HitResistDown] et 2 [SlashResistDown]",
       "simpleDesc": [
         {
           "abilityID": 9825,
           "simpleDesc": "Gagne du Bonus de Niveau Offensif, Bonus de Niveau Défensif et regagne des PV. Si cette unité est un Candidat Hiérarque Familial, applique également Accélération, Protection et Bonus de Niveau Offensif à tous les alliés au prochain"
+        },
+        {
+          "abilityID": 98251,
+          "simpleDesc": "Inflige du Compte parmi [Combustion], [Laceration], [Vibration] et [Sinking] (choisi aléatoirement)"
+        },
+        {
+          "abilityID": 98252,
+          "simpleDesc": "Inflige [HitResistDown] et [SlashResistDown]"
         }
       ]
     },

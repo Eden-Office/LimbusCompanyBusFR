@@ -28,6 +28,219 @@
       "id": 156404,
       "name": "Le Combat Continue",
       "desc": "Commence cet Affrontement avec 45 PSM"
+    },
+    {
+      "id": 160301,
+      "name": "Observation",
+      "desc": "En entrant dans l’Affrontement pour la première fois, applique 1 [ObservedPerson] à tous les ennemis ; puis, gagne de l’Intensité et du Compte de [Breath] égaux au nombre d’unité ayant [ObservedPerson]\n\nDébut du Tour : applique 1 [ObservedPerson] aux cibles sans [ObservedPerson]\n\nTous les 10 [ObservedPerson] sur la cible, inflige +1 d’Intensité et de Compte de [Vibration] supplémentaire avec les Capacités de cette unité (3 max)"
+    },
+    {
+      "id": 160302,
+      "name": "Adaptation",
+      "desc": "Gagne 1 d’Intensité de [Breath] chaque fois que cette unité inflige des dégâts avec des effets de Capacité Offensive (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne 1 d’Intensité de [Breath] supplémentaire à chaque touche\n\nGagne +1 de Compte de [Breath] chaque fois que cette unité subit des dégâts d’effet de Capacités Offensives d’un Pécheur (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne +1 de Compte de [Breath] supplémentaire à chaque touche reçue\n\n<color=#ff9000><mark=#ff000040><b><u>Début du Tour : inflige 3 [ResultReduction] et 5 [ObservedPerson] au Pécheur ayant infligé le plus de dégâts à cette unité au tour précédent\n- Si la cible a 30 [ObservedPerson], inflige 5 [ResultReduction] à la place</u></b></mark></color>"
+    },
+    {
+      "id": 160303,
+      "name": "Mécanisme de Défense",
+      "desc": "Début du Tour : <color=#ff9000><mark=#ff000040><b><u>gagne du Bouclier égal à 30% des PV manquants (les PV de Bouclier ne peuvent pas excéder 25% des PV max)</u></b></mark></color>\n- Si cette unité a [Combustion], perd (Compte de [Combustion] * 1.5)% de PV de Bouclier\n- Le Bouclier subit +100% de dégâts d’effets de [Burst]\n\nFin du Tour : si le Bouclier gagné grâce à cet effet est détruit, pour le reste de cet Affrontement, gagne 1 [DefenseDown] au Début du Tour pour chaque instance où le Bouclier a été détruit (5 max)"
+    },
+    {
+      "id": 160304,
+      "name": "Biais de Confirmation",
+      "desc": "Fin du Tour : <color=#ff9000><mark=#ff000040><b><u>siphonne 10 PSM aux Pécheurs</u></b></mark></color> (3 Pécheurs max par ordre décroissant de PSM ; ne s’applique pas cumulativement sur la même cible)\n(Ne s’active pas si Hohenheim est Paniqué)\n\n<color=#ff9000><mark=#ff000040><b><u>Les PSM de cette unité ne descendent pas en dessous de 15</u></b></mark></color>"
+    },
+    {
+      "id": 160305,
+      "name": "Établissement d’Hypothèse",
+      "desc": "Au Tour 3 : gagne un nouveau comportement et se prépare à utiliser une Capacité puissante.\nAprès la fin du Tour 3 : l’effet ci-dessus s’active lorsque cette unité a 30 de Compte de [Breath] ou plus à la Fin du Tour\n\nSi cette unité n’a pas subi de dégâts de PV durant la période de préparation de la Capacité puissante, améliore grandement la Capacité (ne compte pas les dégâts subis par les PV de Bouclier)"
+    },
+    {
+      "id": 160306,
+      "name": "Mésadaptation",
+      "desc": "Lorsque affaibli suite à un Événement de Choix, ce Passif remplace 「Adaptation」\n\nGagne 1 d’Intensité de [Breath] chaque fois que cette unité inflige des dégâts avec des effets de Capacité Offensive (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne 1 d’Intensité de [Breath] supplémentaire à chaque touche ; cependant, réduit le [ObservedPerson] de la cible de 3\n\nGagne +1 de Compte de [Breath] chaque fois que cette unité subit des dégâts d’effet de Capacités Offensives d’un Pécheur (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne +1 de Compte de [Breath] supplémentaire à chaque touche reçue ; cependant, réduit le [ObservedPerson] de la cible de 3\n\nLes dégâts de Touche Critique n’augmentent et ne diminuent pas"
+    },
+    {
+      "id": 160307,
+      "name": "Mécanisme de Défense Inadéquat",
+      "desc": "Lorsque affaibli suite à un Événement de Choix, ce Passif remplace 「Mécanisme de Défense」\n\nDébut du Tour : gagne du Bouclier égal à 15% des PV manquants (PV de Bouclier ne peuvent pas excéder 5% des PV max)\n- Si cette unité a [Combustion], perd (Compte de [Combustion] * 2)% de PV de Bouclier\n- Le Bouclier subit +150% de dégâts d’effets de [Burst]\n\nFin du Tour : si le Bouclier gagné grâce à cet effet est détruit, pour le reste de cet Affrontement, gagne 2 [DefenseDown] au Début du Tour pour chaque instance où le Bouclier a été détruit (10 max)"
+    },
+    {
+      "id": 160308,
+      "name": "Doute de Soi",
+      "desc": "Lorsque affaibli suite à un Événement de Choix, ce Passif remplace 「Biais de Confirmation」\n\nDébut du Tour : <color=#ff9000><mark=#ff000040><b><u>gagne 3 [Vulnerable]</u></b></mark></color> et perd 15 PSM\nFin du Tour : siphonne 5 PSM aux cibles ayant plus de PSM que cette unité (3 cibles max ; par ordre décroissant de PSM ; ne s’applique pas cumulativement sur la même cible)\n(Ne s’active pas si Hohenheim est Paniqué)"
+    },
+    {
+      "id": 160309,
+      "name": "Adaptation",
+      "desc": "Gagne 1 d’Intensité de [Breath] chaque fois que cette unité inflige des dégâts avec des effets de Capacité Offensive (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne 1 d’Intensité de [Breath] supplémentaire à chaque touche\n\nGagne +1 de Compte de [Breath] chaque fois que cette unité subit des dégâts d’effet de Capacités Offensives d’un Pécheur (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne +1 de Compte de [Breath] supplémentaire à chaque touche reçue\n\n<color=#ff9000><mark=#ff000040><b><u>Début du Tour : inflige 3 [ResultReduction] et 5 [ObservedPerson] au Pécheur ayant infligé le plus de dégâts à cette unité au tour précédent\n- Si la cible a 30 [ObservedPerson], inflige 5 [ResultReduction] à la place</u></b></mark></color>"
+    },
+    {
+      "id": 160310,
+      "name": "Mécanisme de Défense",
+      "desc": "Début du Tour : <color=#ff9000><mark=#ff000040><b><u>gagne du Bouclier égal à 30% des PV manquants (les PV de Bouclier ne peuvent pas excéder 25% des PV max)</u></b></mark></color>\n- Si cette unité a [Combustion], perd (Compte de [Combustion] * 1.5)% de PV de Bouclier\n- Le Bouclier subit +100% de dégâts d’effets de [Burst]\n\nFin du Tour : si le Bouclier gagné grâce à cet effet est détruit, pour le reste de cet Affrontement, gagne 1 [DefenseDown] au Début du Tour pour chaque instance où le Bouclier a été détruit (5 max)"
+    },
+    {
+      "id": 160311,
+      "name": "Mésadaptation",
+      "desc": "Lorsque affaibli suite à un Événement de Choix, ce Passif remplace 「Adaptation」\n\nGagne 1 d’Intensité de [Breath] chaque fois que cette unité inflige des dégâts avec des effets de Capacité Offensive (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne 1 d’Intensité de [Breath] supplémentaire à chaque touche ; cependant, réduit le [ObservedPerson] de la cible de 3\n\nGagne +1 de Compte de [Breath] chaque fois que cette unité subit des dégâts d’effet de Capacités Offensives d’un Pécheur (15 par tour)\n- Si la cible a 15 [ObservedPerson] ou plus, gagne +1 de Compte de [Breath] supplémentaire à chaque touche reçue ; cependant, réduit le [ObservedPerson] de la cible de 3\n\nLes dégâts de Touche Critique n’augmentent et ne diminuent pas"
+    },
+    {
+      "id": 160312,
+      "name": "Panique Fixe",
+      "desc": "Applique l’effet [PanicChangeLock]\nFin du Tour : si cette unité est en Panique, remet ses PSM à 45"
+    },
+    {
+      "id": 160601,
+      "name": "Jouons À Chat ! J’Arrive !",
+      "desc": "Début du Tour : s’il n’y a pas de [TagGameBuff] sur le terrain, 1/2/3 Peccatulum Invidiae gagnent 3 [TagGameBuff] selon la priorité suivante (le nombre d’unité recevant cet effet augmente chaque fois que cet effet s’active ; l’application de l’effet est aléatoire selon la priorité) :\n  • 1ère Priorité : Meursault, Don Quichotte, Sinclair\n  • 2ème Priorité : Heathcliff, Ishmaël\n  • 3ème Priorité : Outis\n\n<color=#ff9000><mark=#ff000040><b><u>Si l’effet [TagGameBuff] expire pendant que le Peccatulum Invidiae ayant l’effet [TagGameBuff] est vivant,</u></b></mark></color> active les effets suivants :\n- Tous les Pécheurs subissent des dégâts fixes égaux à 40% de PV chacun (peuvent être tués ou Déséquilibrés par cet effet)\n- Réduit les PSM à -45 d’un Pécheur aléatoire pouvant entrer en <noparse>Érosion E.G.O.</noparse> ou en Panique\n\nSi le Peccatulum Invidiae ayant l’effet [TagGameBuff] est tué par un Pécheur, ledit Pécheur gagne 1 [ResultEnhancement] pour le reste de cet Affrontement (une fois par Capacité ; cet effet peut être gagné cumulativement)"
+    },
+    {
+      "id": 160602,
+      "name": "Tu Veux Jouer ? Tu Veux Jouer ? Tu Veux Jouer ?",
+      "desc": "Fin du Tour : si cette unité est le seul allié en vie, ou si le Noyau est à 50% de PV ou moins, utilise “Jouons Ensemble Pour Toujours ! ~” au prochain tour (une fois par Affrontement)"
+    },
+    {
+      "id": 160603,
+      "name": "Fini la Récré",
+      "desc": "Début du Tour : la Partie “Peluche” <color=#ff9000><mark=#ff000040><b><u>gagne de la [Protection] égale au nombre de Peccatulum Invidiae autre que cette unité</u></b></mark></color>\n\nLorsque la Partie “Peluche” est détruite, Tu Veux Jouer ? et ses alliés restants sont tués"
+    },
+    {
+      "id": 160604,
+      "name": "Peluche d’Attachement",
+      "desc": "<color=#ff9000><mark=#ff000040><b><u>Les dégâts de PV subis par le Noyau sont fixés à 0</u></b></mark></color>"
+    },
+    {
+      "id": 160701,
+      "name": "Puissance Réprimée",
+      "desc": "En entrant dans l’Affrontement, gagne [MiddleFingerLeashBuff]"
+    },
+    {
+      "id": 162101,
+      "name": "Vie Pendue à un Épieu [一櫼之命]",
+      "desc": "Début de l’Affrontement : gagne 3 [YesdragonSelfRefraction]\nFin du Tour : gagne 1 [YesdragonSelfRefraction] au prochain tour\nGagne +1 [YesdragonSelfRefraction] supplémentaire avec cet effet chaque fois que le Passif “Colère Tonitruante” s’active"
+    },
+    {
+      "id": 162102,
+      "name": "Colère Tonitruante [震怒]",
+      "desc": "La Partie Écaille Inversée ne subit des dégâts que des Capacités dont elle est la cible principale ; ne subit pas de dégâts d’autres sources\nLorsque la Partie Écaille Inversée est touchée, retire la Partie Écaille Inversée des Emplacements de Capacité au prochain tour ; gagne 1 [AttackUp] et 1 [DefenseDown] par Instance de [YesdragonSelfRefraction] consommées par la Capacité “Colère de l’Écaille Inversée”"
+    },
+    {
+      "id": 162104,
+      "name": "Écaille du Dragon",
+      "desc": "Non affecté par [Agility] et [Binding]\nSubit -50% de dégâts de PV de [Combustion], [Laceration], [Vibration], [Burst] et [Sinking] ; -50% de Seuil de Déséquilibre augmenté par [Vibration]"
+    },
+    {
+      "id": 162105,
+      "name": "Les Cieux Inatteignables",
+      "desc": "Début de l’Affrontement : la Partie Tête gagne du Bouclier égal à 100% des PV max de cette unité\nNe perd pas de Bouclier à la Fin du Tour\nLorsque le Bouclier est brisé, entre dans une nouvelle phase"
+    },
+    {
+      "id": 162201,
+      "name": "Corps Terni",
+      "desc": "Toutes les Parties deviennent Brisables et Inséparables\nLes Parties Brisées se régénèrent dans 3 tours avec 30% de PV"
+    },
+    {
+      "id": 162202,
+      "name": "Vie Pendue à un Épieu [一櫼之命]",
+      "desc": "Ne peut pas être tué tant que la Partie <noparse>Épieu de Sépulture Florale</noparse> n’est pas brisée"
+    },
+    {
+      "id": 162203,
+      "name": "Écaille Brisée",
+      "desc": "Lorsque la Partie Écaille Inversée est brisée, le Passif “Colère Tonitruante” ne s’active pas et toutes les Parties gagnent 6 [DefenseDown]\nTant que la Partie Écaille Inversée est brisée, toutes les Parties gagnent 3 [AttackUp] et 6 [DefenseDown] au Début du Tour"
+    },
+    {
+      "id": 162204,
+      "name": "Crâne Brisé",
+      "desc": "Tant que la Partie Tête est brisée, toutes les Parties gagnent 2 [Vulnerable] à chaque tour"
+    },
+    {
+      "id": 162207,
+      "name": "Efflorescence de Sépulture Florale Jaillissante [梅花滿開]",
+      "desc": "Début de l’Affrontement : gagne 3 [YesdragonSelfRefraction]\nFin du Tour : gagne 1 [YesdragonSelfRefraction] au prochain tour\nGagne +1 [YesdragonSelfRefraction] supplémentaire avec cet effet chaque fois que le Passif “Colère Tonitruante” s’active\n- Lorsque l’Écaille Inversée se régénère, réinitialise le gain augmenté de [YesdragonSelfRefraction]"
+    },
+    {
+      "id": 162208,
+      "name": "Colère Tonitruante [震怒]",
+      "desc": "La Partie Écaille Inversée ne subit des dégâts que des Capacités dont elle est la cible principale ; ne subit pas de dégâts d’autres sources\nLorsque la Partie Écaille Inversée est touchée, retire la Partie Écaille Inversée des Emplacements de Capacité au prochain tour ; gagne 1 [AttackUp] et 1 [DefenseDown] par Instance de [YesdragonSelfRefraction] consommées par la Capacité “Colère de l’Écaille Inversée”"
+    },
+    {
+      "id": 162301,
+      "name": "Veine du Dragon [龍脈]",
+      "desc": "Début du Tour : gagne du Bouclier égal à 300% des PV max du Noyau\n- Cet effet ne se déclenche pas lorsque des Capacités Offensives sont équipées\nDébut du Tour : lorsque Déséquilibré, se remet de Déséquilibre"
+    },
+    {
+      "id": 162302,
+      "name": "Veine Saignante du Dragon",
+      "desc": "Lorsque touché, applique [YesdragonPower] à l’attaquant au prochain tour\n\nÀ la mort, applique immédiatement [YesdragonPower] à tous les Pécheurs"
+    },
+    {
+      "id": 162303,
+      "name": "Un Dernier Rayonnement [回光返照]",
+      "desc": "Lorsque cette unité subit des dégâts qui amènent ses PV à 0, les PV de cette unité ne descendent pas en dessous de 1 pour ce tour ; se remet du Déséquilibre causé par les dégâts\nPour le reste de ce tour, cette unité ne peut pas être Déséquilibrée ou tuée suite à des dégâts ; puis, utilise “Empale le Soi, Impureté[TabExplain] à Purger” à la toute fin de ce tour"
+    },
+    {
+      "id": 162304,
+      "name": "Énergie Noble",
+      "desc": "Cette unité ne peut pas être sujette à des effets de soin ou de Défense[TabExplain] d’Assistance\nNe peut subir des dégâts que des Capacités dont cette unité est la cible principale ; ne peut pas subir de dégâts d’autres sources"
+    },
+    {
+      "id": 162306,
+      "name": "Émergence Réfractée",
+      "desc": "Ne peut pas Battre en Retraite"
+    },
+    {
+      "id": 162401,
+      "name": "Retour à l’Origine [物歸原主]",
+      "desc": "Lorsque touché par la Capacité “Chute Orageuse” de Yinglong, meurt instantanément et applique 1 [YesdragonSelfRefraction] à Yinglong"
+    },
+    {
+      "id": 163501,
+      "name": "Une Poupée Moulée dans l’Argile",
+      "desc": "Début de l’Affrontement : regagne tous ses PV\n\nLe Noyau et la Partie ne subissent pas de dégâts de [Combustion] et de [Laceration]",
+      "flavor": "Cette peau de porcelaine provient de l’argile."
+    },
+    {
+      "id": 163502,
+      "name": "Fleur Éternelle",
+      "desc": "Début de l’Affrontement : gagne 1 [AlriunePetal]\n\nSi cette unité devient Déséquilibrée,\n- Gagne 2 [Vulnerable] au prochain tour\n- Rend 20 PSM aux Pécheurs et Unités d’Assistance\n- Début du Tour : si cette unité s’est remise de Déséquilibre, remet les [AlriunePetal] à 1\n\nDébut du Tour : si aucun ennemi possède [FlowerLaurelWreathMirror], <color=#ff6000><mark color=#ff000040><b><u>équipe la Capacité “Couronne de Lauriers Fragrante”</color></mark></b></u>\n- Équipe ladite Capacité au prochain tour si cette unité a équipé “Portant l’espoir de redevenir poussière…” ce tour\n\n<color=#ff6000><mark color=#ff000040><b><u>Subit -50% de dégâts des Capacités utilisées par les ennemis n’ayant pas [FlowerLaurelWreath]</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Subit +150% de dégâts d’ennemis ayant [FlowerLaurelWreath]</color></mark></b></u>",
+      "flavor": "Les fleurs fanent. Puis, elles fleurissent de nouveau."
+    },
+    {
+      "id": 163503,
+      "name": "L’Avènement du Printemps",
+      "desc": "Inflige 20 dégâts de PSM aux ennemis Déséquilibrés\n\nDébut du Tour : <color=#ff6000><mark color=#ff000040><b><u>s’il y a une cible en Panique ou en Érosion, utilise “… Elle retournera à la tombe avec tous ceux qui désirent vivre” sur ladite cible</color></mark></b></u> (2 fois par tour max, priorise les ennemis les plus lents par ordre ascendant de Vitesse, exclut les Unités d’Assistance)\n\nSi ladite Capacité a tué la cible, invoque 1 “Celui Ayant Émergé de la Terre” au prochain tour\n- Cet effet ne s’active pas lorsqu’il y a 4 “Celui Ayant Émergé de la Terre” sur le terrain",
+      "flavor": "Lorsque le printemps sera là, il fleurira."
+    },
+    {
+      "id": 163601,
+      "name": "De la Terre",
+      "desc": "Cette unité ne subit pas de dégâts de [Combustion] et de [Laceration]\n\n<color=#ff6000><mark color=#ff000040><b><u>+100% de Seuil de Déséquilibre augmenté par [Vibration]</color></mark></b></u>\n\n<color=#ff6000><mark color=#ff000040><b><u>Cette unité est vaincue lorsque Déséquilibrée</color></mark></b></u>",
+      "flavor": "Retourner à la terre."
+    },
+    {
+      "id": 163701,
+      "name": "Lamentation Incessante",
+      "desc": "En entrant dans l’Affrontement pour la première fois, met les PSM à -45 et entre en état de Panique",
+      "flavor": "Les enfants de la chose de jadis ne sont plus."
+    },
+    {
+      "id": 163702,
+      "name": "Fil Noir Enchevêtré",
+      "desc": "Les effets de Capacité, de Moral Bas et de Panique de cette unité infligent [TangleBlackYarn] à l’ennemi\n※ [TangleBlackYarn] peut être réduit en <color=#ff6000><mark color=#ff000040><b><u>utilisant des Capacités Défensives ou via certaines Capacités de cette unité</color></mark></b></u>\nLorsque touché, active les effets suivants :\n- Gagne 1 [SickBlackYarn]\n- Si la Capacité ayant touché cette unité est une <color=#ff6000><mark color=#ff000040><b><u>Capacité Tranchante</color></mark></b></u>, gagne 1 [SickBlackYarn] supplémentaire\n- Si la Capacité ayant touché cette unité a <color=#ff6000><mark color=#ff000040><b><u>5 de Poids d’Atq ou plus</color></mark></b></u>, gagne [HeavyBlackYarn] au prochain tour (une fois par tour)",
+      "flavor": "Le fil noir enroulé autour de son corps n’était pas là avant. Par pure coïncidence, lorsque l’ère précédente laissa place à la suivante, ces fils se sont bobinés autour du corps de la chose de jadis. Enveloppée de fil, elle a survécu jusqu’à l’Ère de la Grande Surface. À présent, ces fils noirs commencent à se défaire.\n\nAvant l’Ère de l’Aquarium, il y a eu l’Ère de la Place, l’Ère des Bunkers, l’Ère du Tribunal et bien d’autres. Leurs noms et apparences étaient certainement différents, mais l’essence qui dirigeait le fonctionnement du Système Sisyphe restait à jamais la même.\n\nÀ chaque nouvelle Ère qui passe, les gens se sont adaptés au monde transformé, supportant une ère après l’autre dans leur forme humaine.\n\nCe qui demeure enchevêtré dans les fils de l’Ère présente n’est pas simplement ce qui appartient aux deux Ères précédentes, mais à toutes les Ères qui se sont installées ici, couche par couche."
+    },
+    {
+      "id": 163703,
+      "name": "Vers les Eaux de Jadis",
+      "desc": "Si une Partie devient <color=#ff6000><mark color=#ff000040><b><u>Déséquilibrée</color></mark></b></u>, retire <color=#ff6000><mark color=#ff000040><b><u>1 Seuil de Déséquilibre des autres Parties et termine le tour</color></mark></b></u> ; puis, toutes les Parties gagnent [HideBlackYarn] au prochain tour\n\n<color=#ff6000><mark color=#ff000040><b><u>Si [HideBlackYarn] a expiré après avoir été touché</color></mark></b></u>,\n- Gagne 10 [SickBlackYarn]\n- Si [SickBlackYarn] a été gagné par-delà son plafond maximal, gagne 3 Vulnérabilité ce tour et au prochain tour\n\nFin du Tour : si [HideBlackYarn] a expiré,\n- Gagne (7 - Intensité restante) [SickBlackYarn]\n- Gagne 1 [AngryBlackYarn] au prochain tour",
+      "flavor": "Vers l’étreinte de la mer d’une ère d’antan, où elle nageait aussi naturellement et librement que possible."
+    },
+    {
+      "id": 163704,
+      "name": "Humidité Persistante",
+      "desc": "Subit moins de dégâts de PV et de PSM venant de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking] ; -50% de Seuil de Déséquilibre augmenté par [Vibration]\n\nLe Type de Panique de cette unité ne change pas lorsqu’elle subit un effet qui change le Type de Panique\nFin du Tour : si cette unité est Paniquée, les PSM reviennent à 0",
+      "flavor": "L’Aquarium Sisyphe n’est plus, cependant ce corps retient encore une faible trace de l’eau de cette époque. Une humidité qui ne s’est pas encore changée en fil."
     }
   ]
 }

@@ -71,7 +71,7 @@
                   "desc": "[OnSucceedAttack] Inflige 8 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflige [BurstPoison] au prochain tour"
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
                 }
               ]
             }
@@ -163,7 +163,7 @@
                   "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflige [BurstPoison] au prochain tour (une fois par Capacité)"
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison] (une fois par Capacité)"
                 }
               ]
             },
@@ -237,7 +237,7 @@
         {
           "level": 1,
           "name": "Bras Allongé de Serpent",
-          "desc": "[WhenUse] +1 de Puissance de Pièce tous les 8 ([Breath] sur soi + [Burst] sur la cible) (3 max)\n[BeforeAttack] Si cette unité a [SnakeStance], gagne +2 de Poids d’Atq\n- Devient une Capacité [WideAreaRampage]\n- En attaquant la même cible, si la cible a 2 de Compte de [Burst] ou moins, inflige +1 de Compte de [Burst] et consomme 1 [BurstPoison]\n[WinDuel] Inflige +1 de Compte de [Burst] à toutes les cibles",
+          "desc": "[WhenUse] +1 de Puissance de Pièce tous les 8 ([Breath] sur soi + [Burst] sur la cible) (3 max)\n[BeforeAttack] Si cette unité a [SnakeStance], gagne +2 de Poids d’Atq\n- Devient une Capacité [WideAreaRampage]\n- En attaquant la même cible, si la cible a 1 de Compte de [Burst] ou moins, inflige +1 de Compte de [Burst] et consomme 1 [BurstPoison]\n[WinDuel] Inflige +1 de Compte de [Burst] à toutes les cibles",
           "coinlist": [
             {
               "coindescs": [
@@ -287,13 +287,13 @@
                   "desc": "Si cette unité a [SnakeStance], inflige +100% de dégâts"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Consomme 5 [BurstPoison] par [SnakeStance] sur soi (une fois par tour)"
+                  "desc": "[OnSucceedAttack] Si cette unité a [SnakeStance], consomme 5 [BurstPoison]"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflige 10 [Burst]"
                 },
                 {
-                  "desc": "[OnSucceedAttack] Inflige [BurstPoison] au prochain tour"
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
                 }
               ]
             }

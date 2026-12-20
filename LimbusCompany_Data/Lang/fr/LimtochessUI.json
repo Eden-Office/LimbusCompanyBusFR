@@ -630,7 +630,7 @@
     },
     {
       "id": "limtochess_roster_replace_note",
-      "content": "La limite de taille d’équipe pour ce Schéma ({0}) a été atteinte. Retirez {1} membre(s)."
+      "content": "Limite de taille d’équipe ({0}) du Schéma actuel atteinte. Retirez {1} Pécheur(s)."
     },
     {
       "id": "limtochess_confirm_unclaimed_title",
@@ -706,7 +706,7 @@
     },
     {
       "id": "limtochess_elite_fragments_label",
-      "content": "{0} Éclats Possédés"
+      "content": "Éclats de {0} Possédés"
     },
     {
       "id": "limtochess_elite_back",
@@ -718,7 +718,7 @@
     },
     {
       "id": "limtochess_confirm_pack_none",
-      "content": "Vous n’avez pas sélectionner de cartes d’Identité. Vous pouvez en réclamer jusqu’à {0}."
+      "content": "Vous n’avez pas sélectionné de cartes d’Identité. Vous pouvez en réclamer jusqu’à {0}."
     },
     {
       "id": "limtochess_confirm_pack_left",
@@ -726,11 +726,11 @@
     },
     {
       "id": "limtochess_confirm_pack_none_ego",
-      "content": "Vous n’avez pas sélectionner de cartes d’E.G.O. Vous pouvez en réclamer jusqu’à {0}."
+      "content": "Vous n’avez pas sélectionné de cartes d’E.G.O. Vous pouvez en réclamer jusqu’à {0}."
     },
     {
       "id": "limtochess_confirm_pack_none_both",
-      "content": "Vous n’avez pas sélectionner de cartes. Vous pouvez réclamer jusqu’à {0} carte(s) d’Identité et {1} carte(s) d’E.G.O."
+      "content": "Vous n’avez pas sélectionné de cartes. Vous pouvez réclamer jusqu’à {0} carte(s) d’Identité et {1} carte(s) d’E.G.O."
     },
     {
       "id": "limtochess_confirm_pack_left_ego",
@@ -746,7 +746,7 @@
     },
     {
       "id": "limtochess_confirm_reward_rest_generic",
-      "content": "Vous pouvez encore dépenser {0} Éclat(s) Universel(s) à ce Répit (jusqu’à {1} fois).\nRéclamer une récompense de Répit termine le Répit, alors vous ne pourrez plus les dépenser ici après."
+      "content": "Vous avez encore des Éclats Universels à dépenser.\nRéclamer une récompense de Répit termine le Répit, alors vous ne pourrez plus les dépenser ici après."
     },
     {
       "id": "limtochess_confirm_ego_replace_title",
@@ -1086,7 +1086,7 @@
     },
     {
       "id": "limtochess_report_legend_ego",
-      "content": "Usage d’E.G.O."
+      "content": "E.G.O. Usé"
     },
     {
       "id": "limtochess_report_detail_ally_death",
@@ -1094,7 +1094,7 @@
     },
     {
       "id": "limtochess_report_detail_ego",
-      "content": "Usage d’E.G.O."
+      "content": "E.G.O. Usé"
     },
     {
       "id": "limtochess_report_retry_title",
@@ -1327,14 +1327,6 @@
     {
       "id": "limtochess_tempt_skip_desc",
       "content": "Garder votre Équipe actuelle."
-    },
-    {
-      "id": "limtochess_tempt_roll_cost",
-      "content": "Perdez {1} Jet(s) de Dé"
-    },
-    {
-      "id": "limtochess_tempt_roll_free",
-      "content": "Aucune perte de Jet de Dé"
     },
     {
       "id": "limtochess_tempt_roll_penalty",
@@ -2414,7 +2406,7 @@
     },
     {
       "id": "limtochess_sync_card_name",
-      "content": "{0} 동기화 {1}단계"
+      "content": "{0} Surfilage {1}"
     },
     {
       "id": "limtochess_sync_after_replace",
@@ -2430,11 +2422,11 @@
     },
     {
       "id": "limtochess_sync_generic_cost",
-      "content": " · 범용 {0}개"
+      "content": " · {0} Éclat(s) Univ."
     },
     {
       "id": "limtochess_pack_outcome_fill",
-      "content": "편성되지 않음 → 동기화 {0}단계로 영입"
+      "content": "Non recruté → Recruter au Surfilage {0}"
     },
     {
       "id": "limtochess_pack_outcome_replace",
@@ -2442,15 +2434,15 @@
     },
     {
       "id": "limtochess_pack_outcome_syncup",
-      "content": "같은 인격 동기화 {0}단계 → 동기화 {1}단계"
+      "content": "Même ID ; Surfilage {0} → Surfilage {1}"
     },
     {
       "id": "limtochess_pack_outcome_fragment_up",
-      "content": "조각 +{0} {1}/{2} → 동기화 {3}단계 → 동기화 {4}단계"
+      "content": "+{0} Éclat(s) {1}/{2} → Surfilage {3} → Surfilage {4}"
     },
     {
       "id": "limtochess_reward_fragment_up",
-      "content": "조각 +{0} → 동기화 {1}단계 → 동기화 {2}단계"
+      "content": "+{0} Éclat(s) → Surfilage {1} → Surfilage {2}"
     },
     {
       "id": "limtochess_cost_label",
@@ -2466,23 +2458,23 @@
     },
     {
       "id": "limtochess_start_topcost_block_hint",
-      "content": " · 코스트 {0} 인격은 {1}명까지"
+      "content": " · Vous pouvez avoir jusqu’à {1} Identités de Coût {0}"
     },
     {
       "id": "limtochess_start_topcost_hint",
-      "content": " · 직접 편성은 코스트 {0} 인격 {1}명까지(자동 편성은 제한 없음)"
+      "content": " · Les Équipes Manuelles peuvent avoir jusqu’à {1} Identités de Coût {0} (illimité pour les Équipes Aléatoires)"
     },
     {
       "id": "limtochess_sync_cap_unowned_tail",
-      "content": " · 미보유(동기화 {0}단계 상한)"
+      "content": " · Non Possédé (Surfilage Plafonné au Tier {0})"
     },
     {
       "id": "limtochess_pack_hover_replace",
-      "content": "지금 {0} 동기화 {1}단계\n→ 이 카드 동기화 {2}단계"
+      "content": "{0} au Surfilage {1}\n→ Surfilez cette carte au Tier {2}"
     },
     {
       "id": "limtochess_pack_hover_syncup",
-      "content": "지금 같은 인격 동기화 {0}단계\n→ 동기화 {1}단계"
+      "content": "Même ID ; Surfilage {0}\n→ Surfilage {1}"
     },
     {
       "id": "limtochess_reward_no_target_sync",
@@ -2530,7 +2522,7 @@
     },
     {
       "id": "limtochess_generic_rule_tail",
-      "content": "동기화 {0}단계까지 +1"
+      "content": "+1 avant le Surfilage {0}"
     },
     {
       "id": "limtochess_completion_sync4",
@@ -2854,7 +2846,7 @@
     },
     {
       "id": "limtochess_roster_replace_desc",
-      "content": "Ce Schéma autorise jusqu’à {0} Identités dans votre équipe. Recruter amènera votre équipe à {1} Identités.\nLes Identités retirées perdent leurs E.G.O. équipés. Certains de leurs Éclats sont conservés selon leur Tier de Surfilage. Les Éclats sauvegardés seront appliqués si vous les recruter à nouveau."
+      "content": "Ce Schéma autorise jusqu’à {0} Identités dans votre équipe. Recruter amènera votre équipe à {1} Identités.\nLes Éclats des Identités retirées sont conservés selon leur Tier de Surfilage. Les Éclats sauvegardés seront appliqués si vous recrutez de nouveau le Pécheur."
     },
     {
       "id": "limtochess_roster_replace_confirm",
@@ -3106,7 +3098,7 @@
     },
     {
       "id": "limtochess_roominfo_section_packs",
-      "content": "Packs Disponibles"
+      "content": "Récompenses de Victoire : Packs Disponibles"
     },
     {
       "id": "limtochess_roominfo_effect_name_reroll_segment",
@@ -3945,6 +3937,10 @@
       "content": "Utiliser une Capacité Défensive si aucun allié ne possède Longe Filaire"
     },
     {
+      "id": "limtochess_defense_identity_condition_10516",
+      "content": "Utiliser une Capacité Défensive à la place de la Capacité 1 si cette unité n’a pas Bras de Serpent et ne va pas le gagner au prochain tour"
+    },
+    {
       "id": "limtochess_defense_identity_retreat_support",
       "content": "Lorsqu’une Retraite est disponible via l’effet de Support d’Ishmaël"
     },
@@ -4002,7 +3998,7 @@
     },
     {
       "id": "limtochess_lobby_run_level",
-      "content": "{0} Niveau d’Identité"
+      "content": "{0} Nv. d’ID"
     },
     {
       "id": "limtochess_packselect_boss_reward",
@@ -4177,6 +4173,10 @@
       "content": "Obstacles"
     },
     {
+      "id": "limtochess_mission_category_title_SCHEMA_CRAFT_BATTLE",
+      "content": "Combat"
+    },
+    {
       "id": "mission_ui_condition_tags_401001001",
       "content": "Complétez l’Affrontement de Boss du Schéma 1"
     },
@@ -4186,23 +4186,23 @@
     },
     {
       "id": "mission_ui_condition_tags_401001003",
-      "content": "Complétez l’Affrontement de Boss du Schéma 3 {0} fois (cumulable)"
+      "content": "Complétez {0} fois l’Affrontement de Boss du Schéma 3 (cumulable)"
     },
     {
       "id": "mission_ui_condition_tags_401001005",
-      "content": "Complétez l’Affrontement de Boss du Schéma 4 {0} fois (cumulable)"
+      "content": "Complétez {0} fois l’Affrontement de Boss du Schéma 4 (cumulable)"
     },
     {
       "id": "mission_ui_condition_tags_401001008",
-      "content": "Complétez l’Affrontement de Boss du Schéma 5 {0} fois (cumulable)"
+      "content": "Complétez {0} fois l’Affrontement de Boss du Schéma 5 (cumulable)"
     },
     {
       "id": "mission_ui_condition_tags_401001012",
-      "content": "Complétez un Affrontement d’Élite {0} fois (cumulable)"
+      "content": "Complétez {0} fois un Affrontement d’Élite (cumulable)"
     },
     {
       "id": "mission_ui_condition_tags_401001013",
-      "content": "Complétez un Affrontement de Boss de Schéma {0} fois (cumulable)"
+      "content": "Complétez {0} fois un Affrontement de Boss de Schéma (cumulable)"
     },
     {
       "id": "mission_ui_condition_tags_401002001",
@@ -4314,7 +4314,7 @@
     },
     {
       "id": "mission_ui_condition_tags_401003022",
-      "content": "Complétez l’Affrontement de Boss du Schéma 5 {0} fois durant des runs commencées en Équipe Aléatoire"
+      "content": "Complétez {0} fois l’Affrontement de Boss du Schéma 5 durant des runs commencées en Équipe Aléatoire"
     },
     {
       "id": "mission_ui_condition_tags_401003025",
@@ -4401,6 +4401,42 @@
       "content": "Complétez l’Affrontement de Boss du Schéma 5 avec un ID de Gregor au Surfilage 4 ayant un E.G.O. équipé à chaque emplacement de ZAYIN à WAW"
     },
     {
+      "id": "mission_ui_condition_tags_401005013",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Identités 5 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005014",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Packs 10 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005015",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Packs 15 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005017",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Identités 5 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005018",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Identités 10 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005019",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 après avoir Remélangé des Identités 15 fois ou plus"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005020",
+      "content": "En une seule run, complétez l’Affrontement de Boss du Schéma 5 sans Remélanger une seule fois des Identités"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005025",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec les Identités de l’Équipe Aléatoire de départ (ne compte pas les Unités de Renfort ; incomplétable si remplacée)"
+    },
+    {
+      "id": "mission_ui_condition_tags_401005026",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 après avoir choisi [Monter dans le bus.] lors de l’Évènement de Choix [Un Arrêt de Bus Vide]"
+    },
+    {
       "id": "mission_ui_condition_tags_401006001",
       "content": "Complétez l’Affrontement de Boss du Schéma 5 avec des Obstacles"
     },
@@ -4415,6 +4451,22 @@
     {
       "id": "mission_ui_condition_tags_401006004",
       "content": "Complétez jusqu’à l’Affrontement de Boss du Schéma 5 sans avoir à Réessayer"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007002",
+      "content": "En une seule run, vainquez au moins 30 ennemis avec la même Identité"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007003",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 avec une seule Identité infligeant 50% ou plus du total de dégâts alliés infligés lors dudit Affrontement"
+    },
+    {
+      "id": "mission_ui_condition_tags_401007004",
+      "content": "Vainquez 3 ennemis ou plus avec un seul usage d’E.G.O."
+    },
+    {
+      "id": "mission_ui_condition_tags_401007005",
+      "content": "Complétez l’Affrontement de Boss du Schéma 5 après avoir utilisé un E.G.O. 5 fois ou plus"
     },
     {
       "id": "limtochess_pass_level_up_popup_title",
@@ -4513,8 +4565,12 @@
       "content": "Réessayer"
     },
     {
+      "id": "limtochess_card_season",
+      "content": "SAISON {0}"
+    },
+    {
       "id": "limtochess_battle_dealmeter_title",
-      "content": "Afficher Barre de Dégâts Infligés"
+      "content": "Compte de Dégâts"
     },
     {
       "id": "limtochess_battleprep_exit",
@@ -4526,11 +4582,339 @@
     },
     {
       "id": "limtochess_confirm_replace_decline",
-      "content": "Ne pas remplacer"
+      "content": "Annuler"
     },
     {
       "id": "limtochess_tempt_roll_count",
       "content": "Jets de Dé"
+    },
+    {
+      "id": "limtochess_option_retry_left_label",
+      "content": "Tentatives :"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment",
+      "content": "Recevoir des Éclats"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_replace_gain",
+      "content": "Remplacer l’E.G.O. de {0} · +{1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_fragment",
+      "content": "{0} garde son E.G.O. actuel · +{1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_replace",
+      "content": "Remplacer"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment",
+      "content": "Recevoir des Éclats"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_fragment_desc",
+      "content": "Remplacer l’E.G.O. de {0} ?\nVous recevrez {1} Éclat(s) Univ. d’E.G.O. qu’importe votre choix."
+    },
+    {
+      "id": "limtochess_ego_choice_warning_fragment",
+      "content": "L’E.G.O. non sélectionné sera obtenu en Éclat(s) Univ. d’E.G.O."
+    },
+    {
+      "id": "limtochess_notice_ego_fragment_gain",
+      "content": "{0} Éclat(s) Universel d’E.G.O. obtenu(s). (Possédé(s) : {1})"
+    },
+    {
+      "id": "limtochess_rest_egofragment_use",
+      "content": "Tissefiler l’E.G.O."
+    },
+    {
+      "id": "limtochess_rest_egofragment_count",
+      "content": "{0} Éclat(s) Univ. d’E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_title",
+      "content": "Tissefilage d’E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_slot_change",
+      "content": "T.Filage {0} ▶ T.Filage {1}"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_max",
+      "content": "T.Filage {0} (Max)"
+    },
+    {
+      "id": "limtochess_egogrowth_confirm",
+      "content": "Tissefilage"
+    },
+    {
+      "id": "limtochess_egogrowth_close",
+      "content": "Fermer"
+    },
+    {
+      "id": "limtochess_notice_ego_rolls_used_up",
+      "content": "Plus de Remélanges d’E.G.O."
+    },
+    {
+      "id": "limtochess_ink_start_ego_title",
+      "content": "Composition d’E.G.O. Aléatoire"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost",
+      "content": "Coût {0}/{1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_sub",
+      "content": "{0} · {1}"
+    },
+    {
+      "id": "limtochess_ink_start_ego_kept",
+      "content": "Recruter pour Équiper"
+    },
+    {
+      "id": "limtochess_ink_start_ego_reroll",
+      "content": "Remélange d’E.G.O."
+    },
+    {
+      "id": "limtochess_ink_start_ego_resource_demand",
+      "content": "Ressource Gen. / Req."
+    },
+    {
+      "id": "limtochess_ink_start_ego_info",
+      "content": "· La Composition d’E.G.O. Aléatoire choisit aléatoirement les E.G.O. selon une limite de Coût de {0}.\n· Vous pouvez retenir jusqu’à {1} Compositions d’E.G.O. Aléatoires, incluant le premier Remélange.\n· Les E.G.O. pour les Pécheurs qui ne sont pas dans l’Équipe seront équipés lors du recrutement."
+    },
+    {
+      "id": "limtochess_reward_fragment_syncup",
+      "content": "Sélectionnez pour Surfiler"
+    },
+    {
+      "id": "limtochess_ink_start_cost_bonus_info",
+      "content": "· Bonus de Schéma {0} : votre prochain Remélange d’Équipe Aléatoire choisira des Identités aléatoirement selon un limite de Coût de {1}."
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_label",
+      "content": "Éclats Univ. d’E.G.O."
+    },
+    {
+      "id": "limtochess_event_effect_ego_sinner_pick",
+      "content": "Sélectionnez une Identité dans l’Équipe. Puis, parmi jusqu’à {0} E.G.O. correspondant à l’Identité, choisissez-en un à équiper."
+    },
+    {
+      "id": "limtochess_event_effect_ego_any_sinner_pick",
+      "content": "Sélectionnez un Pécheur. Puis, parmi jusqu’à {0} E.G.O. aléatoires sélectionnés du Pécheur, choisissez-en un à équiper."
+    },
+    {
+      "id": "limtochess_event_pick_ego_sinner",
+      "content": "Sélectionnez le Pécheur auquel équiper un E.G.O."
+    },
+    {
+      "id": "limtochess_event_pick_ego_any_sinner",
+      "content": "Sélectionnez le Pécheur auquel équiper un E.G.O. Les E.G.O. pour les Pécheurs non recrutés seront stockés et seront équipés une fois recrutés."
+    },
+    {
+      "id": "limtochess_event_pick_ego_store",
+      "content": "Sélectionnez l’E.G.O. à stocker. Recruter le Pécheur respectif l’équipera automatiquement."
+    },
+    {
+      "id": "limtochess_event_unrecruited_sinner",
+      "content": "{0} · Non recruté"
+    },
+    {
+      "id": "limtochess_event_unrecruited",
+      "content": "Non recruté"
+    },
+    {
+      "id": "limtochess_event_ego_sinner_desc",
+      "content": "Suggère l’E.G.O. correspondant le plus aux Mots-Clés de cette Identité."
+    },
+    {
+      "id": "limtochess_event_ego_equip_now_desc",
+      "content": "Équipe immédiatement l’E.G.O. sélectionné."
+    },
+    {
+      "id": "limtochess_event_ego_store_desc",
+      "content": "{0} non recruté\nS’équipe au recrutement."
+    },
+    {
+      "id": "limtochess_event_ego_store_equip_desc",
+      "content": "Sélectionnez pour stocker. Recrutez le Pécheur pour l’équiper dans l’emplacement {0}."
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_sinner_pick",
+      "content": "Équiper l’E.G.O. correspondant à l’Identité"
+    },
+    {
+      "id": "limtochess_roominfo_effect_name_ego_any_sinner_pick",
+      "content": "Sélectionnez le Pécheur à équiper d’E.G.O."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_use",
+      "content": "Échanger pour des Éclats Univ. d’ID"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_rate",
+      "content": "{0} Éclat(s) d’E.G.O. → 1 Éclat d’ID"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_title",
+      "content": "Échanger pour des Éclats Universels d’ID"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_confirm",
+      "content": "Convertir {0} Éclats Universels d’E.G.O. en {1} Éclats Universels d’ID.\nÉclats Universels d’E.G.O. {2} → {3}\nÉclats Universels d’ID {4} → {5}\nLes Éclats, une fois convertis, ne peuvent pas être reconvertis."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_short",
+      "content": "Besoin de plus de {0} Éclats Universels d’E.G.O. pour échanger."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_unavailable",
+      "content": "Ne peut pas être échangé pour le moment."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_count",
+      "content": "{0} / {1}"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_minus",
+      "content": "−"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_plus",
+      "content": "+"
+    },
+    {
+      "id": "limtochess_egogrowth_slot_stored",
+      "content": "{0} · Stocké"
+    },
+    {
+      "id": "limtochess_report_retry_button_label",
+      "content": "Réessayer"
+    },
+    {
+      "id": "limtochess_report_retry_button_count",
+      "content": "(Tentatives : <color=#6F87FF>{0}</color>)"
+    },
+    {
+      "id": "limtochess_event_ego_full_slot_desc",
+      "content": "{0} emplacement déjà rempli.\nSélectionnez pour recevoir {1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_event_ego_full_store_desc",
+      "content": "{0} emplacement de stockage déjà rempli.\nSélectionnez pour recevoir {1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_event_ego_held_tier_up_desc",
+      "content": "Vous avez déjà cet E.G.O.\nSélectionnez pour le Tissefiler de 1 Tier."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_desc",
+      "content": "Vous avez déjà cet E.G.O. et il est au Tissefilage max.\nSélectionnez pour recevoir {1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_event_ego_held_max_none_desc",
+      "content": "Vous avez déjà cet E.G.O. et il est au Tissefilage max.\nSélectionnez pour ne rien recevoir."
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_equip",
+      "content": "Équiper"
+    },
+    {
+      "id": "limtochess_confirm_ego_kept_store",
+      "content": "Stocker"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_choice_desc",
+      "content": "Remplacer l’E.G.O. de {0} ?\n · Remplace : {1} “{2}”, convertit “{3}” en {4} Éclat(s) Universel(s) d’E.G.O.\n · Reception : {1} “{3}”, convertit “{2}” en {4} Éclat(s) Universel(s) d’E.G.O."
+    },
+    {
+      "id": "limtochess_ink_start_reroll_cost",
+      "content": "+{0} COÛT Bonus"
+    },
+    {
+      "id": "limtochess_packselect_summary_ego_extra_fragment",
+      "content": "Recevoir en Éclats d’E.G.O. de {0} · +{1} Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_label",
+      "content": "Coût"
+    },
+    {
+      "id": "limtochess_ink_start_ego_cost_value",
+      "content": "{0}/{1}"
+    },
+    {
+      "id": "limtochess_rest_egofragment_label",
+      "content": "Éclat Univ. d’E.G.O."
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_keep",
+      "content": "Annuler"
+    },
+    {
+      "id": "limtochess_confirm_ego_swap_pack_desc",
+      "content": "Remplacer l’E.G.O. de {0} ?\n · Remplace : {1} “{2}”, convertit “{3}” en {4} Éclat(s) Universel(s) d’E.G.O."
+    },
+    {
+      "id": "limtochess_elite_fragments_label_generic",
+      "content": "Éclats Univ."
+    },
+    {
+      "id": "limtochess_notice_generic_fragment_gain",
+      "content": "{0} Éclats Universels obtenus. (Possédés : {1})"
+    },
+    {
+      "id": "limtochess_packselect_ego_fragments_gain",
+      "content": "+{0}"
+    },
+    {
+      "id": "limtochess_packselect_toggle_ego_fragment_count",
+      "content": "+{0} Éclat d’E.G.O."
+    },
+    {
+      "id": "limtochess_rest_egoexchange_generic_label",
+      "content": "Éclat Univ. d’ID"
+    },
+    {
+      "id": "limtochess_rest_egoexchange_notice",
+      "content": "※ Les Éclats convertis ne peuvent pas être retournés."
+    },
+    {
+      "id": "limtochess_ink_pass_claim_all",
+      "content": "Tout Réclamer"
+    },
+    {
+      "id": "limtochess_egogrowth_desc_sinner",
+      "content": "Sélectionnez un Pécheur pour le Tissefilage E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_cancel",
+      "content": "Annuler"
+    },
+    {
+      "id": "limtochess_egogrowth_ok",
+      "content": "Confirmer"
+    },
+    {
+      "id": "limtochess_sideview_focus_badge",
+      "content": "Concentration : {0}"
+    },
+    {
+      "id": "limtochess_final_ego_generic_shards",
+      "content": "Éclat Universel d’E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_short",
+      "content": "Pas assez d’Éclats Universels d’E.G.O."
+    },
+    {
+      "id": "limtochess_egogrowth_notice_max",
+      "content": "Tous les E.G.O. sont déjà au Tissefilage max."
+    },
+    {
+      "id": "limtochess_notice_ego_tier_up",
+      "content": "E.G.O. {0} Tissefilé : Tissefilage Tier {1} → Tier {2}"
     }
   ]
 }

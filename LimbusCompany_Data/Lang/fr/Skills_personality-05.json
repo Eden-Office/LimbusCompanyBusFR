@@ -2673,6 +2673,522 @@
           ]
         }
       ]
+    },
+    {
+      "id": 1051601,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Invocation de Serpent [巳募]",
+          "desc": "[WhenUse] Gagne +2 de Compte de [Breath]\n[WhenUse] Applique +2 de Compte de [Breath] à 2 autres Identités <Meute Heishou - Branche Si> alliées ayant les Ordres de Déploiement les plus tôts (2 fois par tour)\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Invocation de Serpent [巳募]",
+          "desc": "<style=\"highlight\">[WhenUse] À 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) ou plus, +1 de Puissance de Pièce</style>\n[WhenUse] Gagne +2 de Compte de [Breath]\n[WhenUse] Applique +2 de Compte de [Breath] à 2 autres Identités <Meute Heishou - Branche Si> alliées ayant les Ordres de Déploiement les plus tôts (2 fois par tour)\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflige 1 [SnakePoison]</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Invocation de Serpent [巳募]",
+          "desc": "<style=\"highlight\">[WhenUse] Si cette unité a [SnakeStance], +1 de Puissance Finale\n[WhenUse] +1 de Puissance de Pièce tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (2 max)</style>\n[WhenUse] Gagne +2 de Compte de [Breath]\n[WhenUse] Applique +2 de Compte de [Breath] à 2 autres Identités <Meute Heishou - Branche Si> alliées ayant les Ordres de Déploiement les plus tôts (2 fois par tour)\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] Inflige 1 [ParryingResultDown] au prochain tour</style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051602,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Crochet de Serpent",
+          "desc": "[WhenUse] Gagne +2 de Compte de [Breath]\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne 1 [SnakeStance]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 2,
+          "name": "Crochet de Serpent",
+          "desc": "<style=\"highlight\">[WhenUse] À 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) ou plus, +1 de Puissance de Pièce</style>\n[WhenUse] Gagne +2 de Compte de [Breath]\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[OnSucceedAttack] À 30 d’Intensité de [Breath] ou plus, consomme 10 d’Intensité de [Breath] sur soi pour Réutiliser cette Pièce une fois (une fois par Capacité)</style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Crochet de Serpent",
+          "desc": "<style=\"highlight\">[WhenUse] Si cette unité a [SnakeStance], +1 de Puissance Finale\n[WhenUse] +1 de Puissance de Pièce tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (2 max)</style>\n[WhenUse] Gagne +<style=\"highlight\">3</style> de Compte de [Breath]\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige 1 [DefenseDown] au prochain tour</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] À 30 d’Intensité de [Breath] ou plus, consomme 10 d’Intensité de [Breath] sur soi pour Réutiliser cette Pièce une fois (une fois par Capacité)<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne 1 [SnakeStance]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 10% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051603,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Garrotage par Enroulement Serpentin [絶巳絞殺]",
+          "desc": "[BeforeUse] À 15 [SnakeHeatMeursault] ou plus, active “Florilège Mortel de la Tête de Serpent” à la place\n[WhenUse] Si cette unité a [SnakeStance], +1 de Puissance Finale\n[WhenUse] À 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) ou plus, +1 de Puissance de Pièce\n[WhenUse] Gagne +3 de Compte de [Breath]\n[WhenUse] Gagne 3 [SnakeStance]\n[WhenUse] Si la cible a [BurstPoison], +1 de Puissance Finale\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [SnakePoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Garrotage par Enroulement Serpentin [絶巳絞殺]",
+          "desc": "[BeforeUse] À 15 [SnakeHeatMeursault] ou plus, active “Florilège Mortel de la Tête de Serpent” à la place\n[WhenUse] Si cette unité a [SnakeStance], +<style=\"highlight\">2</style> de Puissance Finale\n<style=\"highlight\">[WhenUse] +1 de Puissance de Pièce tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (2 max)</style>\n<style=\"highlight\">[WhenUse] Inflige +(Intensité de [Breath] sur soi)% de dégâts (30% max)</style>\n[WhenUse] Gagne +3 de Compte de [Breath]\n[WhenUse] Gagne 3 [SnakeStance]\n[WhenUse] Si la cible a [BurstPoison], +1 de Puissance Finale\n[WinDuel] Inflige +1 de Compte de [Burst]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [SnakePoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 10% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 20% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051604,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Coup de Pied Inversé [反蹴]",
+          "desc": "[CanDuelGuard]\n[StartBattle] Gagne 3 [SnakeStance] au prochain tour\n[StartBattle] Gagne +2 de Compte de [Breath] (2 fois par tour)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Coup de Pied Inversé [反蹴]",
+          "desc": "[CanDuelGuard]\n[StartBattle] Gagne 3 [SnakeStance] au prochain tour\n[StartBattle] Gagne +2 de Compte de [Breath] (2 fois par tour)\n<style=\"highlight\">[StartBattle] Gagne 4 [Breath] (2 fois par tour)\n[WhenUse] À 10 d’Intensité de [Breath] ou plus, +1 de Puissance de Pièce</style>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 1051605,
+      "levelList": [
+        {
+          "level": 3,
+          "name": "Florilège Mortel de la Tête de Serpent [伯巳絶命巳亂]",
+          "desc": "[WideAreaRampage]\n[WhenUse] Si cette unité a [SnakeStance], inflige +15% de dégâts\n[WhenUse] À 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) ou plus, +1 de Puissance de Pièce\n[WhenUse] Gagne +3 de Compte de [Breath]\n[WhenUse] Gagne 3 [SnakeStance]\n[WinDuel] Inflige +1 de Compte de [Burst] à toutes les cibles\n[EndSkill] Consomme 15 [SnakeHeatMeursault] sur soi\n[EndSkill] Inflige 2 [SnakePoison] à toutes les cibles touchées par cette unité",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Florilège Mortel de la Tête de Serpent [伯巳絶命巳亂]",
+          "desc": "[WideAreaRampage]\n[WhenUse] Si cette unité a [SnakeStance], inflige +<style=\"highlight\">30</style>% de dégâts\n<style=\"highlight\">[WhenUse] +1 de Puissance de Pièce tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (2 max)</style>\n<style=\"highlight\">[WhenUse] Inflige +(Intensité de [Breath] sur soi)% de dégâts (30% max)</style>\n[WhenUse] Gagne +3 de Compte de [Breath]\n[WhenUse] Gagne 3 [SnakeStance]\n[WinDuel] Inflige +1 de Compte de [Burst] à toutes les cibles\n[EndSkill] Consomme 15 [SnakeHeatMeursault] sur soi\n[EndSkill] Inflige 2 [SnakePoison] à toutes les cibles touchées par cette unité",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Gagne 2 [Breath]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Burst]<style=\"highlight\"></style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 10% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 20% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Burst]<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Réduit le [BurstPoison] de la cible de 1<style=\"highlight\"></style>"
+                },
+                {
+                  "desc": "<style=\"highlight\">[CriticalOnSucceedAttack] Inflige des dégâts Perçants égaux à 30% des dégâts finaux de cette Pièce</style>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

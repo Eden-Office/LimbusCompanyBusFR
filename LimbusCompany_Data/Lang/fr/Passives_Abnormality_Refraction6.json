@@ -138,7 +138,7 @@
     {
       "id": 956903,
       "name": "Écaille Brisée",
-      "desc": "Lorsque la Partie Écaille Inversée est brisée, le Passif “Colère Tonitruante” ne s’active pas\nTant que la Partie Écaille Inversée est brisée, toutes les Parties gagnent 3 [AttackUp] et 6 [DefenseDown]"
+      "desc": "Lorsque la Partie Écaille Inversée est brisée, le Passif “Colère Tonitruante” ne s’active pas et toutes les Parties gagnent 6 [DefenseDown]\nTant que la Partie Écaille Inversée est brisée, toutes les Parties gagnent 3 [AttackUp] et 6 [DefenseDown] au Début du Tour"
     },
     {
       "id": 956904,
@@ -148,7 +148,7 @@
     {
       "id": 956907,
       "name": "Efflorescence de Sépulture Florale Jaillissante [梅花滿開]",
-      "desc": "Début de l’Affrontement : gagne 3 [YesdragonSelfRefraction]\nFin du Tour : gagne 1 [YesdragonSelfRefraction] au prochain tour\nGagne +1 [YesdragonSelfRefraction] supplémentaire avec cet effet chaque fois que le Passif “Colère Tonitruante” s’active\n- Lorsque l’Écaille Inversée est brisée, réinitialise le gain augmenté de [YesdragonSelfRefraction]"
+      "desc": "Début de l’Affrontement : gagne 3 [YesdragonSelfRefraction]\nFin du Tour : gagne 1 [YesdragonSelfRefraction] au prochain tour\nGagne +1 [YesdragonSelfRefraction] supplémentaire avec cet effet chaque fois que le Passif “Colère Tonitruante” s’active\n- Lorsque l’Écaille Inversée se régénère, réinitialise le gain augmenté de [YesdragonSelfRefraction]"
     },
     {
       "id": 956908,
@@ -168,12 +168,12 @@
     {
       "id": 957003,
       "name": "Un Dernier Rayonnement [回光返照]",
-      "desc": "Lorsque cette unité subit des dégâts qui amène ses PV à 0, les PV de cette unité ne descendent pas en dessous de 1 pour ce tour ; se remet du Déséquilibre causé par les dégâts\nPour le reste de ce tour, cette unité ne peut pas être Déséquilibrée ou tuée suite à des dégâts ; puis, utilise “Empale le Soi, Impureté[TabExplain] à Purger” à la toute fin de ce tour"
+      "desc": "Lorsque cette unité subit des dégâts qui amènent ses PV à 0, les PV de cette unité ne descendent pas en dessous de 1 pour ce tour ; se remet du Déséquilibre causé par les dégâts\nPour le reste de ce tour, cette unité ne peut pas être Déséquilibrée ou tuée suite à des dégâts ; puis, utilise “Empale le Soi, Impureté[TabExplain] à Purger” à la toute fin de ce tour"
     },
     {
       "id": 957004,
       "name": "Énergie Noble",
-      "desc": "Cette unité ne peut pas être sujet à des effets de soin ou de Défense[TabExplain] d’Assistance\nNe peut subir des dégâts que des Capacités dont cette unité est la cible principale ; ne peut pas subir de dégâts d’autres sources"
+      "desc": "Cette unité ne peut pas être sujette à des effets de soin ou de Défense[TabExplain] d’Assistance\nNe peut subir des dégâts que des Capacités dont cette unité est la cible principale ; ne peut pas subir de dégâts d’autres sources"
     },
     {
       "id": 957006,
@@ -257,7 +257,7 @@
     {
       "id": 955601,
       "name": "Jouons À Chat ! J’Arrive !",
-      "desc": "Début du Tour : s’il n’y a pas de [TagGameBuff], 1/2/3 autres alliés de cette unité ayant le Niveau le plus bas deviennent le [TagGameBuff] pendant 3 tours (le nombre d’unités recevant cet effet augmente chaque fois que cet effet s’active)\n\n<color=#ff9000><mark=#ff000040><b><u>Si l’effet [TagGameBuff] expire pendant que l’unité ayant l’effet [TagGameBuff] est vivante</u></b></mark></color>, gagne les effets suivants :\n- Tous les Pécheurs subissent des dégâts fixes égaux à 40% de PV chacun\n- Réduit les PSM à -45 d’un Pécheur aléatoire pouvant entre en Érosion[TabExplain] E.G.O. ou en Panique\n\nSi un Pécheur tue un [TagGameBuff], ce Pécheur gagne 1 [ResultEnhancement] pour le reste de cet Affrontement (cet effet peut se cumuler)"
+      "desc": "Début du Tour : s’il n’y a pas de [TagGameBuff], 1/2/3 autres alliés de cette unité ayant le Niveau le plus bas deviennent le [TagGameBuff] pendant 3 tours (le nombre d’unités recevant cet effet augmente chaque fois que cet effet s’active)\n\n<color=#ff9000><mark=#ff000040><b><u>Si l’effet [TagGameBuff] expire pendant que l’unité ayant l’effet [TagGameBuff] est vivante</u></b></mark></color>, gagne les effets suivants :\n- Tous les Pécheurs subissent des dégâts fixes égaux à 40% de PV chacun\n- Réduit les PSM à -45 d’un Pécheur aléatoire pouvant entrer en Érosion[TabExplain] E.G.O. ou en Panique\n\nSi un Pécheur tue un [TagGameBuff], ce Pécheur gagne 1 [ResultEnhancement] pour le reste de cet Affrontement (une fois par Capacité ; cet effet peut se cumuler)"
     },
     {
       "id": 955602,

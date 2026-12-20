@@ -1019,6 +1019,622 @@
           ]
         }
       ]
+    },
+    {
+      "id": 502101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tourbillon Frontal (前旋斬)",
+          "desc": "[WhenUse] Gagne 5 [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Voie de la Gorgée à Gorge Ouverte (咽道酒)",
+          "desc": "[WhenUse] Gagne +3 de Compte de [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cascade (落酒)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (3 max)\n[WhenUse] Gagne 5 [Breath]\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +3 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Goulée (取)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (3 max)\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +1% de dégâts par ([Laceration] + Compte de [Laceration]) sur la cible (20% max)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Réutilise cette Pièce une fois</color></mark></b></u> (une fois par Capacité)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Véritable Coup Fatal de Décapitation (眞鎭終斬)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (4 max)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Si la cible principale a [DrunkBlood]</color></mark></b></u>, convertit toutes les Pièces de cette Capacité en [SuperCoin]s\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +1% de dégâts par ([Laceration] + Compte de [Laceration]) sur la cible principale (100% max)"
+                },
+                {
+                  "desc": "Inflige +10% de dégâts par [DrunkBlood] sur la cible (50% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige (([DrunkBlood] sur la cible * 5)% des dégâts finaux de cette Pièce) dégâts de Luxure"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Marcheur d’Ombre Enivré (醉影步)",
+          "desc": "[WhenUse] +3 de Puissance de Base <color=#ff6000><mark color=#ff000040><b><u>par autre allié en vie</color></mark></b></u> (12 max)\n[OnSucceedEvade] Gagne 3 [Breath]\n[EndBattle] Gagne +2 de Compte de [Breath]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Préparez-vous pour la Chasse au Serpent !",
+          "desc": "[SupportAlly]\nCible l’allié <color=#ff6000><mark color=#ff000040><b><u>Meute Heishou - Si</color></mark></b></u> avec le moins de PV (annnule cette Capacité s’il n’y a pas de cible)\n[CantChangeTarget]\n[EndSkill] Si la cible est un allié, <color=#ff6000><mark color=#ff000040><b><u>applique 5 [Vulnerable] à la cible</color></mark></b></u>",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502301,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tourbillon Frontal (前旋斬)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (4 max)\n[WhenUse] Gagne 1 [SipOfAlcoholJin]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502302,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cascade (落酒)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (4 max)\n[WhenUse] Gagne 1 [SipOfAlcoholJin]\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +3 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502303,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Goulée (取)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (4 max)\n[WhenUse] Gagne 1 [SipOfAlcoholJin]\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +1% de dégâts par (Intensité + Compte de [Laceration]) sur la cible (40% max)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Réutilise cette Pièce une fois</color></mark></b></u> (une fois par Capacité)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502304,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Véritable Coup Fatal de Décapitation (眞鎭終斬)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 3 (Intensité de [Breath] sur soi + Intensité de [Laceration] sur la cible) (6 max)\n[WhenUse] <color=#ff6000><mark color=#ff000040><b><u>Si la cible principale a [DrunkBlood]</color></mark></b></u>, convertit toutes les Pièces de cette Capacité en [SuperCoin]s\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +1% de dégâts par ([Laceration] + Compte de [Laceration]) sur la cible principale (100% max)"
+                },
+                {
+                  "desc": "Inflige +10% de dégâts par [DrunkBlood] sur la cible (50% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige (([DrunkBlood] sur la cible * 5)% des dégâts finaux de cette Pièce) dégâts de Luxure"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502305,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Véritable Coup Fatal de Décapitation Ultime (眞-眞鎭終斬)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Cette Capacité priorise Jia Xichun</color></mark></b></u>\n<color=#ff6000><mark color=#ff000040><b><u>Durant le tour où cette unité a cette Capacité équipée, gagne 1 [ResultReduction] lorsque touché par des Capacités Offensives (7 max)</color></mark></b></u>\n[WhenUse] Si cette unité a [DrunkIntoxication], +1 de Puissance Finale et inflige +30% de dégâts\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill] Retire le [DrunkIntoxication] de cette unité et termine le tour actuel",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +1% de dégâts par ([Laceration] + Compte de [Laceration]) sur la cible principale (100% max)"
+                },
+                {
+                  "desc": "Inflige +10% de dégâts par [DrunkBlood] sur la cible (50% max)"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 10 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige (([DrunkBlood] sur la cible * 10)% des dégâts finaux de cette Pièce) dégâts de Luxure"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Inclinaison Intoxiquée (醉靠)",
+          "desc": "[StartBattle] <color=#ff6000><mark color=#ff000040><b><u>Gagne 1300 de Bouclier</u></b></mark></color> et retire [DrunkShieldTurn]\n(Le Bouclier gagné avec cet effet n’expire pas à la Fin du Tour)\n[WhenUse] Gagne 6 d’Intensité de [Breath] et +6 de Compte de [Breath]",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502307,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Frappe Ivre Renvoyée (醉回攻)",
+          "desc": "[DuelCounter]\n[WhenUse] Si la cible a [DrunkBlood], inflige +50% de dégâts",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [SlashResistDown] au prochain tour"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige (([DrunkBlood] sur la cible * 5)% des dégâts finaux de cette Pièce) dégâts de Luxure"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Bras Allongé (伸長腕)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (2 max)\n[WhenUse] Gagne +4 de Compte de [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Si la cible a [BurstPoison], inflige +2 de Compte de [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Bras Lancinant de Serpent (蛇噛腕)",
+          "desc": "[WhenUse] +1 de Puissance Finale tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (3 max)\n[WhenUse] Gagne 4 [Breath] Potency",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Si la cible a [BurstPoison], inflige 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Perforation Ombragée du Serpent (陰擊貫蛇)",
+          "desc": "<color=#ff6000><mark color=#ff000040><b><u>Si cette unité a [SnakeStance] et la cible a [BurstPoison], cette Capacité devient une Capacité non Affrontable</color></mark></b></u>\n[WhenUse] +2 de Puissance Finale tous les 6 (Intensité de [Breath] sur soi + Intensité de [Burst] sur la cible) (10 max)\n[WinDuel] Inflige +2 de Compte de [Burst] et gagne +2 de Compte de [Breath]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +25% de dégâts par [SnakeStance] sur soi (50% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 8 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consomme 3 [BurstPoison] par [SnakeStance] sur soi"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502204,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Attends une Chance",
+          "desc": "[CanDuelGuard]\n[StartBattle] Gagne 3 [SnakeStance] (une fois par Capacité)\n[WhenUse] +1 de Puissance Finale toutes les 4 [Burst] sur la cible (2 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 502205,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Balayage Serpentin",
+          "desc": "[WhenUse] +1 de Puissance Finale et inflige +15% de dégâts tous les 4 de somme totale d’Intensité de [Burst] sur toutes les cibles (5 / 75% max)\n[DefeatDuel] Inflige -75% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 15 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige [BurstPoison]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Consomme tout le [BurstPoison] sur la cible"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004401,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Équilibre des Respirations [調息]",
+          "desc": "[WhenUse] Inflige +2 de Compte de [Burst]\n[WhenUse] Applique 5 [Breath] et +3 de Compte de [Breath] à tous les Pécheurs",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 6 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004402,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Puissance Harmonique [助力]",
+          "desc": "[SupportAlly]\n[CantChangeTarget]\nCette Capacité cible <color=#ff6000><mark color=#ff000040><b><u>le Pécheur avec l'ordre de Déploiement le plus tôt n'étant pas immobilisé[TabExplain]</color></mark></b></u>\n[EndSkill] Si la cible est un allié, applique 2 [AttackDmgUp] et 3 [AttackUp] ",
+          "coinlist": [
+            {}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004403,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Brise-posture [破毀]",
+          "desc": "[WhenUse] Inflige +2 de Compte de [Burst]\n[WhenUse] Applique 5 [Breath] et +3 de Compte de [Breath] à tous les Pécheurs",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 6 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [VulnerableShieldChun]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40004404,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Repos Torché, Ricochets Effrénés [醉睡浪浪]",
+          "desc": "[CantChangeTarget]\n<color=#ff6000><mark color=#ff000040><b><u>Cette Capacité cible le Vagabond Nocturne</color></mark></b></u>\n[WhenUse] Inflige +2 de Compte de [Burst]\n[WhenUse] Gagne 10 [Breath] et +2 de Compte de [Breath]\n[StartDuel] Cette unité a 100% de chance de faire Pile",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 7 [Burst] et +2 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 4 [Vulnerable] au prochain tour"
+                },
+                {
+                  "desc": "[CriticalOnSucceedAttack] Inflige +300% de dégâts"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }

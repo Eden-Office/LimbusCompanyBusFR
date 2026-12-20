@@ -1,0 +1,138 @@
+{
+  "dataList": [
+    {
+      "id": 9308,
+      "name": "Tuiles de Jeu à Motif de Dragon",
+      "desc": "Si cette unité est plus rapide que la Capacité de la cible principale, ladite Capacité inflige +10% de dégâts par différence de Vitesse (30% max)\n\n[Effet Exclusif des Identités H Corp.]\nS’il y a 5 Identités “H Corp.” ou plus, active l’effet suivant pour cet Affrontement (exclut les Identités de Renfort)\n\nLa Capacité 3 inflige +(50 / # de Pièces)% de dégâts (inclut les Capacités renforcées)\n- Les Capacités d’Orgueil infligent +20% de dégâts supplémentaires\n\n[Effet Exclusif des Identités Meute Heishou]\nLes Capacités de Base des Identités “Adepte Meute Heishou” gagnent +1 de Puissance de Pièce\n\nLes Capacités de Base gagnent de la Puissance de Base égale à la [HeishouComboCount] sur cette unité\n- Les Capacités de Gourmandise et les Capacité 3 gagnent +2 de Puissance de Base par [HeishouComboCount] à la place",
+      "simpleDesc": [
+        {
+          "abilityID": 9308,
+          "simpleDesc": "Inflige plus de dégâts égaux à la différence de Vitesse"
+        },
+        {
+          "abilityID": 93081,
+          "simpleDesc": "La Capacité 3 inflige plus de dégâts et gagne de la Puissance de Base"
+        },
+        {
+          "abilityID": 93082,
+          "simpleDesc": "Gagne de la Puissance de Base égale à [HeishouComboCount]"
+        }
+      ]
+    },
+    {
+      "id": 9309,
+      "name": "Éventail Carmin",
+      "desc": "Inflige +20% de dégâts en utilisant des Capacités contre des ennemis ayant 6 effets négatifs ou plus (vérifié par Partie en Affrontement Ciblé)\n\n[Effet Exclusif de Candidate Hiérarque Familiale Ishmaël]\nLes Capacités de Base utilisées contre des ennemis ayant 6 effets négatifs ou plus gagnent +(8 / # de Pièces) de Puissance Finale (1 min, arrondi à l’inférieur ; en Affrontement Ciblé, des Parties)\n\nAvant d’utiliser “Printemps Carmin”, si la cible principale a 20 [Burst] ou plus, la Pièce finale inflige des dégâts d’Envie supplémentaires à la cible principale égaux à 100% des dégâts finaux En Touche\n\nDouble la quantité de [StartXichun] gagnée via l’effet [StartXichun]\n\nLorsqu’une autre Identité alliée touche un ennemi en utilisant une Attaque à Sens Unique, gagne 1 [WaitingXichun] (une fois par Capacité)\n\nDébut du Combat : si cette unité a 3 [WaitingXichun], utilise “Coup Carmin - Lanceur [始]” contre une cible aléatoire avant toutes les autres Capacités (ne s’active pas au tour où cette unité Substitut ou Revient sur le terrain)\n\nFin du Tour : lorsque Déséquilibrée, se remet de Déséquilibre puis applique 1 [AttackUp] à tous les alliés au début du prochain tour (une fois par Affrontement ; exclut les Déséquilibres forcés)",
+      "simpleDesc": [
+        {
+          "abilityID": 9309,
+          "simpleDesc": "Inflige plus de dégâts aux ennemis ayant plusieurs effets négatifs"
+        },
+        {
+          "abilityID": 93091,
+          "simpleDesc": "Les Capacités de Base gagnent de la Puissance Finale"
+        },
+        {
+          "abilityID": 93092,
+          "simpleDesc": "Inflige des dégâts d’Envie En Touche en utilisant “Printemps Carmin”"
+        },
+        {
+          "abilityID": 93093,
+          "simpleDesc": "Gagne deux fois plus de [StartXichun]"
+        },
+        {
+          "abilityID": 93094,
+          "simpleDesc": "Gagne [WaitingXichun]"
+        },
+        {
+          "abilityID": 93095,
+          "simpleDesc": "Se remet de Déséquilibre et applique [AttackUp] à tous les alliés"
+        }
+      ]
+    },
+    {
+      "id": 9310,
+      "name": "Visière Noire",
+      "desc": "Lorsqu’un Pécheur devient Déséquilibré, sa Résist. de Type Offensif est fixée à 0.5 en étant Déséquilibré (une fois par Affrontement ; exclut les Déséquilibres forcés)\n- Si ledit Pécheur est une Identité “H Corp.”, soigne 50% de PV\n- Se remettre immédiatement de Déséquilibre ne compte pas dans la limité d’activation de cet effet\n\n[Effet Exclusif de Meute Heishou - Adepte Branche Wu Yi Sang]\nDébut du Tour : gagne 3 [BreakthroughHorse]\n\nSi la Vitesse de cette unité est supérieure à celle de la Capacité de l’unité ciblée, “Charge de Cavalerie d’Avant-Garde” et “Décapiteur Croissant du Chevaucheur Obsidienne des Vents” gagnent +2 de Puissance de Pièce",
+      "simpleDesc": [
+        {
+          "abilityID": 9310,
+          "simpleDesc": "Fixe la Résist. de Type Offensif à 0.5 en étant Déséquilibré"
+        },
+        {
+          "abilityID": 93101,
+          "simpleDesc": "Gagne [BreakthroughHorse] et de la Puissance de Pièce"
+        }
+      ]
+    },
+    {
+      "id": 9311,
+      "name": "Écharpe en Peau de Serpent",
+      "desc": "Fin d’Attaque : si l’ennemi a le moindre type de Ritemort, active les effets suivants (2 fois par tour)\n- Inflige +3 de Compte de [Burst] à la cible\n- Gagne 5 d’Intensité de [Breath] et +2 de Compte de [Breath]\n\nLorsque [BurstPoison] déclenche des dégâts de [Burst] sur un ennemi, inflige des dégâts d’Envie supplémentaires égaux à ces dégâts\n\n[Effet Exclusif des Identités Meute Heishou - Branche Si]\nDébut du Tour : gagne 1 [CriticalDamageUp] par [SnakeStance] sur soi\n\nLorsque Meute Heishou - Branche Si Rodion utilise “Florilège Mortel du Serpent”, que Meute Heishou - Branche Si Gregor utilise “Bras Perforant Serpentin” ou que Meute Heishou - Adepte Branche Si Meursault utilise “Garrotage par Enroulement Serpentin” ou “Florilège Mortel de la Tête de Serpent”, inflige [BurstPoison] à la cible principale\n\nEn utilisant une Capacité 3 contre une cible ayant [BurstPoison], +(5 / # de Pièces) de Puissance Finale (1 min, arrondi à l’inférieur ; inclut les Capacités renforcées)",
+      "simpleDesc": [
+        {
+          "abilityID": 9311,
+          "simpleDesc": "Inflige du Compte de [Burst] à la cible ; gagne [Breath]"
+        },
+        {
+          "abilityID": 93111,
+          "simpleDesc": "Inflige des dégâts d’Envie égaux aux dégâts de [BurstPoison]"
+        },
+        {
+          "abilityID": 93112,
+          "simpleDesc": "Gagne [CriticalDamageUp]"
+        },
+        {
+          "abilityID": 93113,
+          "simpleDesc": "Inflige [BurstPoison]"
+        },
+        {
+          "abilityID": 93114,
+          "simpleDesc": "Capacité 3 gagne de la Puissance Finale"
+        }
+      ]
+    },
+    {
+      "id": 9312,
+      "name": "Bouteille de Vin Clair",
+      "desc": "Lorsqu’une Identité avec une Capacité Offensive qui applique ou gagne de l’Intensité ou du Compte de [Breath] touche Critiquement, gagne 1 [CriticalDamageUp] au prochain tour (une fois par tour par Identité)\n- Si la Capacité inflige de l’Intensité ou du Compte de [Burst], gagne 2 [CriticalDamageUp] à la place\n\n[Effet Exclusif du <noparse>Vagabond Nocturne de la Paume Enivrée</noparse> Sinclair]\nEn entrant dans l’Affrontement pour la première fois, gagne 1 [DrunkAwakeningAlly] (une fois par Affrontement)\n\nSi cette unité a 4 [SipOfAlcoholAlly] ou plus, subit -20% de dégâts\n\nLes Capacités Offensives de Base utilisées contre des ennemis ayant 15 d’Intensité de [Burst] ou plus gagnent +(8 / # de Pièces) de Puissance Finale (1 min, arrondi à l’inférieur)",
+      "simpleDesc": [
+        {
+          "abilityID": 9312,
+          "simpleDesc": "Gagne [CriticalDamageUp] au prochain tour"
+        },
+        {
+          "abilityID": 93121,
+          "simpleDesc": "Gagne [DrunkAwakeningAlly]"
+        },
+        {
+          "abilityID": 93122,
+          "simpleDesc": "Subit moins de dégâts"
+        },
+        {
+          "abilityID": 93123,
+          "simpleDesc": "Les Capacités de Base gagnent de la Puissance Finale"
+        }
+      ]
+    },
+    {
+      "id": 9313,
+      "name": "Badge de l’Association Seven",
+      "desc": "Début du Duel : si l’ennemi a 40/60/80 d’Intensité de [Burst] ou plus, ledit ennemi perd 1/2/3 de Puissance de Duel (en Affrontement Ciblé, la Partie)\n\n[Effet Exclusif des Identités Association Seven]\nRemplace l’effet ci-dessus par le suivant :\n- Début du Duel : si l’ennemi a 20/30/40 d’Intensité de [Burst] ou plus, ledit ennemi perd 3/4/5 de Puissance de Duel (en Affrontement Ciblé, la Partie)\n\nS’il y a 2/3/4 Identités de l’Association Seven ou plus, leurs Capacités Offensives de Base gagnent les effets suivants pour cet Affrontement (exclut les Unités de Renfort) :\n- 2 ou plus : inflige +70% de dégâts aux ennemis avec une Résist. de Type Offensif ou d’Affinité Fatale\n- 3 ou plus : Avant l’Attaque : si la cible principale a 7 d’Intensité de [Burst] ou plus, ladite Capacité gagne +2 de Puissance Finale\n- 4 ou plus : Avant l’Attaque : si la cible principale a 7 de Compte de [Burst] ou plus, ladite Capacité gagne +2 de Puissance de Pièce",
+      "simpleDesc": [
+        {
+          "abilityID": 9313,
+          "simpleDesc": "L’ennemi perd de la Puissance de Duel"
+        },
+        {
+          "abilityID": 93131,
+          "simpleDesc": "Inflige plus de dégâts aux ennemis avec des Résist. Fatales"
+        },
+        {
+          "abilityID": 93132,
+          "simpleDesc": "Gagne de la Puissance Finale et de la Puissance de Pièce"
+        }
+      ]
+    }
+  ]
+}
