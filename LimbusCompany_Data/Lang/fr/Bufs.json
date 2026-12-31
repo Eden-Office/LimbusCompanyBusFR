@@ -4725,6 +4725,54 @@
       "desc": "- En utilisant “Repos Torché, Ricochets Effrénés”, les PV de cette unité ne peuvent pas tomber en dessous de 10 avant la Fin de l’Attaque de ladite Capacité",
       "summary": "",
       "undefined": "-"
+    },
+    {
+      "id": "SpreadingDyeAlly",
+      "name": "Médium Brillant",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 5\n- À l’Usage de Capacité de Base, si la cible principale a Ralentissement ou Fil Teinté, ladite Capacité gagne les effets suivants :\n · Inflige +20% de dégâts\n · En infligeant du Compte de Tremblement, inflige +1 de Compte de Tremblement supplémentaire\n\n- Fin du Tour : perd 1 Instance et gagne 1 Accélération au prochain tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ThreadDyeAlly",
+      "name": "Fil Teinté",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 4\n- Subit +(Instance *3)% de dégâts de PV des effets de Tremblement - Conservation (12% max)\n- Fin du Tour : gagne 1 Accélération de moins au prochain tour\n- Fin du Tour : perd 1 Instance et gagne 1 Ralentissement au prochain tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "CompressedCylinderIgnition",
+      "name": "Accélération du Régulateur de Nombre de Points",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 20\n- +(Instance / 10) Niveaux Offensifs (2 max, arrondi à l’inférieur)\n- Peut gagner jusqu’à 4 Instances par tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "OvertimePayDonQuixote",
+      "name": "Service Premium de Vacances",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 3\n- Fin du Tour : si le personnage ayant appliqué cet effet est un allié :\n  · Regagne (Instance * 3) PSM (6 max)\n  · Regagne (Instance * 4) PV (8% max)\n\n- Fin du Tour : si le personnage ayant appliqué cet effet est un ennemi, gagne +(Instance) de Compte de Tremblement et de Compte de Brûlure (3 max)\n\n- Expire à la Fin du Tour",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ChristmasGiftBox",
+      "name": "Paquet Cadeau",
+      "excludeAutoLink": true,
+      "desc": "- Instance max : 10\n- En utilisant une Capacité 3 (inclut les Capacités E.G.O.) contre la cible principale ayant “Pleunichard”, active les effets suivants (une fois par tour) :\n  · +(Instance) de Puissance de Duel (2 max)\n  · Les Capacités à Pièce Positive restaurent 15 PSM\n  · Les Capacités à Pièce Négative font perdre 15 PSM (cet effet ne réduit pas les PSM de cette unité en dessous de -40)\n\n- À la Fin de l’Attaque après avoir utilisé une Capacité 3 (inclut les Capacités E.G.O.) pour toucher une cible ayant “Pleunichard”, consomme toutes les Instances de cet effet et applique (# d’Instances consommées) Paquet Cadeau à la cible",
+      "summary": "",
+      "undefined": "-"
+    },
+    {
+      "id": "ChristmasCryingChild",
+      "name": "Pleurnichard",
+      "excludeAutoLink": true,
+      "desc": "- Lorsque touché par un ennemi ayant Paquet Cadeau, gagne +2 de Compte de Brûlure (une fois par Capacité, 2 fois par tour)\n- Si cette unité est Déséquilibrée, est à moins de 0 PSM ou a un effet de changement de type de Panique, subit +10% de dégâts\n- Fin du Tour : chaque Paquet Cadeau sur soi donne à cette unité un statut aléatoire au prochain tour, choisi parmi les suivants ; puis, consomme tout le Paquet Cadeau sur soi :\n  · 1 Malus de Niveau Offensif\n  · 1 Malus de Niveau Défensif\n  · 3 Intensité de Brûlure\n  · 3 Intensité de Saignement\n  · 3 Intensité de Tremblement\n  · 3 Intensité de Déchirure\n  · 3 Intensité de Lourdeur\n\n- Expire à la Fin du Tour",
+      "summary": "",
+      "undefined": "-"
     }
   ]
 }

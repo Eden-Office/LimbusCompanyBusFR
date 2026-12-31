@@ -3,7 +3,7 @@
     {
       "id": 132203,
       "name": "Images Résiduelles Superposées",
-      "desc": "Début de l’Affrontement : gagne [TimeEntangleFour]\nAu début du premier tour de chaque comportement, gagne [TimeGapAb] égal à (niveau d’[TimeEntangleDesc] * 400) (une fois par niveau d’[TimeEntangleDesc])\n\nAu niveau 3 et 4 d’[TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>si cette unité perd toute sa [TimeGapAb], le comportement change et devient Déséquilibré au prochain tour</u></b></mark></color>\n\nSubit -30% de dégâts de PV et de PSM de [Combustion], [Laceration], [Burst] et [Sinking] ; -30% de Seuil de Déséquilibre augmenté par [Vibration]",
+      "desc": "Début de l’Affrontement : gagne [TimeEntangleFour]\nAu début du premier tour de chaque comportement, gagne [TimeGapAb] égal à (niveau d’[TimeEntangleDesc] * 400) (une fois par niveau d’[TimeEntangleDesc])\n\nAu niveau 3 et 4 d’[TimeEntangleDesc], <color=#ff6000><mark=#ff000040><b><u>si cette unité perd toute sa [TimeGapAb], le comportement change et devient Déséquilibrée au prochain tour</u></b></mark></color>\n\nSubit -30% de dégâts de PV et de PSM de [Combustion], [Laceration], [Burst] et [Sinking] ; -30% de Seuil de Déséquilibre augmenté par [Vibration]",
       "summary": "",
       "undefined": "-"
     },
@@ -17,7 +17,7 @@
     {
       "id": 132205,
       "name": "Images Résiduelles Lacérantes d’une Myriade d’Instants",
-      "desc": "Fin de Capacité Offensive : inflige (# de Pièces Tranchantes ayant touché Critiquement * 10) dégâts Tranchant contre chaque cible (les dégâts de cet effet ne peuvent pas Déséquilibrer la cible)\n\nFin de Capacité Offensive : consomme toute Intensité de [Breath] supérieure à 20 sur soi et inflige autant de [PhantomIncision] à la cible que d’Intensité de [Breath] consommé",
+      "desc": "Fin de Capacité Offensive : inflige (# de Pièces Tranchantes ayant touché Critiquement * 10) dégâts Tranchants contre chaque cible (les dégâts de cet effet ne peuvent pas Déséquilibrer la cible)\n\nFin de Capacité Offensive : consomme toute Intensité de [Breath] supérieure à 20 sur soi et inflige autant de [PhantomIncision] à la cible que d’Intensité de [Breath] consommée",
       "summary": "",
       "undefined": "-"
     },
@@ -119,7 +119,7 @@
       "desc": "Fin du Tour : à 3/6/9 [BlessingOfIndexPrescriptEnemy] ou à 90%/75%/60% de PV ou moins,\n- Gagne [UnlockBuff_1]/[UnlockBuff_2]/[UnlockBuff_3]\n- Regagne 45 PSM\n- <color=#ff6000><mark=#ff000040><b><u>Consomme toute [PressureOfPrescript]</u></b></mark></color> et se remet de Déséquilibre\n- Gagne 1 [BlessingOfIndexPrescriptEnemy] au tour après que [UnlockBuff_Base] a été gagné pour la première fois\n\nSi [UnlockBuff_Base] a été gagné selon les conditions de PV ci-dessus,\n- Gagne (somme des PSM soignés / 15) [KarmaOfIndexStudent]\n- Augmente la [BlessingOfIndexPrescriptEnemy] à 3/6/9 si cette unité avait moins de 3/6/9 [BlessingOfIndexPrescriptEnemy] ; gagne 1 [DefenseDown] et 2 [KarmaOfIndexStudent] au prochain tour par Instance de [BlessingOfIndexPrescriptEnemy] gagnée\n\n+10 de Vitesse Min & Max au tour où cette unité utilise son attaque puissante",
       "summary": "",
       "undefined": "-",
-      "flavor": "“Il est dit que la lame et le tissu accordés par la Prescription ne débloquent leur puissance qu’après que la Prescription est exécutée.”"
+      "flavor": "“Il est dit que la lame et le tissu accordés par la Prescription ne débloquent leur puissance qu’après que la Prescription ait été exécutée.”"
     },
     {
       "id": 132504,

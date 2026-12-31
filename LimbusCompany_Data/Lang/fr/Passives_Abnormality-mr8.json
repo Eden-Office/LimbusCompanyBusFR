@@ -241,6 +241,116 @@
       "name": "Humidité Persistante",
       "desc": "Subit moins de dégâts de PV et de PSM venant de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking] ; -50% de Seuil de Déséquilibre augmenté par [Vibration]\n\nLe Type de Panique de cette unité ne change pas lorsqu’elle subit un effet qui change le Type de Panique\nFin du Tour : si cette unité est Paniquée, les PSM reviennent à 0",
       "flavor": "L’Aquarium Sisyphe n’est plus, cependant ce corps retient encore une faible trace de l’eau de cette époque. Une humidité qui ne s’est pas encore changée en fil."
+    },
+    {
+      "id": 164101,
+      "name": "Le Combat Continue",
+      "desc": "Commence cet Affrontement avec 45 PSM"
+    },
+    {
+      "id": 164102,
+      "name": "Moisson de Tégument Brute : Style du Péché Originel",
+      "desc": "Début du Tour : lorsqu’il y a 2 Prisonniers Tannés ou moins sur le terrain, gagne un Emplacement supplémentaire\nFin du Tour : gagne 1 [AttackDmgUp] au prochain tour par <color=#ff6000><mark=#ff000040><b><u>Prisonnier Tanné sur le terrain</u></b></mark></color>",
+      "flavor": "Le cuir du transgresseur est arraché, et le péché qui s’y est incrusté est lavé, ne laissant derrière qu’un tégument à récolter."
+    },
+    {
+      "id": 164610,
+      "name": "Volume Intimidant",
+      "desc": "Subit -2% de dégâts finaux par [UnresolvedFeelings] sur soi (-60% max)"
+    },
+    {
+      "id": 164302,
+      "name": "L’Extimité",
+      "desc": "Début de l’Affrontement : applique [BuffetScruple] à tous les ennemis (inclut les Unités de Renfort)\n\nÀ l’Usage de Capacité, <color=#ff6000><mark=#ff000040><b><u>si la cible a [BuffetScruple]</u></b></mark></color>, perd 10 PSM",
+      "flavor": "… Vous êtes là, à l’extrémité de mon corps, et pourtant, vous êtes aussi enracinés dans la partie la plus profonde de moi.",
+      "summary": "Perd des PSM"
+    },
+    {
+      "id": 164303,
+      "name": "Le Moi",
+      "desc": "Lorsque le Pécheur ayant [BuffetScruple] gagne un Duel contre une certaine Capacité, <color=#ff6000><mark=#ff000040><b><u>Le Dieu Cramoisi gagne 1 [BuffetDream]</u></b></mark></color>\nLorsque Le Dieu Cramoisi atteint 5 Instances de [BuffetDream], il gagne un nouveau comportement ; gagner le Duel contre la Capacité de ce nouveau comportement fera gagner l’Affrontement\n\nAugmente le plafond max d’Intensité et de Compte de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking] à 50 et 15, respectivement\n\nSubit -50% de dégâts de PV et de PSM provenant de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]\n- Panique fixe\n- Fin du Tour : si cette unité est Paniquée, les PSM montent à 0\n\nSubit -70% de dégâts finaux ; la réduction de dégâts diminue de 8% par [BuffetDream]",
+      "flavor": "J’ai vu mon reflet dans l’eau. Mon corps, il a été… complété…"
+    },
+    {
+      "id": 164305,
+      "name": "La Jouissance phallique",
+      "desc": "Début du Tour : si cette unité n’a pas [BuffetRouge] et est à 15 de Compte de [ChargeRouge] ou plus, consomme tout le Compte de [ChargeRouge] et gagne jusqu’au max d’Instance de [BuffetRouge] ; puis, regagne 2 PSM par Compte de [ChargeRouge] consommé\n\nÀ l’Usage de Capacité, si cette unité n’a pas [BuffetRouge] et est à 10 de Compte de [ChargeRouge] ou plus, consomme 10 de Compte de [ChargeRouge] pour gagner +2 de Puissance de Pièce",
+      "flavor": "Il y a des conditions pour goûter aux plaisirs de la vie, et comme c’est le cas avec toutes les choses conditionnelles, ce plaisir charnel est destiné à échouer.\n\nLes limites et fins stipulées l’ont jugé ainsi.",
+      "summary": "Consomme du Compte de Pulsation pour gagner de la Puissance de Pièce"
+    },
+    {
+      "id": 164701,
+      "name": "Vicarius Dei",
+      "desc": "Subit -50% de dégâts de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]\n\nApplique l’effet de [PanicChangeLock]\nin du Tour : si cette unité est Paniquée, remet les PSM à 30\n\nDébut de l’Affrontement :\n- Met les PSM à 30\n- Gagne 2 [UnstableConnection]\n\nUtilise une Capacité puissante tous les 3 tours\n- Durant ce tour, lorsque touché par un Pécheur, gagne 1 [ParryingResultDown] (une fois par Pécheur)\n\nLorsque les PV de cette unité tombent à 1 ou moins, entre dans une nouvelle Phase",
+      "flavor": "Le Pasteur du Dieu d’Obsidienne qui affecte la punition à ceux qui se sont égarés.",
+      "summary": "Utilise une Capacité puissante tous les 3 tours\nÀ 1 PV ou moins, entre dans une nouvelle phase\nSubit moins de dégâts de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]"
+    },
+    {
+      "id": 164702,
+      "name": "Bougies Sacrées du Châtiment",
+      "desc": "Début du Tour : <color=#ff6000><mark=#ff000040><b><u>invoque 2 Bougies du Châtiment</u></b></mark></color>\n- Invoque <color=#ff6000><mark=#ff000040><b><u>+1 Bougie du Châtiment supplémentaire</u></b></mark></color> au Début du Tour à chaque nouveau tour\n- Jusqu’à 4 Bougies du Châtiment peuvent exister simultanément sur le terrain\n\nChaque fois qu’une Bougie du Châtiment est détruite, le Gardien gagne 1 [Vulnerable]\n\nÀ l’Usage de Capacité :\n- <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a 1 de Vitesse, convertit toutes les Pièces sur la Capacité de cette unité en [SuperCoin]s, gagne +2 de Puissance Finale et inflige +100% de dégâts</u></b></mark></color>\n- S’il n’y a plus de Bougie du Châtiment sur le terrain, -1 de Puissance de Duel",
+      "flavor": "La bougie qui frappe les pécheurs qui osent défier le destin alloué par la grande surface.",
+      "summary": "Invoque une Bougie du Châtiment à chaque tour, gagne [Vulnerable] quand une Bougie est détruite\nSi la cible principale a 1 de Vitesse, renforce la Capacité"
+    },
+    {
+      "id": 164704,
+      "name": "Conservation Parfaite",
+      "desc": "Début de l’Affrontement : <color=#ff6000><mark=#ff000040><b><u>gagne 3 d’Intensité de [ChargeNoir]</u></b></mark></color>\n\nGagne 1 d’Intensité de [ChargeNoir] tous les 10 de Compte de [ChargeNoir] cumulés que cette unité a consommés dans cet Affrontement\n\nDébut du Tour : à moins de 10 de Compte de [ChargeNoir], gagne +5 de Compte de [ChargeNoir]\n\nL’effet “Fin du Tour : perd 1 de Compte” de [ChargeNoir] ne se déclenche pas",
+      "flavor": "Au sein du Système Sisyphe, la conservation elle-même est parfaitement préservée.",
+      "summary": "Gagne de l’Intensité de [ChargeNoir] en consommant du Compte de [ChargeNoir] cumulativement\nLe Compte de [ChargeNoir] n’est pas perdu à la Fin du Tour\nDébut de l’Affrontement : gagne de l’Intensité de [ChargeNoir]"
+    },
+    {
+      "id": 164711,
+      "name": "… Impossible !",
+      "desc": "Début du Tour : des Pécheurs aléatoires gagnent [GoldenHideWarderFirstPhase] et [GoldenFabricWarderFirstPhase]",
+      "flavor": "“Ce qui trahit l’inertie et le changement… n’est réservé à nul altre que Dieu… !!!”",
+      "summary": "Des Pécheurs aléatoires gagnent [GoldenHideWarderFirstPhase] et [GoldenFabricWarderFirstPhase] à chaque tour"
+    },
+    {
+      "id": 164804,
+      "name": "Conservation Parfaite",
+      "desc": "Gagne 1 d’Intensité de [ChargeNoir] tous les 10 de Compte de [ChargeNoir] cumulés que cette unité a consommés dans cet Affrontement\n\nPremier Début de Tour après le changement de Phase : à moins de 5 d’Intensité de [ChargeNoir], <color=#ff6000><mark=#ff000040><b><u>fait monter l’Intensité de [ChargeNoir] jusqu’à 5</u></b></mark></color> ; puis, gagne de la <color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color> égale à l’Intensité de [ChargeNoir] gagnée pour le reste de la Phase\n\nDébut du Tour : à moins de 10 de Compte de [ChargeNoir], gagne +5 de Compte de [ChargeNoir]\n\nL’effet “Fin du Tour : perd 1 de Compte” de [ChargeNoir] ne se déclenche pas\n\n+5 de plafond max de Compte de [ChargeNoir]\n- À 10 d’Intensité de [ChargeNoir] ou plus, +10 de plafond max de Compte de [ChargeNoir] à la place",
+      "flavor": "Au sein du Système Sisyphe, la conservation elle-même est parfaitement préservée.",
+      "summary": "Gagne de l’Intensité de [ChargeNoir] en consommant du Compte de [ChargeNoir] cumulativement\nLe Compte de [ChargeNoir] n’est pas perdu à la Fin du Tour\nPremier Tour après le changement de Phase : gagne de l’Intensité de [ChargeNoir] jusqu’à 5 et gagne [Vulnerable] égal à l’Intensité de [ChargeNoir] gagnée"
+    },
+    {
+      "id": 164904,
+      "name": "Conservation Parfaite",
+      "desc": "Gagne 1 d’Intensité de [ChargeNoir] tous les 10 de Compte de [ChargeNoir] cumulés que cette unité a consommés dans cet Affrontement\n\nPremier Début de Tour après le changement de Phase : à moins de 10 d’Intensité de [ChargeNoir], <color=#ff6000><mark=#ff000040><b><u>fait monter l’Intensité de [ChargeNoir] jusqu’à 10</u></b></mark></color> ; puis, gagne de la <color=#ff6000><mark=#ff000040><b><u>[Vulnerable]</u></b></mark></color> égale à l’Intensité de [ChargeNoir] gagnée pour le reste de la Phase (une fois par Affrontement)\n\nDébut du Tour : à moins de 10 de Compte de [ChargeNoir], gagne +5 de Compte de [ChargeNoir]\n\nL’effet “Fin du Tour : perd 1 de Compte” de [ChargeNoir] ne se déclenche pas\n\n+10 de plafond max de Compte de [ChargeNoir]",
+      "flavor": "Au sein du Système Sisyphe, la conservation elle-même est parfaitement préservée.",
+      "summary": "Gagne de l’Intensité de [ChargeNoir] en consommant du Compte de [ChargeNoir] cumulativement\nLe Compte de [ChargeNoir] n’est pas perdu à la Fin du Tour\nPremier Tour après le changement de Phase : gagne de l’Intensité de [ChargeNoir] jusqu’à 10 et gagne [Vulnerable] égal à l’Intensité de [ChargeNoir] gagnée (une fois par Affrontement)"
+    },
+    {
+      "id": 164801,
+      "name": "Comme Ordonné par la Règle de Conservation",
+      "desc": "Subit -50% de dégâts de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]\n\nGagne les effets de [PanicChangeLock] ; si cette unité est Paniquée à la Fin du Tour, remet les PSM à 30\n\nPremier Début de Tour : gagne les effets suivants :\n- Monte les PSM à 45\n- Gagne 100 [SpreadingVoiceSecondPhase] et 3 [LeaderVoiceSecondPhase]\n- L’Intensité et le Compte de [ChargeNoir] sont conservés depuis la Phase précédante",
+      "summary": "[PanicChangeLock]\nL’Intensité et le Compte de [ChargeNoir] sont conservés depuis la Phase précédante\nSubit moins de dégâts de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]"
+    },
+    {
+      "id": 164802,
+      "name": "Dies Irae",
+      "desc": "Début du Tour : si cette unité a [SpreadingVoiceSecondPhase], gagne un nouveau comportement et utilise une <color=#ff6000><mark=#ff000040><b><u>Capacité puissante : “Jugement… Sentence… Condamnation !”</u></b></mark></color>\n- +20 de Vitesse Min & Max pour le tour\n- <color=#ff6000><mark=#ff000040><b><u>Si le Gardien perd le Duel</u></b></mark></color> en suivant ce comportement, gagne un comportement changé au prochain tour et <color=#ff6000><mark=#ff000040><b><u>utilise une Capacité puissante : “La Mort S’abatte sur le Condamné”</u></b></mark></color>\n\nChaque fois que [SpreadingVoiceSecondPhase] et [EncompassingVoiceSecondPhase] sont converties, <color=#ff6000><mark=#ff000040><b><u>regagne 45 PSM</u></b></mark></color> et <color=#ff6000><mark=#ff000040><b><u>gagne 1 [LeaderVoiceSecondPhase]</u></b></mark></color>\n\nÀ 1 PV ou moins, entre dans une nouvelle Phase",
+      "flavor": "Ceux qui ont échoué à se repentir à travers la punition périront lors du Jour du Jugement.",
+      "summary": "Utilise une Capacité puissante si cette unité a [SpreadingVoiceSecondPhase]\nEn Duel Perdu avec ce comportement, utilise “La Mort S’abatte sur le Condamné” au prochain tour"
+    },
+    {
+      "id": 164901,
+      "name": "“Comme Ordonné par la Règle de Conservation”",
+      "desc": "<color=#ff6000><mark=#ff000040><b><u>À 10 Clash ou plus</u></b></mark></color>, ladite Capacité <color=#ff6000><mark=#ff000040><b><u>gagne de la Puissance de Duel égale au (Compte de Clash)</u></b></mark></color>\n\nPour la [Combustion], le [Laceration], le [Vibration], la [Burst] et la [Sinking] :\n- <color=#ff6000><mark=#ff000040><b><u>Plafond d’Intensité max : 50\n- Plafond de Compte max : 15</u></b></mark></color>\n- Subit -75% de dégâts des effets ci-dessus\n\nApplique l’effet de [PanicChangeLock] et <color=#ff6000><mark=#ff000040><b><u>les PSM de cette unité ne tombent pas en dessous de 0</u></b></mark></color>\n\nPremier Début de Tour après l’arrivée :\n- Monte les PSM à 45\n- Gagne 100 [SpreadingVoiceThirdPhase] et 3 [LeaderVoiceThirdPhase] (une fois par Affrontement)\n- L’Intensité et le Compte de [ChargeNoir] sont conservés depuis la Phase précédante",
+      "summary": "À 10 de Compte de Clash ou plus, gagne de la Puissance de Duel\nSubit moins de dégâts de [Combustion], de [Laceration], de [Vibration], de [Burst] et de [Sinking]"
+    },
+    {
+      "id": 164902,
+      "name": "“Dies Irae”",
+      "desc": "Début du Tour : si cette unité a [SpreadingVoiceThirdPhase], gagne un nouveau comportement et utilise une <color=#ff6000><mark=#ff000040><b><u>Capacité puissante : “Avez-vous sérieusement l’intention de détruire le Système Sisyphe ?”</u></b></mark></color>\n- +20 de Vitesse Min & Max pour le tour\n- <color=#ff6000><mark=#ff000040><b><u>Si le Chapelain perd le Duel</u></b></mark></color> en suivant ce comportement, gagne un comportement changé au prochain tour et <color=#ff6000><mark=#ff000040><b><u>utilise une Capacité puissante : “Bannissement du Système”</u></b></mark></color>\n\nChaque fois que [SpreadingVoiceThirdPhase] et [EncompassingVoiceThirdPhase] sont converties, <color=#ff6000><mark=#ff000040><b><u>regagne 45 PSM</u></b></mark></color> et <color=#ff6000><mark=#ff000040><b><u>gagne 1 [LeaderVoiceThirdPhase]</u></b></mark></color>",
+      "flavor": "Si te faire punir n’était pas suffisant pour te faire réfléchir, alors je suppose qu’il est l’heure du jugement. Suffisamment pour te tuer, bien sûr.",
+      "summary": "Utilise une Capacité puissante si cette unité a [SpreadingVoiceThirdPhase]\nEn Duel Perdu avec ce comportement, utilise “Bannissement du Système” au prochain tour"
+    },
+    {
+      "id": 165002,
+      "name": "Péché Incendié",
+      "desc": "Gagne des PV max égaux à 1% des PV max du Gardien\n\nLorsque cette unité est sous-ciblée par une Capacité de Pécheur, subit -50% de dégâts de ladite Capacité\n\nEn étant vaincu :\n- Donne 1 ressource E.G.O. de toutes les Affinités\n- Le dernier Pécheur ayant attaqué cette unité regagne 5 PSM\n  · Si ledit Pécheur a [Binding], regagne 10 PSM à la place\n  · Si le “dernier Pécheur” ayant attaqué cette unité ne peut pas être déterminé, les effets ci-dessus s’appliquent au Pécheur ayant les plus bas PSM",
+      "summary": "Subit moins de dégât lorsque sous-ciblé\nÀ la mort, donne des ressources E.G.O. ; soigne les PSM de l’attaquant\nGagne des PV max selon les PV max du Gardien"
     }
   ]
 }

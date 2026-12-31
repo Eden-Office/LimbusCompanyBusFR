@@ -685,6 +685,29 @@
       "name": "Flots Nés des Larmes du Dragon [龍淚成濤]",
       "desc": "(3) Les Capacités de Base des Identités <Ceux Qui Gouvernent> et <Ceux Qui Servent> gagnent +1 de Puissance Finale\n\n+1 de plafond de remise de Déséquilibre par Affrontement de la Synergie (2)\n\nLe suivant s’applique à et ne compte que les Identités ayant les Mots-Clés de Trait <Ceux Qui Gouvernent> ou <Ceux Qui Servent> :\nTous les 3 de somme totale de (Déséquilibres empêchés par Synergie (2) + Déséquilibres subis), gagne 1 [YesdragonEnhance] (exclut les Déséquilibres forcés ; inclut les Identités de Renfort)\n\nSi cette Identité a le Mot-Clé de Trait <Est>, Avant l’Attaque de la Capacité E.G.O. “<noparse>Larmes</noparse> du Sang Terni” qu’utilise cette unité, gagne 1 [YesdragonEnhanceHead]",
       "summary": ""
+    },
+    {
+      "id": 2031111,
+      "name": "Rumination Habituelle Obligatoire des Heures Supplémentaires Nocturnes",
+      "desc": "Début du Combat : 3 Identités alliées avec l’Ordre de Déploiement le plus tôt qui partagent une faction avec cette unité gagnent les effets suivants :\n- Gagne 2 d’Intensité de [Breath], +1 de Compte de [Breath] et du Bouclier égal à 10% de leurs PV max respectifs\n- À 3 de plus haute Réson. ou plus, gagne 1 [OvertimePayDonQuixote] et 1 [IndigoResultUp]\n- Lorsque Déséquilibrée pour la première fois dans cet Affrontement, gagne du Bouclier égal à 40% de ses PV max (exclut les Déséquilibres forcés)"
+    },
+    {
+      "id": 50011,
+      "name": "Cadeaux des Fêtes, Arbres de Noël et un Enfant en Pleurs",
+      "desc": "[SynergyActivationConditions]\nActive les effets suivants selon le nombre d’E.G.O. “Festivité”, d’E.G.O. “Cauchemar de Noël” et d’E.G.O. “Émission Spéciale : Service de Noël” équipés remplissant les conditions stipulées dans les [SynergyActivationConditions_OvertimeReindeer] (inclut les Identités qui ne sont pas sur le terrain)\n\n[SynergyActivationEffect]\n(2)\nPour chaque E.G.O. équipé remplissant les [SynergyActivationConditions_OvertimeReindeer], ses Capacités E.G.O. respectives infligent +(40 / # de Pièces)% de dégâts sur la cible principale (+(200 / # de Pièces)% de dégâts max ; arrondi à l’inférieur)",
+      "summary": "(2) Les Capacités E.G.O. remplissant les [SynergyActivationConditions_OvertimeReindeer] infligent plus de dégâts"
+    },
+    {
+      "id": 50012,
+      "name": "Cadeaux des Fêtes, Arbres de Noël et un Enfant en Pleurs",
+      "desc": "(3)\nÀ la Fin de l’Attaque d’une Capacité E.G.O. remplissant les [SynergyActivationConditions_OvertimeReindeer], l’Identité alliée ayant utilisé ladite Capacité gagne 1 [ChristmasGiftBox] au prochain Début de Tour (une fois par tour par Identité)\n\nDébut de Tour : si un allié a [ChristmasGiftBox], inflige 1 [ChristmasCryingChild] à 1 ennemi ciblable ayant les plus hauts PV max (une fois par tour ; en Affrontement Ciblé, à 1 Partie)",
+      "summary": "(3) À la Fin de l’Attaque d’une Capacité E.G.O. remplissant les [SynergyActivationConditions_OvertimeReindeer], applique [ChristmasGiftBox] au prochain Début de Tour à l’unité alliée ayant utilisé ladite Capacité. Si un allié a [ChristmasGiftBox] au Début du Tour, inflige [ChristmasCryingChild] à 1 ennemi ayant les plus hauts PV max"
+    },
+    {
+      "id": 50013,
+      "name": "Cadeaux des Fêtes, Arbres de Noël et un Enfant en Pleurs",
+      "desc": "(5)\nLes effets de Synergie (3) donnent 2 [ChristmasGiftBox] à la place de 1\n\nLes Identités alliées ayant [ChristmasGiftBox], utilisant une Capacité 3 (inclut les Capacités E.G.O.), infligent +(60 / # de Pièces)% de dégâts contre les cibles ayant [ChristmasCryingChild] (arrondi à l’inférieur)\n- Si ladite Identité est une [PersonalityVibration], une [PersonalitySinking] ou une [PersonalityBreath], inflige +(120 / # de Pièces)% de dégâts à la place (arrondi à l’inférieur)\n\nRéduit de moitié la quantité de PSM et de resspirces E.G.O. consommés en utilisant une Capacité d’Éveil d’un E.G.O. remplissant les [SynergyActivationConditions_OvertimeReindeer] pour la première fois dans un Affrontement (arrondi à l’inférieur)",
+      "summary": "(5) Inflige plus de dégâts en utilisant une Capacité 3 (inclut les Capacités E.G.O.) contre des cibles ayant [ChristmasCryingChild] ; en utilisant une Capacité E.G.O. d’Éveil pour la première fois dans un Affrontement, réduit de moitié la quantité de PSM et de ressources E.G.O. consommés"
     }
   ]
 }

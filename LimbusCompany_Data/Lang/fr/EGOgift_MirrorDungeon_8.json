@@ -286,6 +286,102 @@
           "simpleDesc": "Inflige des dégâts de Gourmandise à un ennemi aléatoire"
         }
       ]
+    },
+    {
+      "id": 9314,
+      "name": "Obéissez à Ma Supervision, Je Vous Prie",
+      "desc": "Alliés avec Capacités à Pièces Positives : gagne +(8 / # de Pièces) de Puissance de Pièce (gagne au moins 1 de Puissance de Pièce, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nAlliés avec Capacités à Pièces Négatives : gagne +(8 / # de Pièces) de Puissance Finale (gagne au moins 1 de Puissance Finale, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nEn Touche en utilisant des Capacités Contondantes, inflige 1 [DefenseDown]\nLes Capacités Contondantes infligent +50% de dégâts aux Boucliers ennemis\n\nFin du Combat : lance un <noparse>Prisonnier Tanné</noparse> sur 1 ennemi aléatoire et inflige 30~120 dégâts Contondants\n- Répète l’effet ci-dessus (Compte de Tour actuel) fois (6 max)\n\nFin du Combat : inflige 1 [RestrictDeniedExtreme] à l’ennemi ayant infligé le plus de dégâts aux alliés\nFin du Combat : à 3 (somme de [RestrictDeniedExtreme] sur tous les ennemis) ou plus, le Superviseur entre dans l’Affrontement. Puis, il inflige 360~1080 dégâts Contondants à tous les ennemis, inflige 2 [Vulnerable] au prochain tour et retire [RestrictDeniedExtreme] de toutes les cibles (2 fois par Affrontement)",
+      "simpleDesc": [
+        {
+          "abilityID": 9314,
+          "simpleDesc": "Inflige [DefenseDown]"
+        },
+        {
+          "abilityID": 93141,
+          "simpleDesc": "Inflige plus de dégâts aux Boucliers"
+        },
+        {
+          "abilityID": 93142,
+          "simpleDesc": "Lance un Prisonnier Tanné"
+        },
+        {
+          "abilityID": 93143,
+          "simpleDesc": "Inflige [RestrictDeniedExtreme]"
+        },
+        {
+          "abilityID": 93144,
+          "simpleDesc": "Fait venir le Superviseur"
+        }
+      ]
+    },
+    {
+      "id": 9315,
+      "name": "Fouet-Épée du Dieu Cramoisi",
+      "desc": "Alliés avec Capacités à Pièces Positives : gagne +(8 / # de Pièces) de Puissance de Pièce (gagne au moins 1 de Puissance de Pièce, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nAlliés avec Capacités à Pièces Négatives : gagne +(8 / # de Pièces) de Puissance Finale (gagne au moins 1 de Puissance Finale, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nLes alliés <Le Rouge> gagnent les effets suivants :\n- Pour chaque 1% de PV manquants, subit -1% de dégâts (-80% max) et les Capacités Offensives de Base infligent +1% de dégâts\n- Les unités ayant [BuffetSinclair] gagnent +1 de Puissance Finale de Capacité de Base\n- En Réson.-A de Luxure, perd 10% de PV et gagne +2 de Puissance Finale\n\nL’Identité avec l’Ordre de Déploiement le plus tôt gagne les effets suivants :\n- En Touche en utilisant une Capacité Offensive Perçante de Base qui gagne ou consomme du Compte de [Charge] ou une Charge Unique, inflige 1 [BuffetSwordMirror]\n  · Les Capacités qui infligent de l’Intensité ou du Compte de [Laceration] ou de Saignement Unique infligent 2 [BuffetSwordMirror] à la place\n- En Touche de Pièce finale de la Capacité, si la cible principale a le max de [BuffetSwordMirror], inflige des dégâts de Luxure égaux à (10 + Intensité de [Laceration] / 2)% des dégâts finaux (arrondi au supérieur). Puis, [BuffetSwordMirror] expire\n\n[Effet exclusif de Haute Couture::Le Dieu Cramoisi de Le Rouge]\n- En entrant dans l’Affrontement pour la première fois, gagne 3 [BuffetSinclair]",
+      "simpleDesc": [
+        {
+          "abilityID": 9315,
+          "simpleDesc": "Subit moins de dégâts, inflige plus de dégâts"
+        },
+        {
+          "abilityID": 93151,
+          "simpleDesc": "Perd des PV, gagne de la Puissance Finale"
+        },
+        {
+          "abilityID": 93152,
+          "simpleDesc": "Inflige [BuffetSwordMirror]"
+        },
+        {
+          "abilityID": 93153,
+          "simpleDesc": "Inflige des dégâts de Luxure à la cible principale"
+        },
+        {
+          "abilityID": 93154,
+          "simpleDesc": "Gagne [BuffetSinclair]"
+        }
+      ]
+    },
+    {
+      "id": 9316,
+      "name": "Voix Libérée",
+      "desc": "Alliés avec Capacités à Pièces Positives : gagne +(8 / # de Pièces) de Puissance de Pièce (gagne au moins 1 de Puissance de Pièce, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nAlliés avec Capacités à Pièces Négatives : gagne +(8 / # de Pièces) de Puissance Finale (gagne au moins 1 de Puissance Finale, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nDébut de l’Affrontement : applique 30 [UnresolvedFeelingsMirror] à tous les alliés (inclut les Unités de Renfort)\n\nApplique 1 [BirdFree] à 1 allié aléatoire sur le terrain\n\nInflige 6 [WarinessMirror] à tous les ennemis",
+      "simpleDesc": [
+        {
+          "abilityID": 9316,
+          "simpleDesc": "Applique [UnresolvedFeelingsMirror]"
+        },
+        {
+          "abilityID": 93161,
+          "simpleDesc": "Applique [BirdFree]"
+        },
+        {
+          "abilityID": 93162,
+          "simpleDesc": "Inflige [WarinessMirror]"
+        }
+      ]
+    },
+    {
+      "id": 9317,
+      "name": "Bible Sisyphienne",
+      "desc": "Alliés avec Capacités à Pièces Positives : gagne +(8 / # de Pièces) de Puissance de Pièce (gagne au moins 1 de Puissance de Pièce, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nAlliés avec Capacités à Pièces Négatives : gagne +(8 / # de Pièces) de Puissance Finale (gagne au moins 1 de Puissance Finale, inclut les Capacités E.G.O. ; arrondi à l’inférieur)\n\nEn Duel Gagné en utilisant une Capacité de Base qui inflige de l’Intensité ou du Compte de [Vibration] ou de Tremblement Unique, déclenche une [Switch_Vibration] en [VibrationFocusing] sur la cible principale, puis déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1 (une fois par tour par cible)\n- Cet effet ne s’active pas si la cible a des Tremblements Uniques autres que [VibrationFocusing] (sauf [FusionVibration])\n\nEn Duel Gagné en utilisant une Capacité de Base qui consomme ou gagne du Compte de [Charge] ou de Charge Unique, déclenche un [VibrationExplosion] une fois (une fois par Capacité, 3 fois par tour)\n\nLes alliés <Sisyphe> gagnent les effets suivants :\n- Les Capacités de Réson.-A infligent +(# de Capacités dans la chaîne de Réson.-A * 4)% de dégâts (28% max)\n  · Les alliés <Le Noir> infligent +(# de Capacités dans la chaîne de Réson.-A * 7)% de dégâts à la place (49% max)\n\nLes alliés <Le Noir> gagnent les effets suivants :\n- À l’Usage de Capacité, toutes les 2 d’Intensité de [ChargeNoirAlly], gagne +1 de Puissance Finale et inflige +8% de dégâts (5 et 40% max respectivement)\n- Lorsque cette unité subit des dégâts faisant baisser ses PV à 33% ou moins pour la première fois dans cet Affrontement, les PV ne descendent pas en dessous de 33% ; puis, gagne immédiatement du Bouclier égal à 25% des PV max de cette unité (une fois par Identité par Affrontement)",
+      "simpleDesc": [
+        {
+          "abilityID": 9317,
+          "simpleDesc": "Déclenche une [Switch_Vibration] en [VibrationFocusing] ; puis, déclenche un [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93171,
+          "simpleDesc": "Déclenche un [VibrationExplosion]"
+        },
+        {
+          "abilityID": 93172,
+          "simpleDesc": "Inflige plus de dégâts"
+        },
+        {
+          "abilityID": 93173,
+          "simpleDesc": "Gagne de la Puissance Finale, inflige plus de dégâts et gagne du Bouclier"
+        }
+      ]
     }
   ]
 }

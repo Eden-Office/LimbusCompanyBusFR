@@ -118,7 +118,7 @@
                   "desc": "[SuperCoin]"
                 },
                 {
-                  "desc": "Cette Pièce touche toutes les cibles de l’attaque"
+                  "desc": "Cette Pièce attaque toutes les cibles de l’attaque"
                 },
                 {
                   "desc": "[OnSucceedAttack] Inflige 1 [Vibration]"
@@ -296,6 +296,1495 @@
                 },
                 {
                   "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark color=#ff000040><b><u>Inflige des dégâts de PSM égaux à l’Intensité de [Sinking] sur la cible</color></mark></b></u>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164101,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Écorcher",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164102,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Écharner",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Inflige +10% de dégâts par Prisonnier Tanné en vie</u></b></mark></color> sur le terrain\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Laceration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vulnerable] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164103,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Tannage Cérébral",
+          "desc": "[CantChangeTarget]\nCette Capacité priorise les alliés ayant le moins de PV\n\nSi cette unité a échoué à attaquer l’unité ciblée, annule cette Capacité",
+          "flavor": "La technique de traitement de tannage utilise la graisse cérébrale des cuirs originels dépecés. Voilà la recette secrète du SS-S3.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Si la cible est un allié, applique les effets suivants :\n- Ré-insère la cible dans son dos\n- Regagne 1% de PV\n- Regagne 20 PSM\n- Gagne 2 [AttackDmgUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164104,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Division",
+          "desc": "[EndBattle] Invoque jusqu’à 2 Prisonniers Tannés au prochain tour et applique [B3FreshMob]\n\n- Les Prisonniers Tannés invoqués ne peuvent pas dépasser les 6 unités\n- Consomme 0.5% de PV par Prisonnier Tanné invoqué\n- <color=#ff6000><mark=#ff000040><b><u>Désactive cet effet si l’une des deux conditions suivantes est remplie :</u></b></mark></color>\n· Si l’Emplacement de Capacité utilisant cette Capacité est la cible principale de 2 Capacités Offensives ou plus\n· S’il y a 6 Prisonniers Tannés en vie sur le terrain ou plus",
+          "flavor": "Un processus de traitement séparant le Péché Orignel du Tégument Originel",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164105,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Division Massive",
+          "desc": "[EndBattle] Invoque jusqu’à 4 Prisonniers Tannés au prochain tour et applique [B3FreshMob]\n\n- Les Prisonniers Tannés invoqués ne peuvent pas dépasser les 6 unités\n- Consomme 0.5% de PV par Prisonnier Tanné invoqué\n\n[StartBattle] Applique 1 [AttackDmgUp] au prochain tour à tous les alliés",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164106,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Cuir Barattant dans de la Graisse Cérébale : Style du Péché Originel",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Inflige +10% de dégâts par Prisonnier Tanné en vie</u></b></mark></color> sur le terrain\n[StartBattle] Applique 2 [Enhancement] à tous les autres alliés\n[WhenUse] Si cette unité a moins de 50% de PV, gagne +1 de Puissance Finale par Prisonnier Tanné sur le terrain\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "flavor": "En son cerveau se trouvent les cerveaux de pécheurs, se barattant et se mélangeant tandis qu’ils sont tannés par son fluide cérébral.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164107,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Finition Polissante Punissante",
+          "desc": "[CantDuel]\nCette Capacité ne déclenche pas de Capacité Défensive (inclut les Capacités Défensives Affrontables)\n\n[EndSkill] Ordonne à 3 Prisonniers Tannés aléatoires d’utiliser des Capacités aléatoires contre la cible (priorise les alliés qui ne sont pas Déséquilibrés)",
+          "flavor": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +100% de dégâts"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 10 [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Vibration]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164201,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Spray de Graisse Cérébale",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Reduction] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164202,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Lustrage de Graisse Cérébrale",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 5 [DefenseDown] au prochain tour"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Paralysis] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164203,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Embossage Expiatoire",
+          "desc": "",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Soigne 1% de PV aux Parties et au Noyau du Superviseur"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Soigne 1% de PV aux Parties et au Noyau du Superviseur"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164607,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "POUF ! BIM ! KRASH !",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n[StartBattle] Gagne du Bouclier égal à 20% des PV max de cette unité\nAvant l’Attaque, Réutilise la Pièce finale (PV de Bouclier restant / 50% du Bouclier gagné par cette Capacité) fois (2 fois max ; arrondi à l’inférieur)\n- Le Bouclier restant est calculé selon la somme des PV totaux de Bouclier de cette unité (inclut le Bouclier gagné par des effets tels que l’Adversité)\n\n[WhenUse] +1 de Puissance Finale et +1 de Puissance de Pièce tous les 6 ([Vibration] + [Sinking]) sur la cible principale (4 chacun max)\n[DefeatDuel] Gagne les effets suivants :\n- Inflige -75% de dégâts\n- Les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible ; En Touche, n’active pas l’effet de [Sinking] sur la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige ([UnresolvedFeelings] / 3) [Sinking] (10 max)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Si la cible n’a pas [ReliefSense], inflige 1 [Wariness]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164608,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Résonnement à Travers Tout l’Étage",
+          "desc": "[CantChangeTarget]\nPriorise les cibles qui sont en Panique\nLes Pécheurs ayant [ReliefSense] peuvent rediriger cette Capacité vers eux\nCette Capacité ne déclenche pas la Capacité Défensive de la cible\nPeut Affronter en Duel cette Capacité qu’importe la Vitesse\n[WhenUse] Gagne +3 de Poids d’Atq\n- Réduit le gain de Poids d’Atq de 1 par [ReliefSense] sur la cible principale\n[WhenUse] Gagne les effets suivants :\n- +1 de Puissance Finale tous les 4 ([Vibration] + [Sinking]) sur la cible principale (4 max)\n- +1 de Puissance de Duel tous les 3 [Wariness] sur la cible principale (3 max)\n- Inflige +([Wariness] sur la cible * 10)% de dégâts (100% max ; calculé séparément pour chaque cible)\n[DefeatDuel] Gagne les effets suivants :\n- Inflige -50% de dégâts\n- Les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible ; En Touche, n’active pas l’effet de [Sinking] sur la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +3 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige de la [Sinking] égale à [UnresolvedFeelings] (15 max)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige de la [Sinking] égale à [UnresolvedFeelings] (15 max)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164609,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "POUF ! BIM ! KRASH ! BOUM-CRASH !",
+          "desc": "Cette Capacité ne déclenche pas la Capacité Défensive de la cible\nPeut Affronter en Duel cette Capacité qu’importe la Vitesse\n[StartBattle] Gagne du Bouclier égal à 30% des PV max de cette unité\n- Avant l’Attaque, Réutilise la Pièce finale (PV de Bouclier restant / 25% du Bouclier gagné par cette Capacité) fois (3 fois max ; arrondi à l’inférieur)\n- Le Bouclier restant est calculé selon la somme des PV totaux de Bouclier de cette unité (inclut le Bouclier gagné par des effets tels que l’Adversité)\n[WhenUse] Gagne les effets suivants :\n- +1 de Puissance Finale et +1 de Puissance de Pièce tous les 6 ([Vibration] + [Sinking]) sur la cible principale (4 chacun max)\n- +1 de Puissance de Duel tous les 2 [Wariness] sur la cible principale (5 max)\n- Inflige +([Wariness] sur la cible * 10)% de dégâts (100% max ; calculé séparément pour chaque cible)\n[DefeatDuel] Gagne les effets suivants :\n- Inflige -75% de dégâts\n- Les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible ; En Touche, n’active pas l’effet de [Sinking] sur la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige ([UnresolvedFeelings] / 2) [Sinking] (15 max)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] Si la cible n’a pas [ReliefSense], inflige 1 [Wariness]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164306,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "La Jouissance",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Regagne 15 PSM et gagne +2 de Puissance de Duel par Personnel de Direction Le Rouge</u></b></mark></color> sur le terrain\n[WhenUse] Si <color=#ff6000><mark=#ff000040><b><u>tout le Personnel de Direction Le Rouge est vaincu</u></b></mark></color>, -3 de Puissance de Duel\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Gagne 1 [BuffetDream]</u></b></mark></color>\n- Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill] Convertit le [BuffetScruple] sur la cible principale en [BuffetResolve]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Active le [Laceration] sur la cible 3 fois. La cible perd 3 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164308,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Le Nom-du-Père",
+          "desc": "[StartBattle] <color=#ff6000><mark=#ff000040><b><u>Si cette unité a [BuffetRouge]</u></b></mark></color>, convertit toutes les Pièces de cette Capacité en [SuperCoin]s\n[WhenUse] +1 de Puissance de Pièce tous les 4 [Laceration] sur la cible principale (2 max)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a [BuffetScruple], perd 2 de Poids d’Atq</u></b></mark></color>\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill] Retire [BuffetScruple] de la cible principale",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [BoneNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [BoneNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [BoneNail]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [BoneNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164309,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "La Castration",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\nNe peut pas être Déséquilibré avant d’utiliser cette Capacité\n\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si cette unité a moins de 5 [BuffetDream], convertit toutes les Pièces sur cette Capacité en [SuperCoin]</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a [BuffetScruple]</u></b></mark></color>, -3 de Puissance de Pièce\n[WhenUse] +2 de Puissance Finale tous les 6 [Laceration] sur la cible principale (6 max)\n[DefeatDuel] Inflige -80% de dégâts, les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible <color=#ff6000><mark=#ff000040><b><u>et gagne 1 [BuffetDream]</u></b></mark></color>",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Active le [Laceration] sur la cible une fois. La cible perd 1 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Active le [Laceration] sur la cible 2 fois. La cible perd 2 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164310,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Le Trait unaire",
+          "desc": "[DuelCounter]\n[WhenUse] +1 de Puissance de Pièce tous les 4 [Laceration] sur la cible principale (2 max)\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Gagne +1 de Poids d’Atq toutes les 5 de somme totale de [BoneNail] sur tous les ennemis</u></b></mark></color> (4 max)\n[DefeatDuel] Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "<color=#ff6000><mark=#ff000040><b><u>Consomme [BoneNail] sur tous les ennemis</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige des dégâts de Luxure égaux à (Instance de [BoneNail] consommée * 10)% des dégâts finaux de cette Pièce"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Laceration] tous les 4 [BoneNail] consommés (5 max)"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164313,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "La Jouissance",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n\n[WhenUse] Si <color=#ff6000><mark=#ff000040><b><u>la cible principale a [BuffetScruple]</u></b></mark></color>, perd 20 PSM et -3 de Puissance de Pièce\n[DefeatDuel] \n- <color=#ff6000><mark=#ff000040><b><u>Gagne 1 [BuffetDream]</u></b></mark></color>\n- Inflige -80% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill] Convertit le [BuffetScruple] sur la cible principale en [BuffetResolve]",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Laceration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [Laceration]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Active le [Laceration] sur la cible 3 fois. La cible perd 3 de Compte de [Laceration]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Condamnation",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Gagne +(# de Bougie du Châtiment sur le terrain) de Poids d’Atq (2 max)</u></b></mark></color>\n[WhenUse]\n- Si la cible principale <color=#ff6000><mark=#ff000040><b><u>a 1 de Vitesse</u></b></mark></color>, inflige +50% de dégâts\n- <color=#ff6000><mark=#ff000040><b><u>+3 de Puissance Finale par Bougie du Châtiment sur le terrain (12 max)</u></b></mark></color>\n- À 15 de Compte de [ChargeNoir] ou plus, consomme 10 de Compte de [ChargeNoir] pour gagner +1 de Puissance de Pièce\n[DefeatDuel] Gagne 3 [Paralysis], inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Sinking] et +1 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Sinking] et +2 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 2 [Binding]</u></b></mark></color> au prochain tour\n- <color=#ff6000><mark=#ff000040><b><u>Inflige 4 [Binding]</u></b></mark></color> à la place à la cible principale",
+                  "summary": "Inflige 2 [Binding] au prochain tour ; 4 à la place à la cible principale"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 3 [Sinking] et +3 de Compte de [Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Vostre immoralité vos comprimera.",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n[BeforeAttack] Gagne +(# de Bougie du Châtiment sur le terrain) de Poids d’Atq (4 max)\n[WhenUse]\n- Si la cible principale <color=#ff6000><mark=#ff000040><b><u>a 1 de Vitesse</u></b></mark></color>, inflige +100% de dégâts\n- <color=#ff6000><mark=#ff000040><b><u>+3 de Puissance Finale par Bougie du Châtiment sur le terrain (12 max)</u></b></mark></color>\n- S’il n’y a pas de Bougie du Châtiment sur le terrain, -6 de Puissance de Duel\n- À 15 de Compte de [ChargeNoir] ou plus, consomme 10 de Compte de [ChargeNoir] pour gagner +1 de Puissance Finale et +1 de Puissance de Pièce\n[DefeatDuel] Gagne 4 [Paralysis], inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "flavor": "“Les Mannequins chantent…”",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 1 [Binding]</u></b></mark></color> au prochain tour\n- <color=#ff6000><mark=#ff000040><b><u>Inflige 3 [Binding]</u></b></mark></color> à la place à la cible principale",
+                  "summary": "Inflige 1 [Binding] au prochain tour ; 3 à la place à la cible principale"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +2 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 1 [Binding]</u></b></mark></color> au prochain tour\n- <color=#ff6000><mark=#ff000040><b><u>Inflige 3 [Binding]</u></b></mark></color> à la place à la cible principale",
+                  "summary": "Inflige 1 [Binding] au prochain tour ; 3 à la place à la cible principale"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Sinking] et +2 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [BlackStigmata] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Châtiment Divin",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\n[WhenUse]\n- Si la cible principale a <color=#ff6000><mark=#ff000040><b><u>1 de Vitesse</u></b></mark></color>, inflige +100% de dégâts\n- <color=#ff6000><mark=#ff000040><b><u>+2 de Puissance Finale par Bougie du Châtiment sur le terrain (8 max)</u></b></mark></color>\n- S’il n’y a pas de Bougie du Châtiment sur le terrain, -5 de Puissance de Duel\n- Si cette unité a du Compte de [ChargeNoir], consomme tout le Compte de [ChargeNoir] sur soi pour gagner +2 de Puissance de Pièce\n[DefeatDuel] Gagne 4 [Paralysis], inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164803,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Jugement",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\nSi la cible principale a <color=#ff6000><mark=#ff000040><b><u>3/6/9 [ConfessionSecondPhase] ou plus, +2/+3/+5 de Puissance Finale</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a 5/9 [ConfessionSecondPhase] ou plus, gagne +1/+3 de Poids d’Atq</u></b></mark></color>\n[WhenUse] Si cette unité a du Compte de [ChargeNoir], consomme tout le Compte de [ChargeNoir] sur soi pour gagner +2 de Puissance de Pièce\n[DefeatDuel] Gagne 3 [Paralysis], inflige -70% de dégâts finaux et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Cette Pièce <color=#ff6000><mark=#ff000040><b><u>n’attaque que la cible principale</u></b></mark></color>"
+                },
+                {
+                  "desc": "Inflige +(Pourcentage de PV manquants sur soi)% de dégâts (100% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 4 [ExecutionNailSecondPhase]</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164909,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Shift + Suppr",
+          "desc": "Ne déclenche pas la Capacité Défensive de la cible\nSi la cible a <color=#ff6000><mark=#ff000040><b><u>[GoldenHideWarderThirdPhase] ou [GoldenFabricWarderThirdPhase],</u></b></mark></color>, -20 de Puissance de Duel\nNe peut pas être Déséquilibré avant d’utiliser cette Capacité\n[DefeatDuel] Gagne 10 [Vulnerable] ce tour et au prochain tour ; les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible ou faire descendre ses PV en dessous de 1\n[EndSkill] Si le Chapelain a perdu le Duel, <color=#ff6000><mark=#ff000040><b><u>le Chapelain perd 50% de son Bouclier actuel</u></b></mark></color> (0 min)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige des dégâts fixes égaux à 50% des PV actuels de la cible</u></b></mark></color> (0 min)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige des dégâts fixes égaux à 50% des PV actuels de la cible</u></b></mark></color> (0 min)"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige des dégâts fixes égaux à 200% des PV actuels de la cible</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164807,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Jugement… Sentence… Condamnation !",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\nCette Capacité ne déclenche pas la Capacité Défensive de la cible\nNe peut pas être Déséquilibré avant d’utiliser cette Capacité\nSi la cible principale a <color=#ff6000><mark=#ff000040><b><u>3/6/9 [ConfessionSecondPhase] ou plus, +2/+3/+5 de Puissance Finale</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a [GoldenFabricWarderSecondPhase]:</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- -10 de Puissance Finale, -10 de Puissance de Duel</u></b></mark></color>\n[WhenUse] Consomme jusqu’à 40 [SpreadingVoiceSecondPhase] pour :\n- Gagner +3 de Puissance Finale\n- Infliger +50% de dégâts\n[WhenUse] Inflige +(Instance de [SpreadingVoiceSecondPhase])% de dégâts ; à la Fin de l’Attaque, consomme toute [SpreadingVoiceSecondPhase] sur soi\n- <color=#ff6000><mark=#ff000040><b><u>En Duel Perdu, cet effet ne s’active pas</u></b></mark></color>\n[WhenUse] Si cette unité a du Compte de [ChargeNoir], consomme tout le Compte de [ChargeNoir] sur soi pour gagner +2 de Puissance de Pièce\n[DefeatDuel] Gagne 5 [Paralysis], inflige -75% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill]\n- Gagne 2 [Vulnerable] au prochain tour\n- Termine ce tour",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Active les effets de [ConfessionSecondPhase] sur la cible, puis les consomme tous</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "En <color=#ff6000><mark=#ff000040><b><u>Duer Perdu</u></b></mark></color>, cette Pièce <color=#ff6000><mark=#ff000040><b><u>n’attaque que la cible principale</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Inflige 9 [RestrainingNailSecondPhase]</u></b></mark></color>"
+                },
+                {
+                  "desc": "[OnSucceedAttack] S’il s’agit de la cible principale, inflige 3 [BlackStigmata]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164903,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "“Jugement.”",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\nSi la cible principale a <color=#ff6000><mark=#ff000040><b><u>3/6/9 [ConfessionThirdPhase] ou plus, +2/+3/+5 de Puissance Finale</u></b></mark></color>\n[BeforeAttack] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a 5/9 [ConfessionThirdPhase] ou plus, gagne +1/+3 de Poids d’Atq</u></b></mark></color>\n[WhenUse] Si cette unité a du Compte de [ChargeNoir], consomme tout le Compte de [ChargeNoir] sur soi pour gagner +2 de Puissance de Pièce\n[DefeatDuel] Gagne 3 [Paralysis], inflige -75% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Cette Pièce <color=#ff6000><mark=#ff000040><b><u>n’attaque que la cible principale</u></b></mark></color>"
+                },
+                {
+                  "desc": "Inflige +(Pourcentage de PV manquants sur soi)% de dégâts (100% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 4 [ExecutionNailThirdPhase]</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164907,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Avez-vous sérieusement l’intention de détruire le Système Sisyphe ?",
+          "desc": "Peut Affronter en Duel cette Capacité qu’importe la Vitesse\nCette Capacité ne déclenche pas la Capacité Défensive de la cible\nNe peut pas être Déséquilibré avant d’utiliser cette Capacité\nInflige +5% de dégâts par [ConfessionThirdPhase] sur la cible (contre chaque cible séparément)\n<color=#ff6000><mark=#ff000040><b><u>Si la cible principale a 3/6/9 [ConfessionThirdPhase] ou plus, +2/+3/+5 de Puissance Finale</u></b></mark></color>\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si la cible principale a [GoldenFabricWarderThirdPhase]:\n- -10 de Puissance Finale\n- -10 de Puissance de Duel</u></b></mark></color>\n- Toutes les cibles de cette Capacité <color=#ff6000><mark=#ff000040><b><u>gagnent du Bouclier égal à 50% de leurs PV max, respectivement</u></b></mark></color> ; le Bouclier gagné avec cet effet est retiré du total de Bouclier du Pécheur à la Fin de l’Attaque\n[WhenUse] Consomme jusqu’à 40 [SpreadingVoiceThirdPhase] pour :\n- Gagner +3 de Puissance Finale\n- Infliger +50% de dégâts\n[WhenUse] Inflige +(Instance de [SpreadingVoiceThirdPhase])% de dégâts ; à la Fin de l’Attaque, consomme toute [SpreadingVoiceThirdPhase] sur soi\n- <color=#ff6000><mark=#ff000040><b><u>En Duel Perdu, cet effet ne s’active pas</u></b></mark></color>\n[WhenUse] Si cette unité a du Compte de [ChargeNoir], consomme tout le Compte de [ChargeNoir] sur soi pour gagner +2 de Puissance de Pièce\n[DefeatDuel] Gagne 5 [Paralysis], inflige -90% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible\n[EndSkill]\n- Gain 2 [Vulnerable] au prochain tour\n- Termine ce tour",
+          "coinlist": [
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": []
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Déclenche une [Switch_Vibration] en [VibrationFocusing]</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Active les effets de [ConfessionThirdPhase] sur la cible, puis les consomme tous</u></b></mark></color>"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "En <color=#ff6000><mark=#ff000040><b><u>Duel Perdu</u></b></mark></color>, cette Pièce <color=#ff6000><mark=#ff000040><b><u>n’attaque que la cible principale</u></b></mark></color>\n<color=#ff6000><mark=#ff000040><b><u>- [DefeatDuelAttack] Inflige 9 [RestrainingNailThirdPhase]</u></b></mark></color>"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Déclenche un [VibrationExplosion] 2 fois ; puis, réduit le Compte de [Vibration] de la cible de 2"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Rendez-le Moi…",
+          "desc": "Si la cible a équipé des Capacités Défensives, inflige -90% de dégâts\n+1 de Puissance de Duel par [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Base tous les 5 [TangleBlackYarn] sur la cible (2 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Remettez-le-Moi…",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Peut Affronter en Duel cette Capacité qu’importe la Vitesse</u></b></mark></color>\nGagne de la Puissance de Duel égale aux [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Duel tous les 3 [TangleBlackYarn] sur la cible principale (8 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Si la cible <color=#ff6000><mark=#ff000040><b><u>a 15 [TangleBlackYarn] ou plus, Déséquilibre la cible</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163703,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Ne Me Le Prenez Pas…",
+          "desc": "Gagne de la Puissance de Duel égale aux [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Base tous les 5 [TangleBlackYarn] sur la cible principale (2 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163704,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Enroulé et Enchevêtré",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Peut Affronter en Duel cette Capacité qu’importe la Vitesse</u></b></mark></color>\nGagne de la Puissance de Duel égale aux [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Duel tous les 3 [TangleBlackYarn] sur la cible (8 max)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +4 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Si la cible <color=#ff6000><mark=#ff000040><b><u>a 15 [TangleBlackYarn] ou plus, Déséquilibre la cible</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163705,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Agitation d’un Être d’Antan",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Peut Affronter en Duel cette Capacité qu’importe la Vitesse</u></b></mark></color>\nPerds de la Puissance de Duel égale aux [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Base tous les 3 [TangleBlackYarn] sur la cible principale (3 max)\n[WhenUse] Si la cible principale a 15 [TangleBlackYarn] ou plus, +3 de Puissance de Base",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Si la cible <color=#ff6000><mark=#ff000040><b><u>a 15 [TangleBlackYarn] ou plus, Déséquilibre la cible</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163706,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Enchevêtrement",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Peut Affronter en Duel cette Capacité qu’importe la Vitesse</u></b></mark></color>\nPerds de la Puissance de Duel égale aux [HeavyBlackYarn] sur soi\n[WhenUse] +1 de Puissance de Base tous les 3 [TangleBlackYarn] sur la cible principale (3 max)\n[WhenUse] Si la cible principale a 15 [TangleBlackYarn] ou plus, +3 de Puissance de Base",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +2 de Compte de [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 5 [TangleBlackYarn]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 5 [TangleBlackYarn]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163707,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Gueule Abyssale",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>Peut Affronter en Duel cette Capacité qu’importe la Vitesse</u></b></mark></color>\n[StartBattle] +1 de Puissance de Base et inflige +10% de dégâts tous les 2 [TangleBlackYarn] sur la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 5 [TangleBlackYarn]"
+                },
+                {
+                  "desc": "[DefeatDuelAttack] <color=#ff6000><mark=#ff000040><b><u>Retire 10 [TangleBlackYarn]</u></b></mark></color> sur la cible"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Si la cible est <color=#ff6000><mark=#ff000040><b><u>Déséquilibrée</u></b></mark></color> ou si la cible <color=#ff6000><mark=#ff000040><b><u>a 20 [TangleBlackYarn] ou plus</u></b></mark></color>, Réutilise cette Pièce (une fois par Capacité)"
+                },
+                {
+                  "desc": "[ReUseOnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige des dégâts fixes égaux à 150% des PV max de la cible</u></b></mark></color>"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 163708,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Épuration",
+          "desc": "[DuelCounter]\n[WhenUse] +1 de Puissance de Base tous les 2 [TangleBlackYarn] sur la cible\n[WinDuel] <color=#ff6000><mark=#ff000040><b><u>Retire tout l’[TangleBlackYarn] sur la cible</u></b></mark></color>, puis, retire tout [SickBlackYarn] de la Partie ayant utilisé cette Capacité\n[DefeatDuel] <color=#ff6000><mark=#ff000040><b><u>Retire tout l’[TangleBlackYarn] sur la cible</u></b></mark></color>, puis réduit de moitié le [SickBlackYarn] de la Partie ayant utilisé cette Capacité (arrondi au supérieur)",
+          "flavor": "Hélas, les vestiges de l’ère d’antan ne peuvent être épurés durant l’Ère de la Grande Surface.",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Burst]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 3 [Binding] au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164701,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Vous avez péché…",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>+2 de Puissance Finale par Bougie du Châtiment sur le terrain</u></b></mark></color> (8 max)\n- À 10 de Compte de [ChargeNoir] ou plus, +1 de Puissance de Duel\n[WhenUse] Gagne +3 de Compte de [ChargeNoir]\n[DefeatDuel] Les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Sinking]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164702,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Expiez vos pechiés.",
+          "desc": "[WhenUse]\n- <color=#ff6000><mark=#ff000040><b><u>+3 de Puissance Finale par Bougie du Châtiment sur le terrain</u></b></mark></color> (12 max)\n- À 15 de Compte de [ChargeNoir] ou plus, consomme 5 de Compte de [ChargeNoir] pour gagner +2 de Puissance Finale\n[WhenUse] Gagne +5 de Compte de [ChargeNoir]\n[DefeatDuel] Les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +3 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Sinking]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige 1 [Binding]</u></b></mark></color> au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164805,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Repentez-vous.",
+          "desc": "Si la cible a <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionSecondPhase], +2 de Puissance Finale</u></b></mark></color>\n[WhenUse] Consomme jusqu’à 15 [SpreadingVoiceSecondPhase]\n- +1 de Puissance Finale, inflige +15% de dégâts\n[WhenUse] Gagne +4 de Compte de [ChargeNoir]\n[DefeatDuel] Inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [MarkingNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [MarkingNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 3 [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [MarkingNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164806,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Recevez vostre punition.",
+          "desc": "Si la cible a <color=#ff6000><mark=#ff000040><b><u>6/9 [ConfessionSecondPhase] ou plus, +2/+3 de Puissance Finale</u></b></mark></color>\n[WhenUse] Consomme jusqu’à 15 [SpreadingVoiceSecondPhase]\n- +2 de Puissance Finale, inflige +30% de dégâts\n[WhenUse] Gagne +4 de Compte de [ChargeNoir]\n[DefeatDuel] Inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [CeremonialNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +2 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [CeremonialNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +3 de Compte de [Sinking]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [CeremonialNail]"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164905,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "“Repentez-vous.”",
+          "desc": "Si la cible a <color=#ff6000><mark=#ff000040><b><u>9 [ConfessionThirdPhase], +2 de Puissance Finale</u></b></mark></color>\n[WhenUse] Consomme jusqu’à 15 [SpreadingVoiceThirdPhase]\n- +1 de Puissance Finale, inflige +15% de dégâts\n[WhenUse] Gagne +5 de Compte de [ChargeNoir]\n[DefeatDuel] Inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 3 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164906,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "“Recevez vostre punition.”",
+          "desc": "Si la cible a <color=#ff6000><mark=#ff000040><b><u>6/9 [ConfessionThirdPhase] ou plus, +2/+3 de Puissance Finale</u></b></mark></color>\n[WhenUse] Consomme jusqu’à 15 [SpreadingVoiceThirdPhase]\n- +2 de Puissance Finale, inflige +30% de dégâts\n[WhenUse] Gagne +6 de Compte de [ChargeNoir]\n[DefeatDuel] Inflige -70% de dégâts et les dégâts infligés par cette Capacité ne peuvent pas Déséquilibrer la cible",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +2 de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige +3 de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [GoldenNail]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 164908,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Bannissement du Système",
+          "desc": "<color=#ff6000><mark=#ff000040><b><u>[CantChangeTarget]</u></b></mark></color>\n- <color=#ff6000><mark=#ff000040><b><u>Les Pécheurs ayant [GoldenHideWarderThirdPhase] peuvent Affronter en Duel cette Capacité</u></b></mark></color> qu’importe la Vitesse\nPriorise les Pécheurs ayant [RestrainingNailThirdPhase]\nNe déclenche pas la Capacité Défensive de la cible\nNe peut pas être Déséquilibré avant d’utiliser cette Capacité\n[WhenUse] <color=#ff6000><mark=#ff000040><b><u>Si la cible a [GoldenHideWarderThirdPhase], -25 de Puissance de Duel</u></b></mark></color>\n[DefeatDuel] Gagne 5 [Vulnerable] au prochain tour\n[EndBattle] Consomme toute [SpreadingVoiceThirdPhase] sur soi",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[ExtractCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] <color=#ff6000><mark=#ff000040><b><u>Inflige des dégâts fixes égaux à 200% des PV actuels de la cible</u></b></mark></color>"
                 }
               ]
             }

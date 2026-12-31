@@ -1052,6 +1052,262 @@
           ]
         }
       ]
+    },
+    {
+      "id": 2031111,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "[BeforeAttack] (Plus haute Réson.) Identités alliées avec les Ordres de Déploiement les plus tôt gagnent +4 de Compte de [Breath]\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain * 5)% de dégâts à la cible principale (40% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "<style=\"highlight\">+1 de Puissance de Duel tous les 6 (Intensité de [Breath] sur soi + somme totale d’Intensité de [Vibration] sur toutes les cibles) (3 max)</style>\n\n[BeforeAttack] (Plus haute Réson.) Identités alliées avec les Ordres de Déploiement les plus tôt gagnent +4 de Compte de [Breath]\n<style=\"highlight\">[BeforeAttack] Gagne (# de tours cumulés que cette unité a passé sur le terrain) [Breath] (10 max)</style>\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige +<style=\"highlight\">2</style> de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain <style=\"highlight\">* 10</style>)% de dégâts à la cible principale (<style=\"highlight\">80</style>% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "+1 de Puissance de Duel tous les 6 (Intensité de [Breath] sur soi + somme totale d’Intensité de [Vibration] sur toutes les cibles) (<style=\"highlight\">4</style> max)\n\n[BeforeAttack] (<style=\"highlight\">3 +</style> Plus haute Réson.) Identités alliées avec les Ordres de Déploiement les plus tôt gagnent +4 de Compte de [Breath]\n[BeforeAttack] Gagne (<style=\"highlight\">4 +</style> # de tours cumulés que cette unité a passé sur le terrain) [Breath] (10 max)\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige <style=\"highlight\">+3</style> de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain <style=\"highlight\">* 20</style>)% de dégâts à la cible principale (<style=\"highlight\">120</style>% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2031121,
+      "levelList": [
+        {
+          "level": 1,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "[CantIdentify]\nCible aléatoirement\n[BeforeAttack] -4 de Puissance de Base par Pièce Fissurée (-12 max)\n[BeforeAttack] Toutes les Identités alliées gagnent +4 de Compte de [Breath]\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +1 de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain * 5)% de dégâts à la cible principale (40% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Applique 1 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 3,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "[CantIdentify]\nCible aléatoirement\n<style=\"highlight\">+1 de Puissance de Duel tous les 6 (Intensité de [Breath] sur soi + somme totale d’Intensité de [Vibration] sur toutes les cibles) (3 max)</style>\n\n[BeforeAttack] -4 de Puissance de Base par Pièce Fissurée (-12 max)\n[BeforeAttack] Toutes les Identités alliées gagnent +4 de Compte de [Breath]\n<style=\"highlight\">[BeforeAttack] À 30 d’Intensité de [Breath] ou plus, consomme 10 d’Intensité de [Breath] pour infliger +20% de dégâts</style>\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige +<style=\"highlight\">2</style> de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain <style=\"highlight\">* 10</style>)% de dégâts à la cible principale (<style=\"highlight\">80</style>% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Applique 1 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "level": 4,
+          "name": "Émission Spéciale : Service de Noël",
+          "abName": "Le Dixième Renne",
+          "desc": "[CantIdentify]\nCible aléatoirement\n+1 de Puissance de Duel tous les 6 (Intensité de [Breath] sur soi + somme totale d’Intensité de [Vibration] sur toutes les cibles) (<style=\"highlight\">4</style> max)\n\n[BeforeAttack] -4 de Puissance de Base par Pièce Fissurée (-12 max)\n[BeforeAttack] Toutes les Identités alliées gagnent +4 de Compte de [Breath]\n[BeforeAttack] À 30 d’Intensité de [Breath] ou plus, consomme 10 d’Intensité de [Breath] pour infliger +20% de dégâts\n\n[EndSkill] Applique 2 [OvertimePayDonQuixote] à toutes les Identités alliées et tous les ennemis ciblables (en Affrontement Ciblé, les Parties)",
+          "coinlist": [
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige <style=\"highlight\">+3</style> de Compte de [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Inflige 2 [Vibration]"
+                }
+              ]
+            },
+            {
+              "coindescs": [
+                {
+                  "desc": "[SuperCoin]"
+                },
+                {
+                  "desc": "Inflige +(# de tours cumulés que cette unité a passé sur le terrain <style=\"highlight\">* 20</style>)% de dégâts à la cible principale (<style=\"highlight\">120</style>% max)"
+                },
+                {
+                  "desc": "[OnSucceedAttack] Déclenche un [VibrationExplosion] ; puis, réduit le Compte de [Vibration] de la cible de 1"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Applique 1 [OvertimePayDonQuixote]"
+                },
+                {
+                  "desc": "[UnBrokenCoinOnSucceedAttack] Inflige 1 [IndigoTakeDamageUp] et 1 [AmberTakeDamageUp] ce tour et au prochain tour"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
